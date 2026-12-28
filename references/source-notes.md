@@ -35,6 +35,18 @@
 - **Simon (1947)** Administrative behavior: A study of decision-making processes in administrative organization. 有限理性：决策者受信息、计算与认知限制，只能追求「满意」而非最优解；组织通过程序化决策节约理性。支撑「理性是有限的，科学问题要按领域约束来看」。 *边界*：以行政组织为对象，不是对所有学科的普适结论；所用 ISBN 为 1976 年再版。
 - **Tukey (1962)** The Future of Data Analysis. 数据分析应被看作一门独立的科学，不只是统计学的一个分支：要处理真实数据、允许探索性分析，并形成自己的判断标准。支撑「每个学科有自己的方法论与合法性标准」。 *边界*：纲领性文章，不是具体方法论文。
 
+## 跨学科案例
+
+- **Arcaute et al. (2015)** Constructing cities, deconstructing scaling laws. 用英格兰和威尔士数千种城市边界划分方案检验城市标度律：多数城市指标随人口近似线性，指数对边界定义高度敏感；普适标度律未得到证实——城市标度这一「物理→城市」的迁移案例，指数稳健性有争议。 *边界*：单一国别案例；不能据此否定所有标度发现，但说明具体指数需谨慎。
+- **Bettencourt et al. (2007)** Growth, innovation, scaling, and the pace of life in cities. 城市的基础设施、经济产出、创新与犯罪等指标随人口规模呈超线性或亚线性标度，可用复杂系统与标度律解释。支撑「物理/复杂科学的标度思维迁移到城市科学」。 *边界*：基于截面数据的标度关系，标度指数本身不是因果机制。
+- **Dorigo et al. (1996)** Ant system: optimization by a colony of cooperating agents. 蚂蚁用信息素协作找路的行为被抽象成蚁群优化算法，用于旅行商等组合优化问题。支撑「社会性昆虫的行为→分布式算法」的跨学科案例。
+- **Holland (1975)** Adaptation in natural and artificial systems: An introductory analysis with applications to biology, control, and artificial intelligence. 遗传算法把生物演化的选择、变异与复制机制搬到计算机优化中，开创「自然→人工」的算法迁移。支撑「生物学机制可迁移为工程方法」。 *边界*：早期理论著作，算法性能的讨论以当时的计算条件为限。
+- **Jacob (1977)** Evolution and Tinkering. 演化不是按蓝图设计，而是「修补」（tinkering）：用现成部件拼凑出新功能。支撑「跨学科迁移常是从现有结构拼出新解」。 *边界*：以生物演化为例的随笔性论述，不是可检验的跨学科方法论。
+- **McCulloch & Pitts (1943)** A logical calculus of the ideas immanent in nervous activity. 用逻辑演算描述神经元网络，说明神经活动可以实现命题逻辑；这是神经科学向计算与人工智能的经典迁移。支撑「别的学科的结构可以变成新学科的工具」。 *边界*：模型高度简化，忽略神经元的连续性与学习机制。
+- **Raissi et al. (2019)** Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations. 把物理方程作为约束嵌入神经网络，使机器学习从纯数据拟合走向「数据+机制」。支撑「学科工具的相互嵌入产生新方法」。 *边界*：方法论文，验证集中在若干偏微分方程基准问题。
+- **Vincent et al. (2006)** Biomimetics: its practice and theory. 仿生学不是表面模仿，而是把生物系统的功能原理抽象出来再用于工程；需要跨学科团队与系统方法。支撑「仿生是结构迁移，不是外观模仿」。
+- **Wigner (1960)** The unreasonable effectiveness of mathematics in the natural sciences. 数学概念在自然科学中异常有效，这种有效性既令人惊讶又难以解释。支撑「数学是跨学科的通用语言，但它的有效性本身值得反思」。 *边界*：演讲/哲学随笔，不是经验研究；「unreasonable effectiveness」是修辞性提法。
+
 ## 通用思维工具
 
 - **Barenblatt (1996)** Scaling, Self-similarity, and Intermediate Asymptotics: Dimensional Analysis and Intermediate Asymptotics. 量纲分析与自相似、中间渐近是处理复杂问题的通用方法：先找出控制参数与无量纲组合，再求标度律。支撑「scaling laws 与量纲思维」。
@@ -65,17 +77,6 @@
 - **Norman (2013)** The design of everyday things. 设计者必须从用户的心理模型出发；同一物件在设计师与用户眼里是不同的东西。支撑「换一个角色，问题就变了」。 *边界*：以日常物品设计为例的设计心理学著作，不是实证研究。
 - **Pielke Jr. (2007)** The Honest Broker: Making Sense of Science in Policy and Politics. 科学家在政策中的角色有四种：纯科学家、科学仲裁者、议题倡导者、诚实经纪人；不同角色对应不同责任。支撑「决策者角色与研究者不同」。 *边界*：以美国科技政策案例为主。
 - **Van de Ven & Johnson (2006)** Knowledge for Theory and Practice. 理论与实践之间的鸿沟不只是知识传播问题，而是知识生产方式的问题；提出「参与式学术」（engaged scholarship）作为协作路径。支撑「研究者与实践者的不同问题」。
-
-## 跨学科案例
-
-- **Bettencourt et al. (2007)** Growth, innovation, scaling, and the pace of life in cities. 城市的基础设施、经济产出、创新与犯罪等指标随人口规模呈超线性或亚线性标度，可用复杂系统与标度律解释。支撑「物理/复杂科学的标度思维迁移到城市科学」。 *边界*：基于截面数据的标度关系，标度指数本身不是因果机制。
-- **Dorigo et al. (1996)** Ant system: optimization by a colony of cooperating agents. 蚂蚁用信息素协作找路的行为被抽象成蚁群优化算法，用于旅行商等组合优化问题。支撑「社会性昆虫的行为→分布式算法」的跨学科案例。
-- **Holland (1975)** Adaptation in natural and artificial systems: An introductory analysis with applications to biology, control, and artificial intelligence. 遗传算法把生物演化的选择、变异与复制机制搬到计算机优化中，开创「自然→人工」的算法迁移。支撑「生物学机制可迁移为工程方法」。 *边界*：早期理论著作，算法性能的讨论以当时的计算条件为限。
-- **Jacob (1977)** Evolution and Tinkering. 演化不是按蓝图设计，而是「修补」（tinkering）：用现成部件拼凑出新功能。支撑「跨学科迁移常是从现有结构拼出新解」。 *边界*：以生物演化为例的随笔性论述，不是可检验的跨学科方法论。
-- **McCulloch & Pitts (1943)** A logical calculus of the ideas immanent in nervous activity. 用逻辑演算描述神经元网络，说明神经活动可以实现命题逻辑；这是神经科学向计算与人工智能的经典迁移。支撑「别的学科的结构可以变成新学科的工具」。 *边界*：模型高度简化，忽略神经元的连续性与学习机制。
-- **Raissi et al. (2019)** Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations. 把物理方程作为约束嵌入神经网络，使机器学习从纯数据拟合走向「数据+机制」。支撑「学科工具的相互嵌入产生新方法」。 *边界*：方法论文，验证集中在若干偏微分方程基准问题。
-- **Vincent et al. (2006)** Biomimetics: its practice and theory. 仿生学不是表面模仿，而是把生物系统的功能原理抽象出来再用于工程；需要跨学科团队与系统方法。支撑「仿生是结构迁移，不是外观模仿」。
-- **Wigner (1960)** The unreasonable effectiveness of mathematics in the natural sciences. 数学概念在自然科学中异常有效，这种有效性既令人惊讶又难以解释。支撑「数学是跨学科的通用语言，但它的有效性本身值得反思」。 *边界*：演讲/哲学随笔，不是经验研究；「unreasonable effectiveness」是修辞性提法。
 
 ## 研究者与工程师
 

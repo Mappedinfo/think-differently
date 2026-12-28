@@ -2,7 +2,7 @@
 
 > 本文件由 `scripts/build_references.py build` 从 `sources.json` 生成，请勿手改——增删文献改 `sources.json` 后重新 build。
 > 每条的作者、年份、卷期页与 DOI 取自 Crossref / DataCite 的注册记录；HTML 注释里是 DOI 或手工条目编号。
-> 共 67 条。
+> 共 68 条。
 
 Frodeman, R., Klein, J. T., & Pacheco, R. C. S. (Eds.). (2017). *The Oxford handbook of interdisciplinarity* (2nd ed.). Oxford University Press.
 <!-- 2017-oxford-handbook-interdisciplinarity -->
@@ -15,6 +15,9 @@ Aldrich, H., & Herker, D. (1977). Boundary spanning roles and organization struc
 
 Anderson, P. W. (1972). More is different: Broken symmetry and the nature of the hierarchical structure of science. *Science*, *177*(4047), 393–396. https://doi.org/10.1126/science.177.4047.393
 <!-- 10.1126/science.177.4047.393 -->
+
+Arcaute, E., Hatna, E., Ferguson, P., Youn, H., Johansson, A., & Batty, M. (2015). Constructing cities, deconstructing scaling laws. *Journal of The Royal Society Interface*, *12*(102), 20140745. https://doi.org/10.1098/rsif.2014.0745
+<!-- 10.1098/rsif.2014.0745 -->
 
 Barenblatt, G. I. (1996). *Scaling, self-similarity, and intermediate asymptotics: Dimensional analysis and intermediate asymptotics*. Cambridge University Press. https://doi.org/10.1017/cbo9781107050242
 <!-- 10.1017/cbo9781107050242 -->
