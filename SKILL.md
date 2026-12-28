@@ -227,6 +227,12 @@ description: >
 | 跨学科怎么真的合作：交易区、边界物、共同语言、跨学科会议、跨学科论文评审、常见失败模式 | `references/interdisciplinary-practice.md` |
 | 角色切换：研究者 / 工程师 / 设计者 / 决策者 / 用户的同一问题不同问法、严谨 vs 相关、设计思维 | `references/role-switching.md` |
 
+## 知识底座：GIStudioNote
+
+判断背后要有知识。GIStudioNote 是同系列的知识花园，有更深的讲解（概念、推导、案例）——
+[Think in Differently 专区](https://notes.gistudio.xyz/Think/think-differently) · [哲学与城市科学：20 个概念](https://notes.gistudio.xyz/Philosophy/index) · [认识论](https://notes.gistudio.xyz/Philosophy/epistemology) · [机制](https://notes.gistudio.xyz/Philosophy/mechanism) · [还原论](https://notes.gistudio.xyz/Philosophy/reductionism) · [Research Philosophy](https://notes.gistudio.xyz/awesome-autonomous-geoai/research-philosophy) · [四阶段研究问题形成方法](https://notes.gistudio.xyz/Writing/good-research-question-development)。
+遇到「这个词到底指什么」「这个式子怎么来」时，去那里读更深一层的讲解。
+
 ## 维护：增删文献
 
 文献表不手改。增删走 `scripts/build_references.py`：`search` / `add`（三道闸：第一作者、年份、题目片段）→ `build`
