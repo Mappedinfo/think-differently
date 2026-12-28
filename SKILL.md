@@ -230,7 +230,7 @@ description: >
 ## 知识底座：GIStudioNote
 
 判断背后要有知识。GIStudioNote 是同系列的知识花园，有更深的讲解（概念、推导、案例）——
-[Think in Differently 专区](https://notes.gistudio.xyz/Think/think-differently) · [哲学与城市科学：20 个概念](https://notes.gistudio.xyz/Philosophy/index) · [认识论](https://notes.gistudio.xyz/Philosophy/epistemology) · [机制](https://notes.gistudio.xyz/Philosophy/mechanism) · [还原论](https://notes.gistudio.xyz/Philosophy/reductionism) · [Research Philosophy](https://notes.gistudio.xyz/awesome-autonomous-geoai/research-philosophy) · [四阶段研究问题形成方法](https://notes.gistudio.xyz/Writing/good-research-question-development)。
+[Think in Differently 专区](https://notes.gistudio.xyz/think/think-differently) · [哲学与城市科学：20 个概念](https://notes.gistudio.xyz/philosophy/index) · [认识论](https://notes.gistudio.xyz/philosophy/epistemology) · [机制](https://notes.gistudio.xyz/philosophy/mechanism) · [还原论](https://notes.gistudio.xyz/philosophy/reductionism) · [Research Philosophy](https://notes.gistudio.xyz/awesome-autonomous-geoai/research-philosophy) · [四阶段研究问题形成方法](https://notes.gistudio.xyz/writing/good-research-question-development)。
 遇到「这个词到底指什么」「这个式子怎么来」时，去那里读更深一层的讲解。
 
 ## 维护：增删文献
