@@ -1,161 +1,259 @@
-# 研究范式与学科地图：跨学科研究的范式、框架、流程、数据、方法、指标
+# Research paradigms and the disciplinary map: Paradigms, frameworks, processes, data, methods, and metrics for interdisciplinary research
 
-把跨学科研究当成一个研究领域来画地图：它有哪些范式传统、常用研究框架、典型流程、数据、方法、数据处理与评价指标。用户问「跨学科研究怎么做」「有哪些范式 / 方法」「怎么评一个跨学科工作」时读；更细的类比机制见 `analogy-and-transfer.md` 与 `analogy-pitfalls.md`，学科文化见 `disciplinary-styles.md`，合作制度见 `interdisciplinary-practice.md`。详细解析见 GIStudioNote 的 research-map-differently。
+Map interdisciplinary research as a research field in its own right: what paradigmatic traditions it has, which research
+frameworks it commonly uses, and its typical processes, data, methods, data handling, and evaluation metrics. Read this
+when the user asks "how is interdisciplinary research done", "what paradigms / methods are there", or "how do I
+evaluate an interdisciplinary piece of work"; for the finer mechanisms of analogy see `analogy-and-transfer.md` and
+`analogy-pitfalls.md`, for disciplinary cultures see `disciplinary-styles.md`, and for the institutions of collaboration
+see `interdisciplinary-practice.md`. For a detailed analysis, see research-map-differently on GIStudioNote.
 
-## 核心观点
+## Core claims
 
-1. **跨学科不是把几个学科拼在一起，而是产生单一学科拿不出的解释、方法或对象。** 拼盘式各写一段不是跨学科；判据是整合质量（是否产生新的解释或方法），不是参与学科的数量 (Klein, 1990; Repko & Szostak, 2017)。整合质量如何度量仍无公认指标，需要多维评价 (Klein, 2008)。
-2. **跨学科迁移先看结构 / 关系相似，而不是表面相似。** 类比是源域关系结构向目标域的系统投射 (Gentner, 1983; Gentner & Markman, 1997)；表面像、结构不像的类比会诱发错误迁移 (Reed et al., 1974)。相似性本身随语境变化、不对称 (Tversky, 1977)。
-3. **类比是假设生成器，不是证据；它可证伪、有边界。** 正类比、负类比、中性类比要逐条检验 (Hesse, 1966)；好的类比论证要给出可推广的关系 (Bartha, 2010)；仿生学搬的是抽象的功能原理，不是外观 (Vincent et al., 2006)。从映射里摘不出可证伪推论，就只是修辞。
-4. **先分清研究者与工程师，再分清科学问题与工程问题。** 研究者问「是否有效、为什么生效」，工程师问「能否更有效、如何更有效」 (Simon, 1969)；工程知识有独立类型 (Vincenti, 1990)；基础 / 应用二分可换成是否追求理解 / 用途两维 (Stokes, 1997)。同一件事在 A 领域算工程、在 B 领域可能算科学，要看它在哪个领域的板凳上被评 (Kuhn, 1962; Knorr Cetina, 1999)【经验】。
-5. **学科文化不同：跨学科要先对齐「什么算好答案」，再对齐词汇。** 不同学科有各自的认知文化、证据标准与什么算发现 (Knorr Cetina, 1999)；学科是学术部落，有各自的语言与规范 (Becher & Trowler, 2001)；推理风格各有真实性标准 (Hacking, 1992)。没有共同语言时用交易区与边界物局部协作 (Galison, 1997; Star & Griesemer, 1989)。
-6. **跨学科研究有流程可循，但「跨学科更好」不是自明的事实。** 流程：界定问题 → 识别相关学科 → 整合见解 → 评估整合质量 (Repko & Szostak, 2017)；总览见跨学科手册 (Frodeman et al., 2017)。但批判综述提醒：大学推动跨学科的假设、效果与制度碎片化都需要经验检验 (Jacobs & Frickel, 2009)。
-7. **范式与学科地图是历史性的：什么算问题、什么算贡献会变。** 范式决定什么问题算问题 (Kuhn, 1962)；研究纲领用硬核与保护带决定什么值得做 (Lakatos, 1970)；学科边界分分合合，新学派常是重新发明基本对立 (Abbott, 2001)。所以地图要标版本与适用范围。
+1. **Interdisciplinarity is not stacking several disciplines together; it produces an explanation, method, or object
+   that no single discipline could deliver.** A patchwork in which each discipline writes its own section is not
+   interdisciplinary; the criterion is the quality of integration (whether a new explanation or method emerges), not
+   the number of disciplines involved (Klein, 1990; Repko & Szostak, 2017). How to measure the quality of integration
+   still has no agreed metric and calls for multidimensional evaluation (Klein, 2008).
+2. **Cross-disciplinary transfer looks first at structural / relational similarity, not surface similarity.** Analogy is
+   the systematic projection of a source domain's relational structure onto a target domain (Gentner, 1983; Gentner &
+   Markman, 1997); analogies that look alike on the surface but differ in structure induce faulty transfer (Reed et al.,
+   1974). Similarity itself varies with context and is asymmetric (Tversky, 1977).
+3. **Analogy is a hypothesis generator, not evidence; it is falsifiable and has boundaries.** Positive, negative, and
+   neutral analogies must be tested one by one (Hesse, 1966); a good analogical argument must state a generalizable
+   relation (Bartha, 2010); biomimicry borrows abstracted functional principles, not appearance (Vincent et al., 2006).
+   If no falsifiable inference can be extracted from the mapping, it is only rhetoric.
+4. **First separate researcher from engineer, then separate scientific from engineering problems.** The researcher asks
+   "does it work, and why does it work"; the engineer asks "can it work better, and how can it work better" (Simon,
+   1969); engineering knowledge has its own types (Vincenti, 1990); the basic / applied dichotomy can be replaced by
+   two dimensions—whether the work pursues understanding and whether it pursues use (Stokes, 1997). The same piece of
+   work may count as engineering in field A and as science in field B; it depends on whose bench it is evaluated on
+   (Kuhn, 1962; Knorr Cetina, 1999) [Experience].
+5. **Disciplinary cultures differ: in cross-disciplinary work, align on "what counts as a good answer" before aligning
+   vocabulary.** Disciplines have their own epistemic cultures, standards of evidence, and notions of what counts as a
+   discovery (Knorr Cetina, 1999); disciplines are academic tribes with their own languages and norms (Becher &
+   Trowler, 2001); styles of reasoning each carry their own standards of truth (Hacking, 1992). When there is no shared
+   language, collaborate locally through trading zones and boundary objects (Galison, 1997; Star & Griesemer, 1989).
+6. **Interdisciplinary research has a process to follow, but "interdisciplinary is better" is not a self-evident
+   fact.** The process: define the problem → identify relevant disciplines → integrate insights → evaluate the quality
+   of integration (Repko & Szostak, 2017); for an overview see the interdisciplinary handbook (Frodeman et al., 2017).
+   But a critical review warns that the assumptions behind universities' push for interdisciplinarity, its effects,
+   and institutional fragmentation all need empirical testing (Jacobs & Frickel, 2009).
+7. **Paradigms and the disciplinary map are historical: what counts as a question and what counts as a contribution
+   changes.** A paradigm determines what counts as a question (Kuhn, 1962); a research programme uses its hard core and
+   protective belt to determine what is worth doing (Lakatos, 1970); disciplinary boundaries split and merge, and new
+   schools often reinvent the basic oppositions (Abbott, 2001). So any map must carry a version and a scope of
+   applicability.
 
-## 学科地图速览
+## The disciplinary map at a glance
 
-| 维度 | 速览 |
+| Dimension | At a glance |
 |---|---|
-| 主导范式 | 学科各自为政的常规科学 (Kuhn, 1962)；跨学科靠局部交易区与边界物，不是统一范式 (Galison, 1997; Star & Griesemer, 1989) |
-| 研究框架 | 跨学科三问 + 类比映射表；结构映射、类比陷阱检查、角色切换、板凳世界观；整合流程 (Repko & Szostak, 2017) |
-| 典型流程 | 识别问题 → 别处见过吗 → 检索其他学科 → 结构映射 → 检查反例 / 差异 → 判科学 vs 工程 → 最小验证 → 回本领域表达与验证 |
-| 常用数据 | 跨学科综述 / 手册、术语表与学科地图、跨领域案例、专利 / 技术案例、专家访谈、历史案例 |
-| 常用方法 | 类比 / 结构映射、概念分析、比较案例、跨学科文献检索、学科风格分析、角色切换、边界物 / 共同语言、机制分析 |
-| 数据处理 | 源域→目标域映射、关系 vs 表面相似、反面案例（disanalogy）、术语对齐、假设与边界登记、验证方案 |
-| 评价指标 | 可检验新假设 / 新方法、解释力 / 预测力增益、新颖性、可行性 / 成本、是否避开类比陷阱、目标域验证结果 |
+| Dominant paradigm | Normal science carried out separately within each discipline (Kuhn, 1962); interdisciplinarity relies on local trading zones and boundary objects, not a unified paradigm (Galison, 1997; Star & Griesemer, 1989) |
+| Research framework | The three cross-disciplinary questions + the analogy mapping table; structure-mapping, analogy-pitfall checks, role switching, bench worldview; an integration process (Repko & Szostak, 2017) |
+| Typical process | Identify the problem → has this been seen elsewhere? → search other disciplines → structure-mapping → check counterexamples / differences → classify as science vs engineering → minimal verification → translate back into your own field and verify |
+| Common data | Interdisciplinary reviews / handbooks, glossaries and disciplinary maps, cross-domain cases, patents / technical cases, expert interviews, historical cases |
+| Common methods | Analogy / structure-mapping, conceptual analysis, comparative cases, cross-disciplinary literature search, disciplinary-style analysis, role switching, boundary objects / shared language, mechanism analysis |
+| Data handling | Source→target mapping, relations vs surface similarity, negative cases (disanalogy), terminology alignment, registering assumptions and boundaries, verification plans |
+| Evaluation criteria | Testable new hypotheses / new methods, explanatory / predictive gain, novelty, feasibility / cost, whether analogy traps were avoided, results of target-domain verification |
 
-## 范式与传统
+## Paradigms and traditions
 
-| 范式 / 传统 | 核心假设 | 典型问题 | 代表引用 | 局限 |
+| Paradigm / tradition | Core assumption | Typical question | Representative citations | Limitations |
 |---|---|---|---|---|
-| 科学哲学：范式、机制与还原论 | 什么问题算问题由范式 / 研究纲领决定；高层有突现规律，机制不必还原到最底层 | 这算科学问题吗？是规律还是机制？ | (Kuhn, 1962; Lakatos, 1970; Laudan, 1977; Anderson, 1972; Pearl, 2009) | 哲学论述，不是对各学科当前实践的实证调查；一个学科内部常有多个传统 (Abbott, 2001) |
-| 科学社会学与学科文化 | 学科是学术部落，有领地、语言、规范；认知文化与组织方式塑造知识 | 跨学科为什么难沟通？同一工作换学科怎么被评？ | (Knorr Cetina, 1999; Becher & Trowler, 2001; Whitley, 2000; Hacking, 1992) | 民族志与访谈样本有限；理论框架多，经验案例有限 |
-| 结构映射与类比推理 | 类比是关系结构的系统投射；类比是假设生成器，不是证据 | 这个类比靠不靠谱？怎么找、怎么检验？ | (Gentner, 1983; Gentner & Markman, 1997; Gick & Holyoak, 1980; Hesse, 1966; Bartha, 2010) | 多来自实验室实验与认知建模；真实发现里表面相似也起作用 (Hofstadter & Sander, 2013) |
-| 设计科学与工程研究 | 工程设计「事物可以成为什么」；设计是有限理性下的搜索；工程知识有独立类型 | 科学问题还是工程问题？我以什么角色回答？ | (Simon, 1969; Stokes, 1997; Vincenti, 1990; Schön, 1983; Buchanan, 1992) | 哲学性论述与航空史案例；换到其他工程领域需具体判断 |
-| 知识转移、边界物与跨学科协作 | 跨学科靠整合流程与局部协作；共同语言靠交易区与边界物形成 | 怎么跟另一个学科合作？整合质量怎么评？ | (Klein, 1990; Repko & Szostak, 2017; Galison, 1997; Star & Griesemer, 1989; Frodeman et al., 2017) | 教科书式规范流程、单一案例与粒子物理史；推广到人文社科 / 超学科需检验 |
-| 批判与比较视角 | 跨学科被制度推动，但定义、效果与评价标准并不自明，需要经验审视 | 跨学科真的更产出吗？该怎么评？ | (Jacobs & Frickel, 2009; Klein, 2008; Gibbons et al., 1994; Abbott, 2001) | 以美国大学与人文社科证据为主；评价指标无统一标准；Mode 2 证据有限 |
+| Philosophy of science: paradigms, mechanisms, and reductionism | What counts as a question is set by the paradigm / research programme; higher levels have emergent regularities, and mechanisms need not be reduced to the lowest level | Is this a scientific question? A regularity or a mechanism? | (Kuhn, 1962; Lakatos, 1970; Laudan, 1977; Anderson, 1972; Pearl, 2009) | Philosophical argument, not an empirical survey of current practice in each discipline; a single discipline often contains several traditions (Abbott, 2001) |
+| Sociology of science and disciplinary culture | Disciplines are academic tribes with territories, languages, and norms; epistemic cultures and organization shape knowledge | Why is cross-disciplinary communication hard? How is the same work judged in another discipline? | (Knorr Cetina, 1999; Becher & Trowler, 2001; Whitley, 2000; Hacking, 1992) | Ethnographic and interview samples are limited; many theoretical frameworks, few empirical cases |
+| Structure-mapping and analogical reasoning | Analogy is the systematic projection of relational structure; analogy is a hypothesis generator, not evidence | Is this analogy sound? How do I find one, and how do I test it? | (Gentner, 1983; Gentner & Markman, 1997; Gick & Holyoak, 1980; Hesse, 1966; Bartha, 2010) | Mostly from laboratory experiments and cognitive modeling; in real discovery, surface similarity also plays a role (Hofstadter & Sander, 2013) |
+| Design science and engineering research | Engineering design asks "what things can become"; design is search under bounded rationality; engineering knowledge has its own types | A scientific problem or an engineering problem? What role am I answering in? | (Simon, 1969; Stokes, 1997; Vincenti, 1990; Schön, 1983; Buchanan, 1992) | Philosophical argument and aviation-history cases; moving to other engineering fields requires case-by-case judgment |
+| Knowledge transfer, boundary objects, and cross-disciplinary collaboration | Interdisciplinarity relies on an integration process and local collaboration; shared language forms through trading zones and boundary objects | How do I collaborate with another discipline? How is the quality of integration judged? | (Klein, 1990; Repko & Szostak, 2017; Galison, 1997; Star & Griesemer, 1989; Frodeman et al., 2017) | Textbook-style normative process, single cases, and particle-physics history; generalization to the humanities / social sciences / transdisciplinarity needs testing |
+| Critical and comparative perspectives | Interdisciplinarity is pushed by institutions, but its definition, effects, and evaluation standards are not self-evident and need empirical scrutiny | Is interdisciplinary research really more productive? How should it be evaluated? | (Jacobs & Frickel, 2009; Klein, 2008; Gibbons et al., 1994; Abbott, 2001) | Evidence is mainly from US universities and the humanities / social sciences; no common evaluation metrics; limited evidence for Mode 2 |
 
-## 研究框架
+## Research frameworks
 
-### 1. 跨学科三问 + 类比映射表（招牌）
+### 1. The three cross-disciplinary questions + the analogy mapping table (signature)
 
-- **别处见过吗？** 把问题写成关系骨架（实体、关系、约束、尺度、目标），按关系类型扫源域（扩散、排队、反馈、选择、相变、搜索、分工……）；找到后读源域的假设与失败案例，不只读成功 (Hesse, 1966; Vincent et al., 2006)。能说清「哪几个关系一一对应」才算找到类比 (Gentner, 1983)。
-- **这是科学问题还是工程问题？** 在这个领域，发现规律 / 机制长什么样？我做的是「理解为什么」还是「把指标做高」 (Simon, 1969; Stokes, 1997; Vincenti, 1990)。
-- **我是以什么角色回答？** 研究者 / 工程师 / 设计者 / 决策者问的是不同问题，先说出角色再给建议 (Schön, 1983; Norman, 2013; Pielke Jr., 2007)。
+- **Has this been seen elsewhere?** Write the problem as a relational skeleton (entities, relations, constraints, scale,
+  goal), and scan source domains by relation type (diffusion, queuing, feedback, selection, phase transition, search,
+  division of labor, ...); once found, read the source domain's assumptions and failure cases, not only its successes
+  (Hesse, 1966; Vincent et al., 2006). You have found an analogy only when you can state which relations correspond one
+  to one (Gentner, 1983).
+- **Is this a scientific question or an engineering question?** In this field, what does "discovering a regularity /
+  mechanism" look like? Am I doing "understanding why" or "pushing a metric higher" (Simon, 1969; Stokes, 1997;
+  Vincenti, 1990).
+- **What role am I answering in?** Researcher / engineer / designer / decision-maker ask different questions; state
+  the role before giving advice (Schön, 1983; Norman, 2013; Pielke Jr., 2007).
 
-| 源领域 | 源现象 / 理论 | 目标领域 | 目标现象 | 结构对应 | 哪里不成立（边界） |
+| Source domain | Source phenomenon / theory | Target domain | Target phenomenon | Structural correspondence | Where it breaks (boundary) |
 |---|---|---|---|---|---|
-| 例：统计物理 | 相变与临界 | 社会传播 | 意见的突变式扩散 | 阈值 + 正反馈 + 序参量 | 人有策略与反身性，粒子没有 |
+| e.g., statistical physics | phase transitions and critical phenomena | social contagion | abrupt diffusion of opinions | threshold + positive feedback + order parameter | people have strategy and reflexivity; particles do not |
 
-填表规矩：一列只填关系 (Gentner, 1983; Gentner & Markman, 1997)；「哪里不成立」必须写满一条负类比 (Hesse, 1966)；摘 1–2 条目标域可证伪推论 (Bartha, 2010)；表内例子是示范【经验】。
+Rules for filling the table: list relations only (Gentner, 1983; Gentner & Markman, 1997); the "where it breaks" column
+must state at least one negative analogy (Hesse, 1966); extract 1–2 inferences falsifiable in the target domain (Bartha,
+2010); the example in the table is an illustration [Experience].
 
-### 2. 结构映射：关系相似 vs 表面相似
+### 2. Structure-mapping: relational vs surface similarity
 
-结构映射（structure-mapping）把类比看成源域对象之间关系的系统投射，不是属性相似 (Gentner, 1983)；相似分表面与结构两层，迁移依赖结构对齐 (Gentner & Markman, 1997)。操作上：先列关系（谁作用于谁、谁依赖谁），再列属性（颜色、大小、名字）；只对得上属性的是表面相似，对得上关系才谈迁移 (Reed et al., 1974; Tversky, 1977)。
+Structure-mapping treats analogy as the systematic projection of the relations among objects in a source domain, not
+as similarity of attributes (Gentner, 1983); similarity has two levels, surface and structural, and transfer depends on
+structural alignment (Gentner & Markman, 1997). In practice: list the relations first (who acts on whom, who depends on
+whom), then the attributes (color, size, name); matching only on attributes is surface similarity, and only matching
+relations count as transfer (Reed et al., 1974; Tversky, 1977).
 
-### 3. 类比陷阱检查
+### 3. Analogy-pitfall check
 
-四查：关系结构是否对应 (Gentner, 1983)；源域前提在目标域是否成立 (Hesse, 1966)；有没有可证伪推论 (Bartha, 2010)；隐喻预设了什么、遮蔽了什么 (Black, 1962; Lakoff & Johnson, 1980)。只借术语、不能操作化的当修辞处理 (Sokal & Bricmont, 1998)；警惕「物理嫉妒」(Mirowski, 1989)。
+Four checks: do the relational structures correspond (Gentner, 1983); do the source domain's premises hold in the target
+domain (Hesse, 1966); are there falsifiable inferences (Bartha, 2010); what does the metaphor presuppose and conceal
+(Black, 1962; Lakoff & Johnson, 1980). If only terminology was borrowed and cannot be operationalized, treat it as
+rhetoric (Sokal & Bricmont, 1998); beware "physics envy" (Mirowski, 1989).
 
-### 4. 角色切换
+### 4. Role switching
 
-同一问题，研究者问「是否有效、为什么有效」，工程师问「能否更有效、如何更有效」 (Simon, 1969)；设计者在行动中反思、面对棘手问题 (Schön, 1983; Buchanan, 1992)，从用户心理模型出发 (Norman, 2013)；决策者要在政策中选角色与责任 (Pielke Jr., 2007)。严谨 vs 相关的张力也来自角色差异 (Bartunek & Rynes, 2014; Gulati, 2007)。
+For the same problem, the researcher asks "does it work, and why does it work" while the engineer asks "can it work
+better, and how can it work better" (Simon, 1969); the designer reflects in action and faces wicked problems (Schön,
+1983; Buchanan, 1992), starting from the user's mental model (Norman, 2013); the decision-maker must choose a role and
+its responsibilities in policy (Pielke Jr., 2007). The rigor vs relevance tension also comes from role differences
+(Bartunek & Rynes, 2014; Gulati, 2007).
 
-### 5. 板凳世界观
+### 5. Bench worldview
 
-每个领域有自己的「板凳」：什么问题算科学问题、什么结果算贡献。范式决定问题与解答 (Kuhn, 1962)，研究纲领决定什么值得做 (Lakatos, 1970)，学科有各自合法性标准 (Knorr Cetina, 1999; Becher & Trowler, 2001)。拿到问题先问：它在这个领域算不算科学问题？要发现规律 / 机制，还是把指标做高 (Simon, 1969)？详见 `bench-worldview.md`。
+Every field has its own "bench": what counts as a scientific question and what result counts as a contribution. The
+paradigm determines questions and answers (Kuhn, 1962), the research programme determines what is worth doing (Lakatos,
+1970), and disciplines have their own legitimacy standards (Knorr Cetina, 1999; Becher & Trowler, 2001). When handed a
+problem, first ask: is it a scientific question in this field? Is the goal to discover a regularity / mechanism, or to
+push a metric higher (Simon, 1969)? For details see `bench-worldview.md`.
 
-### 6. 跨学科整合流程
+### 6. The interdisciplinary integration process
 
-界定问题 → 识别相关学科 → 整合见解 → 评估整合质量 (Repko & Szostak, 2017)；跨学科不是拼盘，有方法与制度 (Klein, 1990)；总览见 (Frodeman et al., 2017)。实践中先建边界物与交易区：共享数据、术语表、原型、指标口径 (Star & Griesemer, 1989; Galison, 1997)。
+Define the problem → identify relevant disciplines → integrate insights → evaluate the quality of integration (Repko &
+Szostak, 2017); interdisciplinarity is not a patchwork—it has methods and institutions (Klein, 1990); for an overview
+see (Frodeman et al., 2017). In practice, build boundary objects and a trading zone first: shared data, a glossary,
+prototypes, metric definitions (Star & Griesemer, 1989; Galison, 1997).
 
-## 典型流程
+## Typical process
 
-1. **识别并重写问题**：把问题从本学科名词里剥出来，写成关系骨架（实体、关系、约束、尺度、目标）【经验】。
-2. **问「别处见过吗」**：按关系类型（扩散、反馈、选择、相变、搜索、排队、分工……）扫源域，不按名词扫 (Gick & Holyoak, 1980)。
-3. **检索其他学科**：读源域的综述、手册与原始文献，确认它怎么叫、怎么测、靠什么前提、失败在哪 (Hesse, 1966; Vincent et al., 2006; Frodeman et al., 2017)。
-4. **写结构映射**：填类比映射表，一列只填关系，标出「哪里不成立」(Gentner, 1983; Gentner & Markman, 1997)。
-5. **检查反例 / 差异**：找负类比、反例与边界条件，问源域哪些前提在目标域不成立 (Hesse, 1966; Bartha, 2010)。
-6. **判科学 vs 工程问题**：预期答案是「在什么条件下 Y 由 Z 决定」，还是「把指标做高」；按目标领域板凳评价 (Simon, 1969; Kuhn, 1962; Knorr Cetina, 1999)。
-7. **最小验证**：从映射摘 1–2 条可证伪推论，在目标域用最小数据 / 实验 / 原型检验 (Bartha, 2010; Repko & Szostak, 2017)。
-8. **回到本领域表达与验证**：用本领域术语、数据、基准重述贡献，写清假设、边界与没搬过来的部分 (Vincent et al., 2006; Klein, 2008)。
+1. **Identify and rewrite the problem**: strip the problem of your own discipline's nouns and write it as a relational
+   skeleton (entities, relations, constraints, scale, goal) [Experience].
+2. **Ask "has this been seen elsewhere?"**: scan source domains by relation type (diffusion, feedback, selection, phase
+   transition, search, queuing, division of labor, ...), not by nouns (Gick & Holyoak, 1980).
+3. **Search other disciplines**: read the source domain's reviews, handbooks, and primary literature, and establish
+   what it is called, how it is measured, what premises it rests on, and where it has failed (Hesse, 1966; Vincent et
+   al., 2006; Frodeman et al., 2017).
+4. **Write the structure-mapping**: fill in the analogy mapping table, listing only relations and marking "where it
+   breaks" (Gentner, 1983; Gentner & Markman, 1997).
+5. **Check counterexamples / differences**: look for negative analogies, counterexamples, and boundary conditions, and
+   ask which source-domain premises fail in the target domain (Hesse, 1966; Bartha, 2010).
+6. **Classify as scientific vs engineering problem**: is the expected answer "under what conditions Y is determined by
+   Z", or "push the metric higher"? Evaluate by the target field's bench (Simon, 1969; Kuhn, 1962; Knorr Cetina, 1999).
+7. **Minimal verification**: extract 1–2 falsifiable inferences from the mapping and test them in the target domain with
+   minimal data / experiments / prototypes (Bartha, 2010; Repko & Szostak, 2017).
+8. **Translate back into your own field and verify**: restate the contribution in your field's terminology, data, and
+   benchmarks, and state clearly the assumptions, boundaries, and what was not transferred (Vincent et al., 2006; Klein,
+   2008).
 
-## 常用数据
+## Common data
 
-| 数据类型 | 来源 / 例子 | 典型用途 | 主要局限 |
+| Data type | Source / example | Typical use | Main limitations |
 |---|---|---|---|
-| 跨学科文献 / 综述 | 跨学科手册 (Frodeman et al., 2017)、学科综述、领域手册 | 摸清一个问题清单、主流方法与争议 | 综述有学科偏差；二手转述可能失真 |
-| 术语表与学科地图 | 教材 / 手册术语表、课程大纲、期刊投稿指南 | 对齐概念、判「什么算贡献」 | 术语随学派变化；地图会过期 |
-| 跨领域案例 | `cross-disciplinary-cases.md`、科学史与技术史案例 | 找先例、看搬了什么没搬什么 | 成功案例有幸存者偏差；案例不是因果证据 |
-| 专利 / 技术案例 | 专利数据库、工程案例、技术报告 | 看工程实现、约束与失败模式 | 专利不等于可行产品；公开与商业偏差 |
-| 专家访谈 | 另一学科研究者访谈、跨学科工作坊记录 | 补隐性标准、合法性标准与失败经验 | 小样本、立场偏差、不可复现 |
-| 历史案例 | 学科史、科学史、失败项目档案 | 看范式变迁、迁移失败教训 | 事后叙事偏差；史料不完整 |
+| Interdisciplinary literature / reviews | The interdisciplinary handbook (Frodeman et al., 2017), disciplinary reviews, field handbooks | Map a question list, mainstream methods, and controversies | Reviews carry disciplinary bias; second-hand accounts may distort |
+| Glossaries and disciplinary maps | Textbook / handbook glossaries, course syllabi, journal submission guidelines | Align concepts; judge "what counts as a contribution" | Terminology shifts with schools; maps go stale |
+| Cross-domain cases | `cross-disciplinary-cases.md`, cases from the history of science and technology | Find precedents; see what was transferred and what was not | Successful cases suffer survivorship bias; a case is not causal evidence |
+| Patents / technical cases | Patent databases, engineering cases, technical reports | Examine engineering implementation, constraints, and failure modes | A patent is not a viable product; disclosure and commercial bias |
+| Expert interviews | Interviews with researchers in another discipline, records of interdisciplinary workshops | Surface tacit standards, legitimacy standards, and failure experience | Small samples, position bias, not reproducible |
+| Historical cases | Discipline histories, history of science, archives of failed projects | Trace paradigm change and lessons from failed transfers | Hindsight narrative bias; incomplete historical records |
 
-## 常用方法
+## Common methods
 
-| 方法族 | 何时用 | 代表做法 | 局限 |
+| Method family | When to use | Representative practice | Limitations |
 |---|---|---|---|
-| 类比 / 结构映射 | 卡住、找新假设 | 关系骨架 → 扫源域 → 映射表 → 摘可证伪推论 (Gentner, 1983; Bartha, 2010) | 表面相似会误导；类比只生成假设 (Reed et al., 1974) |
-| 概念分析 | 术语含混、跨学科借词 | 给定义、做操作化、区分正 / 负类比、查隐喻预设 (Black, 1962) | 概念清楚不等于经验为真 (Sokal & Bricmont, 1998) |
-| 比较案例 | 判断机制是否跨情境成立 | 选同结构不同背景案例、找反例、做过程追踪 | 案例选择偏差，外推有限【经验】 |
-| 跨学科文献检索 | 进入陌生领域 | 先读综述 / 手册，再追经典、失败与批评 (Frodeman et al., 2017) | 综述偏差；术语差异导致漏检 |
-| 学科风格分析 | 跨学科对话、读论文 | 列出该学科「什么能说服它」「什么算贡献」 (Hacking, 1992; Knorr Cetina, 1999) | 是理想型，学科内部差异大 (Becher & Trowler, 2001) |
-| 角色切换 | 同一问题不同角色答案不同 | 分别以研究者 / 工程师 / 设计者 / 决策者写问题与判据 (Simon, 1969; Schön, 1983; Pielke Jr., 2007) | 角色是分析工具，真实角色常混合 |
-| 边界物 / 共同语言 | 多学科团队协作 | 建共享数据表、术语表、原型、指标口径 (Star & Griesemer, 1989; Galison, 1997) | 不要求共识，只支持局部协作；概念易泛化 |
-| 机制分析 | 从相关走向解释 | 问改变什么、通过什么路径、何时失效；做反事实检验 (Pearl, 2009) | 机制难识别；高层有突现规律 (Anderson, 1972) |
+| Analogy / structure-mapping | Stuck; looking for a new hypothesis | Relational skeleton → scan source domains → mapping table → extract falsifiable inferences (Gentner, 1983; Bartha, 2010) | Surface similarity misleads; analogy only generates hypotheses (Reed et al., 1974) |
+| Conceptual analysis | Ambiguous terminology; cross-disciplinary borrowing | Define, operationalize, distinguish positive / negative analogy, check metaphorical presuppositions (Black, 1962) | Conceptual clarity does not make an empirical claim true (Sokal & Bricmont, 1998) |
+| Comparative cases | Test whether a mechanism holds across settings | Select cases with the same structure in different contexts, look for counterexamples, do process tracing | Case-selection bias; limited generalization [Experience] |
+| Cross-disciplinary literature search | Entering an unfamiliar field | Read reviews / handbooks first, then trace the classics, failures, and critiques (Frodeman et al., 2017) | Review bias; terminology differences cause misses |
+| Disciplinary-style analysis | Cross-disciplinary dialogue; reading papers | List "what persuades this discipline" and "what counts as a contribution" (Hacking, 1992; Knorr Cetina, 1999) | It is an ideal type; within-discipline variation is large (Becher & Trowler, 2001) |
+| Role switching | The same problem has different answers from different roles | Write the question and criteria separately as researcher / engineer / designer / decision-maker (Simon, 1969; Schön, 1983; Pielke Jr., 2007) | Roles are analytical tools; real roles are often mixed |
+| Boundary objects / shared language | Multi-disciplinary team collaboration | Build shared data tables, glossaries, prototypes, metric definitions (Star & Griesemer, 1989; Galison, 1997) | Does not require consensus, only supports local collaboration; the concept is easily overextended |
+| Mechanism analysis | Moving from correlation to explanation | Ask what changes, through what pathway, and when it fails; run counterfactual tests (Pearl, 2009) | Mechanisms are hard to identify; higher levels have emergent regularities (Anderson, 1972) |
 
-## 数据处理
+## Data handling
 
-- **源域 → 目标域映射**：把映射写成两列对象、一列关系、一列「哪里不成立」；对象名可换占位符，关系不能丢 (Gentner, 1983; Hesse, 1966)。
-- **关系 vs 表面相似**：给每条对应标类型（关系 / 属性）；只有属性相似的降级为隐喻，不进论证 (Gentner & Markman, 1997; Reed et al., 1974)。
-- **反面案例 / disanalogy**：每个类比至少记一条负类比与源域失效条件；仿生学也只搬功能原理，不搬外观 (Hesse, 1966; Vincent et al., 2006)。
-- **术语对齐**：做术语表：术语 | 源学科定义 | 目标学科定义 | 例子；同词异义与只借词不借结构要标出 (Star & Griesemer, 1989; Sokal & Bricmont, 1998)。
-- **假设与适用边界记录**：登记源域假设、目标域是否成立、尺度与范围、失败信号；这是「边界」一列的可审计版【经验】。
-- **验证方案**：把 1–2 条可证伪推论写成目标域的数据 / 实验 / 原型检验，标基线、样本与判定标准 (Bartha, 2010; Repko & Szostak, 2017)。
+- **Source domain → target domain mapping**: write the mapping as two columns of objects, one column of relations, and
+  one column of "where it breaks"; object names can be replaced by placeholders, but relations cannot be dropped
+  (Gentner, 1983; Hesse, 1966).
+- **Relations vs surface similarity**: label each correspondence by type (relation / attribute); if only attributes
+  match, downgrade it to a metaphor and keep it out of the argument (Gentner & Markman, 1997; Reed et al., 1974).
+- **Negative cases / disanalogy**: for every analogy, record at least one negative analogy and the conditions under
+  which the source domain fails; biomimicry, too, transfers functional principles only, not appearance (Hesse, 1966;
+  Vincent et al., 2006).
+- **Terminology alignment**: build a glossary: term | source-discipline definition | target-discipline definition |
+  example; flag same word with different meanings and cases where the word was borrowed without the structure (Star &
+  Griesemer, 1989; Sokal & Bricmont, 1998).
+- **Record of assumptions and scope**: register the source-domain assumptions, whether they hold in the target domain,
+  the scale and range, and failure signals; this is the auditable version of the "boundary" column [Experience].
+- **Verification plan**: turn 1–2 falsifiable inferences into target-domain tests on data / experiments / prototypes, and
+  state the baseline, sample, and decision criterion (Bartha, 2010; Repko & Szostak, 2017).
 
-## 评价指标
+## Evaluation criteria
 
-| 指标 | 衡量什么 | 注意 |
+| Metric | What it measures | Caveat |
 |---|---|---|
-| 是否产生可检验新假设 / 新方法 | 迁移有没有产出目标域能检验的新命题、新工具 | 只写「借鉴了 X」不算；可证伪推论才算 (Bartha, 2010) |
-| 解释力 / 预测力增益 | 相对目标域基线是否解释更多、预测更准 | 同数据同预算比较；相关不等于因果 (Pearl, 2009) |
-| 新颖性 | 对目标领域是否是新问题、新机制、新组合 | 新名词不等于新洞见 (Klein, 1990; Sokal & Bricmont, 1998) |
-| 可行性 / 成本 | 搬运所需假设、数据、实验能否满足 | 源域条件不成立时成本会爆炸 (Hesse, 1966) |
-| 是否避开类比陷阱 | 有没有查表面相似、负类比与隐喻遮蔽 | 自评清单不等于外部检验 (Reed et al., 1974; Hesse, 1966) |
-| 目标域验证结果 | 在目标域数据 / 实验 / 原型上是否站得住 | 实验室到真实场景要另做；跨学科评价需多维 (Klein, 2008; Jacobs & Frickel, 2009) |
+| Produces testable new hypotheses / new methods | Whether the transfer yields new propositions or tools the target domain can test | Writing "we borrowed from X" does not count; only falsifiable inferences count (Bartha, 2010) |
+| Explanatory / predictive gain | Whether it explains more or predicts more accurately than the target-domain baseline | Compare on the same data and budget; correlation is not causation (Pearl, 2009) |
+| Novelty | Whether it is a new question, mechanism, or combination for the target field | A new label is not a new insight (Klein, 1990; Sokal & Bricmont, 1998) |
+| Feasibility / cost | Whether the assumptions, data, and experiments the transfer requires can be met | When source-domain conditions fail, costs explode (Hesse, 1966) |
+| Avoiding analogy traps | Whether surface similarity, negative analogies, and metaphorical concealment were checked | A self-assessment checklist is not an external test (Reed et al., 1974; Hesse, 1966) |
+| Results of target-domain verification | Whether it holds up on target-domain data / experiments / prototypes | Moving from lab to real setting requires separate work; interdisciplinary evaluation needs multiple dimensions (Klein, 2008; Jacobs & Frickel, 2009) |
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common saying | How the field sees it | Basis |
 |---|---|---|
-| 跨学科就是多找几个学科各写一段 | 拼盘不是整合，要看是否产生单一学科拿不出的东西 | (Klein, 1990; Repko & Szostak, 2017) |
-| 先统一术语和理论，再开始合作 | 交易区允许局部、实用的共同规则 | (Galison, 1997) |
-| 别的学科早研究透了，直接搬结论 | 搬的是关系结构，假设、边界、失败案例要一起搬 | (Hesse, 1966; Vincent et al., 2006) |
-| 两个问题看着像，方法就能通用 | 表面相似会诱发错误迁移 | (Reed et al., 1974; Gentner & Markman, 1997) |
-| 类比解释得通，机制就对了 | 类比是假设生成器，正确性要在目标域检验 | (Hesse, 1966; Bartha, 2010) |
-| 指标做高了、更有效了，就是科学贡献 | 先看领域板凳：是科学问题还是工程问题 | (Simon, 1969; Kuhn, 1962) |
-| 跨学科天然产出更高 | 定义、效果与制度假设需要经验检验 | (Jacobs & Frickel, 2009) |
-| 跨学科研究照搬单学科指标评 | 需要多维、适配的评价路径 | (Klein, 2008) |
+| Interdisciplinarity just means getting a few more disciplines to each write a section | A patchwork is not integration; check whether something is produced that no single discipline could deliver | (Klein, 1990; Repko & Szostak, 2017) |
+| Unify terminology and theory first, then start collaborating | Trading zones allow local, pragmatic shared rules | (Galison, 1997) |
+| Other fields have already studied this thoroughly; just copy their conclusions | What you transfer is relational structure; assumptions, boundaries, and failure cases must come too | (Hesse, 1966; Vincent et al., 2006) |
+| The two problems look alike, so the method should transfer | Surface similarity invites faulty transfer | (Reed et al., 1974; Gentner & Markman, 1997) |
+| If the analogy makes sense, the mechanism is right | Analogy is a hypothesis generator; correctness must be tested in the target domain | (Hesse, 1966; Bartha, 2010) |
+| Raised the metric and made it more effective—that is a scientific contribution | Check the field's bench first: a scientific problem or an engineering problem | (Simon, 1969; Kuhn, 1962) |
+| Interdisciplinarity is inherently more productive | Definitions, effects, and institutional assumptions need empirical testing | (Jacobs & Frickel, 2009) |
+| Evaluate interdisciplinary research by copying single-discipline metrics | It needs multidimensional, adapted evaluation paths | (Klein, 2008) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **跨学科是否真的更产出**（有争议）：倡导者强调知识生产模式变化与跨学科手册的整合方法 (Gibbons et al., 1994; Frodeman et al., 2017)；批判综述指出定义、效果与制度假设需要经验检验 (Jacobs & Frickel, 2009)。两派都要给。
-- **跨学科怎么评**（无共识）：Klein (2008) 综述多种评价路径；整合质量与「1+1>2」如何度量仍无公认指标【经验；初步】。
-- **结构映射能否解释真实科学类比**（框架主流，边界有争议）：实验室实验支撑关系映射 (Gentner, 1983)；科学史与日常语言研究强调表面相似、视觉与情境也起作用 (Hofstadter & Sander, 2013; Nersessian, 2008)。
-- **Mode 2 与超学科**（初步）：Gibbons et al. (1994) 是宏观论述，经验证据有限；超学科引入非学术参与者，常与跨学科混用【经验】。
-- **AI 能否降低跨学科检索门槛**（未定）：表内无文献；能降术语门槛，但不能替你判断「什么算好答案」【经验】。
+- **Whether interdisciplinarity really produces more** (contested): advocates emphasize changes in the mode of
+  knowledge production and the integration methods in the interdisciplinary handbook (Gibbons et al., 1994; Frodeman et
+  al., 2017); the critical review argues that definitions, effects, and institutional assumptions need empirical testing
+  (Jacobs & Frickel, 2009). Give both sides.
+- **How to evaluate interdisciplinary work** (no consensus): Klein (2008) reviews several evaluation approaches; how to
+  measure the quality of integration and "1 + 1 > 2" still has no agreed metric [Experience; preliminary].
+- **Can structure-mapping explain real scientific analogies?** (mainstream framework, contested boundaries): laboratory
+  experiments support relational mapping (Gentner, 1983); studies of the history of science and everyday language
+  emphasize that surface similarity, visual imagery, and context also play a role (Hofstadter & Sander, 2013;
+  Nersessian, 2008).
+- **Mode 2 and transdisciplinarity** (preliminary): Gibbons et al. (1994) is a macro-level argument with limited
+  empirical evidence; transdisciplinarity brings in non-academic participants and is often conflated with
+  interdisciplinarity [Experience].
+- **Can AI lower the barrier to cross-disciplinary search?** (unsettled): no literature in the table; it can lower the
+  terminology barrier, but it cannot judge "what counts as a good answer" for you [Experience].
 
-## 引用边界
+## Citation boundaries
 
-- Kuhn (1962)：科学史与哲学论述，不是对社会学意义上「学科」的实证比较；「范式」不等于每学科只有一个统一范式 (Abbott, 2001)。
-- Knorr Cetina, 1999：基于两个学科的实验室民族志，不能代表所有学科。
-- Becher & Trowler (2001)、Hacking (1992)、Whitley (2000)：访谈 / 哲学史 / 理论框架，不是对各学科当前实践的调查。
-- Lakatos (1970)、Laudan (1977)：哲学纲领，以物理学史为主要案例。
-- Simon (1969)、Stokes (1997)、Vincenti (1990)：哲学性论述与航空史案例，不是对具体工程实践的实证研究。
-- Galison (1997)、Star & Griesemer (1989)：粒子物理史与单一博物馆个案，概念后被泛化。
-- Repko & Szostak (2017)、Klein (1990)、Frodeman et al. (2017)：教科书式规范流程与手册总览，不是对所有跨学科项目的经验评估。
-- Gibbons et al. (1994)：宏观论述，经验证据有限；Jacobs & Frickel (2009)：以美国大学与人文社科证据为主。
-- Klein (2008)：评价文献综述，不是实证检验；跨学科评价指标尚无统一标准。
-- Gentner (1983)、Gentner & Markman (1997)：实验室类比实验与认知建模；Hesse (1966)、Bartha (2010)：科学哲学，不提供自动判定好类比的方法。
-- Vincent et al. (2006)：仿生学实践综述；Nersessian (2008)、Hofstadter & Sander (2013)：科学史与日常语言例证，不是受控实验。
-- Sokal & Bricmont (1998)：论战性著作，批评对象与代表性有争议；Mirowski (1989)：经济学思想史。
+- Kuhn (1962): a work of history and philosophy of science, not an empirical comparison of "disciplines" in the
+  sociological sense; "paradigm" does not mean that each discipline has a single unified paradigm (Abbott, 2001).
+- Knorr Cetina, 1999: laboratory ethnography based on two disciplines; does not represent all disciplines.
+- Becher & Trowler (2001), Hacking (1992), Whitley (2000): interviews / philosophical history / a theoretical framework,
+  not surveys of current practice in each discipline.
+- Lakatos (1970), Laudan (1977): philosophical programmes, with physics history as the main case.
+- Simon (1969), Stokes (1997), Vincenti (1990): philosophical argument and aviation-history cases, not empirical study of
+  concrete engineering practice.
+- Galison (1997), Star & Griesemer (1989): particle-physics history and a single museum case; the concepts were later
+  generalized.
+- Repko & Szostak (2017), Klein (1990), Frodeman et al. (2017): a textbook-style normative process and a handbook
+  overview, not an empirical evaluation of all interdisciplinary projects.
+- Gibbons et al. (1994): a macro-level argument with limited empirical evidence; Jacobs & Frickel (2009): evidence
+  mainly from US universities and the humanities / social sciences.
+- Klein (2008): a review of evaluation literature, not an empirical test; there is still no common standard for
+  interdisciplinary evaluation metrics.
+- Gentner (1983), Gentner & Markman (1997): laboratory analogy experiments and cognitive modeling; Hesse (1966), Bartha
+  (2010): philosophy of science that does not provide a method for automatically judging a good analogy.
+- Vincent et al. (2006): a review of biomimicry practice; Nersessian (2008), Hofstadter & Sander (2013): examples from
+  the history of science and everyday language, not controlled experiments.
+- Sokal & Bricmont (1998): a polemical work; the targets and representativeness of its critique are contested;
+  Mirowski (1989): intellectual history of economics.

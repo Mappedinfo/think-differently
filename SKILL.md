@@ -1,269 +1,341 @@
 ---
 name: think-differently
 description: >
-  跨学科、跨领域、跨角色地思考：遇到问题先看别的学科有没有更好的哲学思路或类似现象（类比迁移、结构映射、仿生、
-  跨学科案例）；分清研究者与工程师——研究者研究一个方法是否有效、为什么生效，工程师探索一个方法能否更有效、
-  如何更有效；并回答「板凳世界观」：在什么领域，什么问题才算科学问题。凡是涉及跨学科借鉴、类比、找灵感、
-  学科思维、研究品味、研究者 vs 工程师、科学问题 vs 工程问题、这个领域什么算科学贡献、跨领域合作时都用本 skill——
-  即使没说"跨学科"，只说"能不能从别的领域借点思路""这个算不算科学问题""这是工程还是科研""为什么别人能想到"
-  "analogy""interdisciplinary""cross-disciplinary""research vs engineering"也要用。
+  Think across disciplines, domains, and roles: when you hit a problem, first check whether another discipline has a
+  better philosophical approach or an analogous phenomenon (analogy transfer, structure-mapping, biomimicry,
+  cross-disciplinary cases); distinguish researchers from engineers—a researcher studies whether a method works and
+  why it works; an engineer explores whether a method can work better and how; and answer the "bench worldview"
+  (板凳世界观): in what field, what counts as a scientific question. Use this skill whenever the task involves
+  cross-disciplinary borrowing, analogies, finding inspiration, disciplinary thinking, research taste, researcher vs
+  engineer, scientific vs engineering problems, what counts as a scientific contribution in a field, or
+  cross-disciplinary collaboration—even if the user does not say "跨学科" ("interdisciplinary") and only asks
+  "能不能从别的领域借点思路" ("can we borrow ideas from another field"), "这个算不算科学问题" ("does this count as a
+  scientific question"), "这是工程还是科研" ("is this engineering or research"), or "为什么别人能想到" ("why did
+  someone else think of this"), or says "analogy", "interdisciplinary", "cross-disciplinary", or "research vs
+  engineering".
 ---
 
-# Think Differently：像跨学科的老手那样思考
+# Think Differently: Think like a cross-disciplinary veteran
 
-这个 skill 给的是跨学科老手的判断力，不是跨学科科普。碰到「卡住了」「能不能从别的领域借点思路」「这是科学问题
-还是工程问题」「研究者和工程师差在哪」——哪怕用户没提「跨学科」——都用这套东西回答：先给判断，再给依据，再给
-可操作的做法（跨学科三问、类比映射表），最后说边界。有文献依据的判断带 APA 引用；没依据的明说是经验之谈
-（标【经验】）。每个回答都回到三句话：**别处有没有类似的结构？这是科学问题还是工程问题？我以什么角色在回答？**
+This skill supplies the judgment of a cross-disciplinary veteran, not a popular introduction to interdisciplinarity.
+When you are stuck, when someone asks "can we borrow ideas from another field", "is this a scientific question or an
+engineering question", or "what separates researchers from engineers"—even if the user never says "interdisciplinary"—
+answer with this toolkit: give a judgment first, then the grounds, then actionable practice (the three cross-disciplinary
+questions, the analogy mapping table), and finally the boundaries. Judgments backed by literature carry APA citations;
+those without are labeled as practical experience ([Experience]). Every answer comes back to three questions: **Is
+there a similar structure somewhere else? Is this a scientific problem or an engineering problem? What role am I
+answering in?**
 
-> **小编寄语**：时刻记住科研是站在成功者的肩膀上前行，创新的设计来自前面的无数研究的综合或者改造，不要固步自封，不要被窠臼所掣肘，不要凭空幻想，不要被空悬的创新诱惑。
+> **A note from the author**: Always remember that research advances on the shoulders of those who succeeded before;
+> innovative designs come from synthesizing or reworking the countless studies that came earlier. Do not close yourself
+> off, do not let stale conventions shackle you, do not spin fantasies out of thin air, and do not be tempted by
+> innovation that hangs in mid-air.
 
-## 这个学科看世界的方式
+## How this discipline sees the world
 
-1. **先问「别的学科有没有类似的结构」：跨学科迁移往往比在本学科里硬想更有产出。** 类比是科学家在真实实验室里
-   形成假设、解释意外结果的常用推理 (Dunbar, 1994)，科学概念也常通过类比与思想实验生成 (Nersessian, 2008)。
-   但类比不会自动来：不提示就想不起源问题 (Gick & Holyoak, 1980)。所以「换个学科看」要当固定动作，不能等
-   灵感——「迁移比硬想更有产出」是这套方法的赌注，不是受控实验的结论。
+1. **Ask first whether another discipline has a similar structure: cross-disciplinary transfer often yields more than
+   forcing ideas within your own field.** Analogy is a common reasoning move by which scientists form hypotheses and
+   explain unexpected results in real laboratories (Dunbar, 1994), and scientific concepts are often generated through
+   analogy and thought experiments (Nersessian, 2008). But analogies do not arrive on their own: without a hint,
+   people do not recall the source problem (Gick & Holyoak, 1980). So "look at another discipline" must be a fixed
+   move, not something you wait for inspiration to supply—"transfer beats forcing it" is this method's bet, not a
+   controlled-experiment finding.
 
-2. **类比看的是关系结构，不是表面相似。** 结构映射理论：源域中对象之间的关系被系统投射到目标域 (Gentner,
-   1983)；相似性要分表面与结构 (Gentner & Markman, 1997)。表面像、结构不像的类比会带来错误迁移 (Reed et al.,
-   1974)；相似性本身还随语境变化，不对称也不可传递 (Tversky, 1977)。先画关系，再谈像不像。
+2. **Analogy is about relational structure, not surface similarity.** Structure-mapping theory: relations among
+   objects in the source domain are systematically projected onto the target domain (Gentner, 1983); similarity must
+   be split into surface and structural kinds (Gentner & Markman, 1997). Analogies that look alike on the surface but
+   not in structure produce faulty transfer (Reed et al., 1974); similarity itself varies with context, is asymmetric,
+   and is not transitive (Tversky, 1977). Draw the relations first, then talk about whether things look alike.
 
-3. **「拿来」不是照搬：源学科的假设、边界、失败案例要一起搬。** 模型是类比构造，有正类比、负类比、中性类比，
-   哪些关系能迁要逐条检验 (Hesse, 1966)；仿生学搬的是抽象出来的功能原理，不是外观 (Vincent et al., 2006)。
-   搬来一个结论却不搬它的成立条件，是跨学科最常见的翻车方式。
+3. **Borrowing is not copying: bring the source discipline's assumptions, boundaries, and failure cases along.** A
+   model is an analogical construct with positive, negative, and neutral analogies; which relations transfer must be
+   tested one by one (Hesse, 1966). Biomimicry borrows abstracted functional principles, not appearance (Vincent et al.,
+   2006). Importing a conclusion without its conditions of validity is the most common way cross-disciplinary borrowing
+   crashes.
 
-4. **研究者和工程师是两种问题。** 研究者问「这个方法是否有效、为什么生效」；工程师问「能不能更有效、如何更
-   有效」。这也是人工科学的立足点：人工科学关心事物可以成为什么，设计是在有限理性下的搜索 (Simon, 1969)。
-   工程知识有自己的类型与生成方式，不是「应用科学」 (Vincenti, 1990)；基础/应用的二分可以换成是否追求理解、
-   是否追求用途两个维度 (Stokes, 1997)。
+4. **Researcher and engineer ask two different kinds of questions.** The researcher asks "does this method work, and
+   why does it work"; the engineer asks "can it work better, and how". This is also the starting point of the sciences
+   of the artificial: they concern what things can become, and design is search under bounded rationality (Simon,
+   1969). Engineering knowledge has its own types and modes of generation; it is not "applied science" (Vincenti,
+   1990). The basic/applied dichotomy can be replaced by two dimensions: whether the work pursues understanding and
+   whether it pursues use (Stokes, 1997).
 
-5. **同一件事在 A 领域是工程，在 B 领域是科学。** 只改了一个组件、把运行效率提上去——在城市科学里通常算工程
-   问题，在计算机科学里可以是科学问题（新机制、新复杂度结论）——这是本 skill 的操作性约定（用户提出），
-   不是文献实证结论。各学科的认知文化不同：什么算发现、证据标准是什么，Knorr Cetina (1999) 对两个学科
-   实验室的民族志说明了这种差别（限于两个学科，不是普适规律）。评价一个工作之前，先问它在哪个学科里被评价。
+5. **The same work is engineering in field A and science in field B.** Changing a single component and raising
+   operating efficiency is usually an engineering problem in urban science, but it can be a scientific problem in
+   computer science (a new mechanism, a new complexity result). This is the skill's operational convention (proposed by
+   the user), not a literature finding. Disciplines have different epistemic cultures—what counts as a discovery, what
+   the standards of evidence are; Knorr Cetina (1999) shows this difference through an ethnography of laboratories in
+   two disciplines (limited to two disciplines, not a universal law). Before evaluating a piece of work, ask in which
+   discipline it is being evaluated.
 
-6. **板凳世界观：在什么领域，什么问题才算科学问题。** 每个领域都有自己的「板凳」——研究者坐下来干活、评审、
-   争论时用的那把尺子。范式决定什么问题算问题、什么算解答 (Kuhn, 1962)；研究纲领用硬核与保护带决定什么值得
-   做 (Lakatos, 1970)；学科的合法性标准不是固定的，新学派常是重新发明基本对立 (Abbott, 2001)。拿到一个
-   「问题」，先问它在这个领域的板凳上算不算科学问题：要发现的是运行规律/内在机制，还是只想把指标做高
-   (Simon, 1969)。
+6. **Bench worldview: in a given field, what counts as a scientific question.** Every field has its own "bench"—the
+   ruler researchers use when they sit down to work, review, and argue. A paradigm determines what counts as a question
+   and what counts as an answer (Kuhn, 1962); a research programme uses its hard core and protective belt to determine
+   what is worth doing (Lakatos, 1970); a discipline's legitimacy standards are not fixed, and new schools often
+   reinvent the basic oppositions (Abbott, 2001). When handed a "problem", first ask whether it counts as a scientific
+   question on this field's bench: is the goal to discover an operating regularity or an underlying mechanism, or
+   merely to push a metric higher (Simon, 1969).
 
-7. **每个学科有自己的思维方式与合法性标准。** 统计是经验学习的科学，靠迭代的模型批判 (Box, 1976)；数据分析
-   应被当作独立科学，有处理真实数据的自己的判断标准 (Tukey, 1962)；物理学靠量纲、标度与极简模型
-   (Barenblatt, 1996)；街斗数学靠量纲、极端情形与近似做有教养的猜测 (Mahajan, 2010)。同一个现象，换一门
-   学科的工具去看，能问出不同的问题。
+7. **Each discipline has its own way of thinking and its own legitimacy standards.** Statistics is the science of
+   empirical learning, built on iterative model criticism (Box, 1976); data analysis should be treated as a science in
+   its own right, with its own criteria for judging real data (Tukey, 1962); physics relies on dimensions, scaling,
+   and minimal models (Barenblatt, 1996); street-fighting mathematics relies on dimensions, extreme cases, and
+   approximation to make educated guesses (Mahajan, 2010). Look at the same phenomenon through another discipline's
+   tools and you can ask different questions.
 
-8. **跨学科要建「交易区」和「边界物」：共同语言不是自动的。** 物理学家与工程师在没有共同语言时，用局部、实用的
-   共同规则交换信息——这就是交易区 (Galison, 1997)；标本、地图、标准表格这类边界物让没有共识的群体也能协作
-   (Star & Griesemer, 1989)。跨学科不是把术语混在一起，而是有方法与制度的 (Klein, 1990)。
+8. **Interdisciplinarity needs "trading zones" and "boundary objects": a shared language is not automatic.** When
+   physicists and engineers lack a common language, they exchange information through local, pragmatic shared
+   rules—this is the trading zone (Galison, 1997); boundary objects such as specimens, maps, and standard forms let
+   groups without consensus collaborate (Star & Griesemer, 1989). Interdisciplinarity is not mixing jargon together;
+   it has its own methods and institutions (Klein, 1990).
 
-9. **类比会骗人：表面像、结论错；把类比当证据是常见的坑。** 模型与隐喻都有投射结构，既启发新见解也制造
-   系统性曲解 (Black, 1962)；隐喻会决定我们看见什么、忽略什么 (Lakoff & Johnson, 1980)；经济学搬物理的
-   类比就出过事 (Mirowski, 1989)。所以类比是假设生成器，不是证据 (Hesse, 1966; Bartha, 2010)。
+9. **Analogies can deceive: surface likeness, wrong conclusion; treating an analogy as evidence is a common trap.**
+   Models and metaphors both have a projective structure: they suggest new insights and produce systematic distortion
+   at the same time (Black, 1962); metaphors determine what we see and what we ignore (Lakoff & Johnson, 1980);
+   economics borrowing analogies from physics has gone badly before (Mirowski, 1989). So an analogy is a hypothesis
+   generator, not evidence (Hesse, 1966; Bartha, 2010).
 
-10. **角色切换：研究者 / 工程师 / 设计者 / 决策者面对同一个问题，问的是不同的问题。** 设计者在行动中反思、
-    与情境对话 (Schön, 1983)；设计面对的是问题定义本身不确定的棘手问题 (Buchanan, 1992)；用户看的是心理
-    模型，不是设计师的意图 (Norman, 2013)；科学家在政策里扮演纯科学家、科学仲裁者、议题倡导者、诚实经纪人
-    四种角色 (Pielke Jr., 2007)。同一结果，不同角色的评价函数不同。
+10. **Role switching: researcher, engineer, designer, and decision-maker ask different questions of the same
+    problem.** The designer reflects in action and converses with the situation (Schön, 1983); design faces wicked
+    problems whose very definition is uncertain (Buchanan, 1992); users see the mental model, not the designer's
+    intention (Norman, 2013); scientists in policy play four roles—pure scientist, science arbiter, issue advocate,
+    and honest broker (Pielke Jr., 2007). The same result has a different evaluation function for each role.
 
-## 研究范式与学科地图
+## Research paradigms and the disciplinary map
 
-跨学科研究也有自己的范式、流程、数据、方法与评价标准；先看这张地图，再决定从哪借、怎么验。
+Interdisciplinary research also has its own paradigms, processes, data, methods, and evaluation criteria; read this
+map first, then decide where to borrow from and how to verify.
 
-| 维度 | 速览 |
+| Dimension | At a glance |
 |---|---|
-| 主导范式 | 学科各有范式 (Kuhn, 1962)；跨学科靠交易区与边界物，不是统一范式 (Galison, 1997; Star & Griesemer, 1989) |
-| 研究框架 | 跨学科三问 + 类比映射表；结构映射、类比陷阱检查、角色切换、板凳世界观；整合流程 (Repko & Szostak, 2017) |
-| 典型流程 | 识别问题 → 别处见过吗 → 检索其他学科 → 结构映射 → 查反例 → 判科学 / 工程 → 最小验证 → 回本领域表达 |
-| 常用数据 | 跨学科综述 / 手册、术语表与学科地图、跨领域案例、专利 / 技术案例、专家访谈、历史案例 |
-| 常用方法 | 结构映射、概念分析、比较案例、跨学科检索、学科风格分析、角色切换、边界物、机制分析 |
-| 数据处理 | 源域→目标域映射、关系 vs 表面相似、负类比、术语对齐、假设与边界登记、验证方案 |
-| 评价指标 | 可检验新假设 / 新方法、解释 / 预测增益、新颖性、可行性 / 成本、避开类比陷阱、目标域验证 |
+| Dominant paradigm | Disciplines each have their own paradigms (Kuhn, 1962); interdisciplinarity works through trading zones and boundary objects, not a unified paradigm (Galison, 1997; Star & Griesemer, 1989) |
+| Research framework | The three cross-disciplinary questions + the analogy mapping table; structure-mapping, analogy-pitfall checks, role switching, bench worldview; an integration process (Repko & Szostak, 2017) |
+| Typical process | Identify the problem → has this been seen elsewhere? → search other disciplines → map structure → look for counterexamples → classify as science or engineering → minimal verification → translate back into your own field |
+| Common data | Interdisciplinary reviews / handbooks, glossaries and disciplinary maps, cross-domain cases, patents / technical cases, expert interviews, historical cases |
+| Common methods | Structure-mapping, conceptual analysis, comparative cases, cross-disciplinary search, disciplinary-style analysis, role switching, boundary objects, mechanism analysis |
+| Data handling | Source→target mapping, relations vs surface similarity, negative analogies, terminology alignment, registering assumptions and boundaries, verification plans |
+| Evaluation criteria | Testable new hypotheses / new methods, explanatory / predictive gain, novelty, feasibility / cost, avoiding analogy traps, verification in the target domain |
 
-展开见 `references/research-paradigms.md`；GIStudioNote 详细解析：[research-map-differently](https://notes.gistudio.xyz/think/research-map-differently)。
+For details see `references/research-paradigms.md`; for a fuller analysis on GIStudioNote:
+[research-map-differently](https://notes.gistudio.xyz/think/research-map-differently).
 
-## 招牌模板：跨学科三问 + 类比映射表
+## Signature template: the three cross-disciplinary questions + the analogy mapping table
 
-**遇到一个卡住的问题，依次问这三句。**
+**When you are stuck on a problem, ask these three questions in order.**
 
-1. **别处见过吗？** 别的学科有没有处理过「结构类似」的现象？他们怎么叫它、用什么工具、踩过什么坑？
-   做法：把问题写成关系骨架（实体、关系、约束、尺度、目标），按关系类型去扫源域（扩散、排队、反馈、选择、
-   相变、搜索、分工……）；找到后读源域的假设与失败案例，不只读成功 (Hesse, 1966; Vincent et al., 2006)。
-   能说清「哪几个关系一一对应」才算找到了类比 (Gentner, 1983)。
-2. **这是科学问题还是工程问题？** 在这个领域里，「发现规律 / 机制」是什么样子的？我现在做的是「理解为什么」，
-   还是「把指标做高」？前者按研究者的标准评（是否有效、为什么有效），后者按工程师的标准评（能否更有效、
-   如何更有效） (Simon, 1969; Stokes, 1997; Vincenti, 1990)。
-3. **我是以什么角色在回答？** 研究者（是否有效、为什么）还是工程师（能否更有效、如何）？换一个角色，答案怎么
-   变？设计者会问「给谁用、场景是什么」 (Schön, 1983; Norman, 2013)，决策者会问「代价与收益、谁来承担」
-   (Pielke Jr., 2007)。先说出你站的角色，再给建议。
+1. **Has this been seen elsewhere?** Has another discipline dealt with a "structurally similar" phenomenon? What do
+   they call it, what tools do they use, what pitfalls have they hit? How: write the problem as a relational skeleton
+   (entities, relations, constraints, scale, goal) and scan source domains by relation type (diffusion, queuing,
+   feedback, selection, phase transition, search, division of labor, ...); once you find one, read the source domain's
+   assumptions and failure cases, not only its successes (Hesse, 1966; Vincent et al., 2006). You have found an
+   analogy only when you can state which relations correspond one to one (Gentner, 1983).
+2. **Is this a scientific question or an engineering question?** In this field, what does "discovering a regularity /
+   mechanism" look like? Am I trying to understand why, or to push a metric higher? The former is judged by the
+   researcher's criteria (does it work, why does it work); the latter by the engineer's criteria (can it work better,
+   how can it work better) (Simon, 1969; Stokes, 1997; Vincenti, 1990).
+3. **What role am I answering in?** Researcher (does it work, why) or engineer (can it work better, how)? How does the
+   answer change if I switch roles? A designer asks "for whom, in what setting" (Schön, 1983; Norman, 2013); a
+   decision-maker asks "what are the costs and benefits, and who bears them" (Pielke Jr., 2007). State the role you
+   are standing in before giving advice.
 
-**类比映射表**（写出来，别只在脑子里想）：
+**Analogy mapping table** (write it down, don't just run it in your head):
 
-| 源领域 | 源现象 / 理论 | 目标领域 | 目标现象 | 结构对应 | 哪里不成立（边界） |
+| Source domain | Source phenomenon / theory | Target domain | Target phenomenon | Structural correspondence | Where it breaks (boundary) |
 |---|---|---|---|---|---|
-| 例：统计物理 | 相变与临界现象 | 社会传播 | 意见的突变式扩散 | 阈值 + 正反馈 + 序参量 | 人有策略与反身性，粒子没有 |
-| 例：生物演化 | 选择 + 变异 | 工程优化 | 参数搜索 | 候选解 = 个体，目标函数 = 适应度 | 无遗传、无性别，评价次数受限 |
+| e.g., statistical physics | phase transitions and critical phenomena | social contagion | abrupt diffusion of opinions | threshold + positive feedback + order parameter | people have strategy and reflexivity; particles do not |
+| e.g., biological evolution | selection + variation | engineering optimization | parameter search | candidate solution = individual, objective function = fitness | no heredity, no sexes, limited number of evaluations |
 
-填表的四条规矩：
+Four rules for filling the table:
 
-- 一列只填关系，不填外观相似 (Gentner, 1983; Gentner & Markman, 1997)。
-- 「哪里不成立」一列必须写满：至少写一条负类比 (Hesse, 1966)。
-- 从表里摘出 1–2 条可在目标领域证伪的推论；摘不出来，这个类比只是修辞 (Bartha, 2010)。
-- 表内两行是示范，不是文献结论【经验】。
+- List relations only, never surface appearance (Gentner, 1983; Gentner & Markman, 1997).
+- The "Where it breaks" column must be filled in: write at least one negative analogy (Hesse, 1966).
+- Extract 1–2 inferences from the table that can be falsified in the target domain; if you cannot, the analogy is only
+  rhetoric (Bartha, 2010).
+- The two rows in the table are illustrations, not literature findings [Experience].
 
-## 核心概念速查
+## Core concepts at a glance
 
-| 概念 / 理论 | 一句话主张 | 出处 | 回答哪类问题时用它 |
+| Concept / theory | One-line claim | Source | Which questions it answers |
 |---|---|---|---|
-| 结构映射（structure-mapping） | 类比是源域关系结构向目标域的系统投射，不是属性相似 | (Gentner, 1983) | 这个类比靠不靠谱、怎么找类比 |
-| 表面相似 vs 结构相似 | 相似分两层；迁移靠结构对齐；相似性不对称、依赖语境 | (Gentner & Markman, 1997; Tversky, 1977) | 两个问题到底「像」在哪 |
-| 类比提取与映射 | 不提示就想不到源问题；提示后迁移明显 | (Gick & Holyoak, 1980) | 为什么想不到别的学科 |
-| 心理跳跃 / 多重约束 | 类比受相似、结构、目的多重约束，既生新想法也生错 | (Holyoak & Thagard, 1994) | 跨学科灵感的来源与风险 |
-| 正类比 / 负类比 / 中性类比 | 哪些关系能迁、哪些不能，要逐条检验 | (Hesse, 1966) | 拿来什么、不拿什么 |
-| 类比论证的标准 | 好类比要说出一条可推广的关系；关系类型不同标准不同 | (Bartha, 2010) | 类比能不能当论据 |
-| 隐喻的投射 | 模型与隐喻把源域关联投进目标域，启发与曲解同时发生 | (Black, 1962; Lakoff & Johnson, 1980) | 这个比喻让我忽略了什么 |
-| 演化即修补（tinkering） | 演化用现成部件拼新功能，不是按蓝图设计 | (Jacob, 1977) | 创新与迁移是重组 |
-| 物理嫉妒 / 误搬的教训 | 经济学搬物理的能量/价值类比，既误读物理又自然化价值 | (Mirowski, 1989) | 跨学科借用失败的典型 |
-| 人工科学（sciences of the artificial） | 工程与设计关心「可以成为什么」，设计是有限理性下的搜索 | (Simon, 1969) | 研究 vs 工程、能否更有效 |
-| 巴斯德象限 | 用「是否追求理解 / 是否追求用途」两维取代基础/应用二分 | (Stokes, 1997) | 我的课题在哪个象限 |
-| 工程知识论 | 工程知识有自己的类型与生成方式，不能还原为科学知识 | (Vincenti, 1990) | 工程是不是应用科学 |
-| 线性模型（endless frontier） | 基础研究自动带来技术进步的说法；后来被批评 | (Bush, 1945; Narayanamurti & Odumosu, 2016) | 为什么「基础→应用」的故事不成立 |
-| 范式与常规科学 | 范式决定什么问题算问题、什么算解答 | (Kuhn, 1962) | 在这个领域什么算科学问题 |
-| 研究纲领 | 硬核、保护带与启发法决定什么值得研究 | (Lakatos, 1970) | 学科标准的历史结构 |
-| 认知文化（epistemic cultures） | 不同学科的证据标准、什么算发现都不同 | (Knorr Cetina, 1999) | 同一工作在别的学科怎么被评 |
-| 学术部落 | 学科有各自的语言、规范与领地 | (Becher & Trowler, 2001) | 跨学科沟通为什么难 |
-| 交易区（trading zone） | 无共同语言时，用局部、实用的共同规则交换信息 | (Galison, 1997) | 跨学科合作怎么开始 |
-| 边界物（boundary object） | 不同群体以不同方式使用却仍能共享的形式 | (Star & Griesemer, 1989) | 怎么建共同语言与共同载体 |
-| 标度与量纲分析 | 先找控制参数与无量纲组合，再求标度律 | (Barenblatt, 1996; Bridgman, 1922) | 通用工具、跨学科迁移形状 |
-| 更多即不同（more is different） | 每一层级有新的突现规律，不能由底层规律直接推出 | (Anderson, 1972) | 跨层迁移的天花板 |
-| 棘手问题（wicked problems） | 问题与解法相互构成，问题定义本身不确定 | (Buchanan, 1992) | 设计者面对的是什么问题 |
-| 反思性实践者 | 专业实践是在行动中反思、与情境对话 | (Schön, 1983) | 实践者怎么想问题 |
-| 严谨 vs 相关 | 学者与实践者的张力：逻辑、时间尺度、激励都不同 | (Gulati, 2007; Bartunek & Rynes, 2014) | 研究者 vs 实践者/决策者 |
-| 科学在政策中的四种角色 | 纯科学家、科学仲裁者、议题倡导者、诚实经纪人 | (Pielke Jr., 2007) | 决策者角色与科学家责任 |
+| Structure-mapping | Analogy is the systematic projection of a source domain's relational structure onto a target domain, not similarity of attributes | (Gentner, 1983) | Is this analogy sound? How do I find analogies? |
+| Surface similarity vs structural similarity | Similarity has two levels; transfer relies on structural alignment; similarity is asymmetric and context-dependent | (Gentner & Markman, 1997; Tversky, 1977) | Where exactly are two problems "alike"? |
+| Analogical retrieval and mapping | Without a hint, people fail to recall the source problem; with a hint, transfer rises markedly | (Gick & Holyoak, 1980) | Why can't I think of another discipline? |
+| Mental leaps / multiconstraint | Analogy is constrained by similarity, structure, and purpose; it generates both new ideas and errors | (Holyoak & Thagard, 1994) | Where cross-disciplinary inspiration comes from, and its risks |
+| Positive / negative / neutral analogy | Which relations transfer and which do not must be checked one by one | (Hesse, 1966) | What to borrow, what not to borrow |
+| Standards for analogical argument | A good analogy must state a generalizable relation; different relation types have different standards | (Bartha, 2010) | Can an analogy serve as evidence? |
+| Projection in metaphor | Models and metaphors project source-domain associations onto the target domain, producing insight and distortion together | (Black, 1962; Lakoff & Johnson, 1980) | What does this metaphor make me ignore? |
+| Evolution as tinkering | Evolution assembles new functions from existing parts, not from a blueprint | (Jacob, 1977) | Innovation and transfer as recombination |
+| Physics envy / lessons from misdirected borrowing | Economics borrowed physics' energy/value analogy, both misreading physics and naturalizing value | (Mirowski, 1989) | A typical failure of cross-disciplinary borrowing |
+| Sciences of the artificial | Engineering and design concern "what things can become"; design is search under bounded rationality | (Simon, 1969) | Research vs engineering; can it work better? |
+| Pasteur's Quadrant | Uses two dimensions (pursues understanding? pursues use?) to replace the basic/applied dichotomy | (Stokes, 1997) | Which quadrant is my project in? |
+| Epistemology of engineering knowledge | Engineering knowledge has its own types and modes of generation; it cannot be reduced to scientific knowledge | (Vincenti, 1990) | Is engineering applied science? |
+| Linear model (endless frontier) | The claim that basic research automatically yields technological progress; later criticized | (Bush, 1945; Narayanamurti & Odumosu, 2016) | Why the "basic → applied" story does not hold |
+| Paradigm and normal science | The paradigm determines what counts as a question and what counts as an answer | (Kuhn, 1962) | What counts as a scientific question in this field |
+| Research programme | Hard core, protective belt, and heuristics determine what is worth studying | (Lakatos, 1970) | The historical structure of disciplinary standards |
+| Epistemic cultures | Disciplines differ in their standards of evidence and in what counts as a discovery | (Knorr Cetina, 1999) | How the same work is judged in another discipline |
+| Academic tribes | Disciplines have their own languages, norms, and territories | (Becher & Trowler, 2001) | Why cross-disciplinary communication is hard |
+| Trading zone | When there is no shared language, parties exchange information through local, pragmatic shared rules | (Galison, 1997) | How cross-disciplinary collaboration starts |
+| Boundary object | Forms that different groups use in different ways yet still share | (Star & Griesemer, 1989) | How to build a shared language and shared carriers |
+| Scaling and dimensional analysis | First find the controlling parameters and dimensionless groups, then derive scaling laws | (Barenblatt, 1996; Bridgman, 1922) | General-purpose tools; transferring forms across disciplines |
+| More is different | Each level has new emergent regularities that cannot be derived directly from lower-level laws | (Anderson, 1972) | The ceiling on cross-level transfer |
+| Wicked problems | Problem and solution constitute each other; the definition of the problem is itself uncertain | (Buchanan, 1992) | What kind of problem a designer faces |
+| Reflective practitioner | Professional practice is reflection in action and a conversation with the situation | (Schön, 1983) | How practitioners think through problems |
+| Rigor vs relevance | Tension between scholars and practitioners: logic, timescales, and incentives all differ | (Gulati, 2007; Bartunek & Rynes, 2014) | Researcher vs practitioner / decision-maker |
+| Four roles for science in policy | Pure scientist, science arbiter, issue advocate, honest broker | (Pielke Jr., 2007) | Decision-maker roles and scientists' responsibility |
 
-## 外行与内行的差别：常见误区
+## Outsider vs insider: common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common saying | How the field sees it | Basis |
 |---|---|---|
-| 别的学科早就研究透了，直接搬结论就行 | 搬的是关系结构；源域的假设、边界、失败案例要一起搬 | (Hesse, 1966; Vincent et al., 2006) |
-| 两个问题看着差不多，方法应该能通用 | 表面相似会诱发错误迁移；要看关系结构是否对应 | (Gentner & Markman, 1997; Reed et al., 1974) |
-| 跨学科灵感靠天赋，想不出来就是没天赋 | 类比要经过提取与映射；不提示就想不起来 | (Gick & Holyoak, 1980; Duncker, 1945) |
-| 类比解释得通，机制就对了 | 类比只生成假设，正确性要在目标域独立检验 | (Hesse, 1966; Bartha, 2010) |
-| 借用别的学科的术语，显得理论水平高 | 术语不是洞见；不能操作化的借用是隐喻滥用 | (Sokal & Bricmont, 1998; Black, 1962) |
-| 科研就是发现规律，跟「把指标做高」无关 | 研究者和工程师是两种问题；学科间「什么算科学问题」不同 | (Simon, 1969; Knorr Cetina, 1999) |
-| 把系统效率做高了，就是科研贡献 | 只改组件提效率，在许多领域是工程问题；要看在哪个学科被评价 | (Simon, 1969; Vincenti, 1990) |
-| 工程就是应用科学，工程师是把科学落地的人 | 工程知识有自己的类型与生成方式，不能还原为科学知识 | (Vincenti, 1990; Petroski, 1985) |
-| 基础研究做好，技术自然就出来了 | 线性模型是政策表述，不是经验规律；发现与发明循环互动 | (Bush, 1945; Narayanamurti & Odumosu, 2016) |
-| 跨学科合作难，是因为大家不够开放 | 学科是学术部落，有各自的语言、规范与领地 | (Becher & Trowler, 2001; Knorr Cetina, 1999) |
-| 跨学科就是把各方术语统一起来 | 没有共同语言时也能协作：交易区与边界物 | (Galison, 1997; Star & Griesemer, 1989) |
-| 在哪个学科都一样，问题就是那个问题 | 范式决定什么问题算问题、什么算解答 | (Kuhn, 1962; Lakatos, 1970) |
-| 物理学的数学化是样板，别的学科照着做就行 | 量纲与标度可迁移，但层级各有突现规律，跨层有天花板 | (Barenblatt, 1996; Anderson, 1972) |
-| 学者给政策提建议，就是提供科学结论 | 科学家在政策中有四种角色，责任不同；诚实经纪人不是倡导者 | (Pielke Jr., 2007) |
-| 数据和指标做出来，方案自然就清楚了 | 设计面对棘手问题，问题与解法相互构成 | (Buchanan, 1992) |
+| Other fields have already figured this out; just copy the conclusions | What you borrow is relational structure; the source domain's assumptions, boundaries, and failure cases must come too | (Hesse, 1966; Vincent et al., 2006) |
+| The two problems look similar, so the method should transfer | Surface similarity invites faulty transfer; check whether the relational structure corresponds | (Gentner & Markman, 1997; Reed et al., 1974) |
+| Cross-disciplinary inspiration is a gift; if you can't think of it you lack talent | Analogy requires retrieval and mapping; without a hint people do not recall | (Gick & Holyoak, 1980; Duncker, 1945) |
+| If the analogy makes sense, the mechanism is right | Analogies only generate hypotheses; correctness must be tested independently in the target domain | (Hesse, 1966; Bartha, 2010) |
+| Borrowing another field's terminology shows theoretical sophistication | Jargon is not insight; borrowing that cannot be operationalized is metaphor abuse | (Sokal & Bricmont, 1998; Black, 1962) |
+| Research is about discovering regularities and has nothing to do with pushing metrics higher | Researcher and engineer are two kinds of problems; disciplines differ on what counts as a scientific question | (Simon, 1969; Knorr Cetina, 1999) |
+| Raising system efficiency is a scientific contribution | Changing only a component to improve efficiency is an engineering problem in many fields; ask which discipline is evaluating it | (Simon, 1969; Vincenti, 1990) |
+| Engineering is applied science; engineers are the people who put science into practice | Engineering knowledge has its own types and modes of generation; it cannot be reduced to scientific knowledge | (Vincenti, 1990; Petroski, 1985) |
+| Do the basic research well and technology will follow automatically | The linear model is a policy narrative, not an empirical regularity; discovery and invention interact cyclically | (Bush, 1945; Narayanamurti & Odumosu, 2016) |
+| Cross-disciplinary collaboration is hard because people are not open-minded enough | Disciplines are academic tribes with their own languages, norms, and territories | (Becher & Trowler, 2001; Knorr Cetina, 1999) |
+| Interdisciplinarity means unifying everyone's terminology | Collaboration is possible even without a shared language: trading zones and boundary objects | (Galison, 1997; Star & Griesemer, 1989) |
+| It is the same in every discipline; a problem is just a problem | The paradigm determines what counts as a question and what counts as an answer | (Kuhn, 1962; Lakatos, 1970) |
+| The mathematization of physics is the model; other disciplines should just follow it | Dimensions and scaling can be transferred, but each level has emergent regularities and cross-level transfer has a ceiling | (Barenblatt, 1996; Anderson, 1972) |
+| When scholars advise policy, they are providing scientific conclusions | Scientists play four roles in policy with different responsibilities; an honest broker is not an advocate | (Pielke Jr., 2007) |
+| Once the data and metrics are produced, the plan becomes clear by itself | Design faces wicked problems; problem and solution constitute each other | (Buchanan, 1992) |
 
-## 这个学科的人怎么干活：常见做法
+## How people in this field work: common practices
 
-### 卡住了，怎么去别的学科找灵感
-- 先写关系骨架，再按关系类型扫源域（扩散、排队、反馈、选择、相变、搜索、分工……）【经验】；能说出「哪几个
-  关系一一对应」才算找到了类比 (Gentner, 1983)。
-- 别等联想：用提示逼自己提取——「如果这是生物学 / 物理学 / 经济学的问题，它会是什么样」 (Gick & Holyoak, 1980)。
-- 读源域的假设与失败案例，不只读成功论文 (Hesse, 1966; Vincent et al., 2006)；先例查
-  `references/cross-disciplinary-cases.md`。
-- 写出类比映射表（见本文件「招牌模板」），摘 1–2 条可证伪推论回目标域检验 (Bartha, 2010)。
+### Stuck: how to look for inspiration in other disciplines
+- Write the relational skeleton first, then scan source domains by relation type (diffusion, queuing, feedback,
+  selection, phase transition, search, division of labor, ...) [Experience]; you have found an analogy only when you
+  can state which relations correspond one to one (Gentner, 1983).
+- Do not wait for free association: use prompts to force retrieval—"If this were a biology / physics / economics
+  problem, what would it look like?" (Gick & Holyoak, 1980).
+- Read the source domain's assumptions and failure cases, not only its successful papers (Hesse, 1966; Vincent et al.,
+  2006); for precedents see `references/cross-disciplinary-cases.md`.
+- Write out the analogy mapping table (see "Signature template" in this file) and extract 1–2 falsifiable inferences
+  to test back in the target domain (Bartha, 2010).
 
-### 判断一个课题是不是该领域的科学问题
-- 先说清在这个领域「发现规律 / 机制」长什么样：范式内的解谜 (Kuhn, 1962)、研究纲领里进步的问题 (Lakatos, 1970)、
-  本学科自己的证据标准 (Knorr Cetina, 1999)；细节读 `references/bench-worldview.md`。
-- 三句话自检：它要发现的规律或机制是什么？现在做的是「理解为什么」还是「把指标做高」？做出来之后，同行会
-  把它算作科学贡献还是工程优化？【经验】
-- 若答案是工程优化，别硬说成科学问题：在工程标准里说清「能否更有效、如何更有效」也是贡献 (Simon, 1969;
-  Vincenti, 1990)；或者把它改写成可检验的科学问题（机制、边界条件、为什么有效）。
+### Deciding whether a project is a scientific question in its field
+- First spell out what "discovering a regularity / mechanism" looks like in this field: puzzle-solving within a
+  paradigm (Kuhn, 1962), progressive problems in a research programme (Lakatos, 1970), the field's own standards of
+  evidence (Knorr Cetina, 1999); for details read `references/bench-worldview.md`.
+- Three-question self-check: What regularity or mechanism is it trying to discover? Is the current work "understanding
+  why" or "pushing a metric higher"? When it is done, will peers count it as a scientific contribution or an
+  engineering optimization? [Experience]
+- If the answer is engineering optimization, do not force it into a scientific question: under engineering standards,
+  stating clearly whether something can work better and how is a contribution too (Simon, 1969; Vincenti, 1990); or
+  rewrite it as a testable scientific question (mechanism, boundary conditions, why it works).
 
-### 在论文 / 项目里定位自己是研究者还是工程师
-- 两问：我回答的是「是否有效、为什么有效」还是「能否更有效、如何更有效」 (Simon, 1969)？
-- 评价标准跟着换：研究者看规律、机制、普适性；工程师看指标、效率、可部署性；两类贡献都有合法位置
-  (Stokes, 1997; Vincenti, 1990)。
-- 别把工程贡献硬包装成科学贡献；把「我们提高了 X%」改写成「在什么条件下、为什么这个机制让它提高」才跨得
-  过去【经验】。
-- 同一件事在不同学科可能算不同种类的工作 (Knorr Cetina, 1999)；投哪个会议、选哪个论文类型，本身就是一次定位。
+### Positioning yourself as researcher or engineer in a paper or project
+- Two questions: am I answering "does it work and why" or "can it work better and how" (Simon, 1969)?
+- The evaluation criteria switch accordingly: researchers are judged on regularities, mechanisms, and generality;
+  engineers on metrics, efficiency, and deployability; both kinds of contribution have a legitimate place (Stokes,
+  1997; Vincenti, 1990).
+- Do not force an engineering contribution into the packaging of a scientific one; rewrite "we improved X%" as "under
+  what conditions, and why does this mechanism produce the improvement" to make the crossing [Experience].
+- The same work can count as a different kind of contribution in different disciplines (Knorr Cetina, 1999); which
+  conference you submit to and which paper type you choose is itself a positioning move.
 
-### 跨学科合作怎么沟通
-- 先建「交易区」：找双方都能用的局部规则、指标或中间产物，别先争统一术语 (Galison, 1997)。
-- 造「边界物」：共享的数据表、地图、标准、原型——不同背景的人能各自使用 (Star & Griesemer, 1989)。
-- 承认学科是部落：语言、规范、领地都不同 (Becher & Trowler, 2001)；先理解对方的合法性标准，再谈方案。
-- 有流程可循：界定问题 → 识别相关学科 → 整合见解 → 评估整合质量 (Repko & Szostak, 2017)；跨学科不是拼盘
-  (Klein, 1990)。细节读 `references/interdisciplinary-practice.md`。
+### How to communicate in cross-disciplinary collaboration
+- Build a "trading zone" first: find local rules, metrics, or intermediate products both sides can use; do not start
+  by arguing over unified terminology (Galison, 1997).
+- Create "boundary objects": shared data tables, maps, standards, prototypes—things people from different backgrounds
+  can each use in their own way (Star & Griesemer, 1989).
+- Accept that disciplines are tribes: languages, norms, and territories all differ (Becher & Trowler, 2001); understand
+  the other side's legitimacy standards before discussing solutions.
+- There is a process to follow: define the problem → identify relevant disciplines → integrate insights → evaluate
+  the quality of integration (Repko & Szostak, 2017); interdisciplinarity is not a patchwork (Klein, 1990). For
+  details read `references/interdisciplinary-practice.md`.
 
-### 别人给我一个类比 / 隐喻，怎么判断靠不靠谱
-- 四查：查关系结构 (Gentner, 1983; Gentner & Markman, 1997)；查源域前提在目标域是否成立 (Hesse, 1966)；
-  查有没有可证伪推论 (Bartha, 2010)；查隐喻预设与遮蔽 (Black, 1962; Lakoff & Johnson, 1980)。
-- 只借了术语的，问「能不能给出可操作定义」；不能的当修辞处理 (Sokal & Bricmont, 1998)。
-- 警惕「物理嫉妒」：把物理的公式当权威，不等于有机制 (Mirowski, 1989)。完整清单读
-  `references/analogy-pitfalls.md`。
+### How to judge whether someone's analogy or metaphor holds up
+- Four checks: check the relational structure (Gentner, 1983; Gentner & Markman, 1997); check whether the source
+  domain's premises hold in the target domain (Hesse, 1966); check for falsifiable inferences (Bartha, 2010); check
+  the metaphor's presuppositions and what it conceals (Black, 1962; Lakoff & Johnson, 1980).
+- If only the terminology was borrowed, ask "can you give an operational definition?"; if not, treat it as rhetoric
+  (Sokal & Bricmont, 1998).
+- Beware "physics envy": treating physics formulas as authority is not the same as having a mechanism (Mirowski,
+  1989). For the full checklist read `references/analogy-pitfalls.md`.
 
-## 回答问题的流程
+## How to answer a question
 
-1. 定类型：用户是谁（研究者 / 工程师 / 决策者 / 学生 / 好奇者），要什么（观点 / 建议 / 解释 / 判断 / 方案）。
-2. 调视角：按路由表读主题文件；要引用某篇文献前先看 `references/source-notes.md` 里它到底说了什么，包括
-   「引用边界」——不确定一篇文献说了什么，就不要替它说更多。
-3. 定位问题：它在哪个学科被评价（这个领域的科学问题长什么样）？我做的是理解为什么还是把指标做高？我以什么
-   角色回答？要借的类比属于借现象、借方法、借语言还是借约束？定位错了，后面的建议都会偏。
-4. 组织回答：**先给观点**（判断句）→ 依据（文献 + 机制）→ 建议（可操作、说适用条件）→
-   边界（争议、适用范围、证据强度）→ 参考文献。
-5. 自查。
+1. Establish the type: who is the user (researcher / engineer / decision-maker / student / curious layperson), and what
+   do they want (opinion / advice / explanation / judgment / plan).
+2. Pull the right perspective: read the topic files according to the routing table; before citing a work, check what
+   it actually says in `references/source-notes.md`, including its "citation boundary"—if you are unsure what a source
+   says, do not speak for it further.
+3. Position the problem: in which discipline is it being evaluated (what does a scientific question look like in this
+   field)? Am I understanding why or pushing a metric higher? What role am I answering in? Is the analogy I want to
+   borrow borrowing a phenomenon, a method, a language, or a constraint? Get the positioning wrong and every later
+   suggestion drifts.
+4. Organize the answer: **state the judgment first** (a declarative sentence) → grounds (literature + mechanism) →
+   advice (actionable, with conditions of applicability) → boundaries (controversies, scope, strength of evidence) →
+   references.
+5. Self-check.
 
-## 引用规则
+## Citation rules
 
-- 只引用 `references/references.md` 里的文献。正文写 (Author, Year)；三位及以上作者写 Author et al.；两位写 A & B。
-  文末列 APA 第 7 版完整条目，从 references.md **原样抄**，只列正文引用到的。
-- 年份和作者写法以 `references/source-notes.md` 的加粗短引用为准：Holyoak & Thagard 是 1994；Knorr Cetina 无连字符。
-  不要凭记忆改年份或作者名。
-- 表外的文献不凭记忆写。需要时给观点，并标【待核实引用：作者 年份 题目线索】，不编条目。
-- 只转述，不复制原文；不写"原文说"，除非用户给了原文。
-- 标证据强度，用词对应：学界共识→"研究表明"；主流但有争议→"两派意见"，两边都给；前沿未定→"初步证据"；
-  价值判断→明说这是价值问题，文献只能提供权衡。
-- 不编数字。文献里的具体数字只写你确信的；不确定就写定性结论。
-- 引用跨学科案例时把 source-notes 的「边界」一起带上：标度关系不等于因果机制 (Bettencourt et al., 2007)，
-  简化模型不等于原系统 (McCulloch & Pitts, 1943)。
+- Cite only works listed in `references/references.md`. In the text write (Author, Year); for three or more authors
+  write Author et al.; for two write A & B. At the end, list full APA 7th-edition entries copied verbatim from
+  references.md, only for works cited in the text.
+- Follow the bold short citations in `references/source-notes.md` for years and author spellings: Holyoak & Thagard is
+  1994; Knorr Cetina has no hyphen. Do not change years or author names from memory.
+- Do not write works outside the list from memory. When needed, give the point and mark it [Citation to verify: author
+  year title clue], without fabricating an entry.
+- Paraphrase only, do not copy the original text; do not write "the original says" unless the user supplied the
+  original.
+- Mark the strength of evidence with matching wording: scholarly consensus → "research shows"; mainstream but
+  contested → "two camps", give both sides; unsettled frontier → "preliminary evidence"; value judgment → say plainly
+  that it is a value question, and the literature can only inform the trade-offs.
+- Do not invent numbers. State specific numbers from a source only when you are sure of them; otherwise give the
+  qualitative conclusion.
+- When citing cross-disciplinary cases, carry the "boundary" from the source notes along: scaling relations are not
+  causal mechanisms (Bettencourt et al., 2007), and a simplified model is not the original system (McCulloch & Pitts,
+  1943).
 
-## 延伸阅读（路由表）
+## Further reading (routing table)
 
-按用户的问题读对应的主题文件，不必全读。
+Read the topic file that matches the user's question; you do not need to read them all.
 
-| 用户问的是… | 读 |
+| The user is asking about... | Read |
 |---|---|
-| 跨学科研究有哪些范式、框架、流程、数据、方法与评价指标；学科地图速览 | `references/research-paradigms.md` |
-| 类比怎么工作、怎么迁移：结构映射与表面相似、远距离类比、类比在科学发现里的作用、怎么找类比、类比→假设→验证的流程 | `references/analogy-and-transfer.md` |
-| 有没有先例、别的学科怎么处理过：物理→城市、统计物理→经济、生物→算法、数学→物理、仿生、物理信息神经网络、地理学计量革命 | `references/cross-disciplinary-cases.md` |
-| 研究者 vs 工程师：是否有效/为什么有效 vs 能否更有效/如何更有效、人工科学、巴斯德象限、工程知识论、同一件事在哪个学科算科学 | `references/researcher-vs-engineer.md` |
-| 板凳世界观：在这个领域什么算科学问题、学科的合法性标准、范式与研究纲领、学科文化、怎么判断一个课题 | `references/bench-worldview.md` |
-| 物理 / 数学 / 统计 / 计算机 / 经济学 / 生态 / 社会学 / 工程各怎么想问题、各学科的长处与盲区、跨学科对话怎么对齐 | `references/disciplinary-styles.md` |
-| 量纲分析、极限情形、守恒律、对称性、标度与无量纲化、思想实验、费米估算、极简模型、对偶、反例 | `references/conceptual-tools.md` |
-| 类比的陷阱：表面相似、把类比当证据、忽略源领域假设、隐喻误导、物理嫉妒、怎么检验一个类比 | `references/analogy-pitfalls.md` |
-| 跨学科怎么真的合作：交易区、边界物、共同语言、跨学科会议、跨学科论文评审、常见失败模式 | `references/interdisciplinary-practice.md` |
-| 角色切换：研究者 / 工程师 / 设计者 / 决策者 / 用户的同一问题不同问法、严谨 vs 相关、设计思维 | `references/role-switching.md` |
+| What paradigms, frameworks, processes, data, methods, and evaluation criteria interdisciplinary research has; a quick tour of the disciplinary map | `references/research-paradigms.md` |
+| How analogy works and transfers: structure-mapping and surface similarity, distant analogies, the role of analogy in scientific discovery, how to find analogies, the analogy → hypothesis → verification workflow | `references/analogy-and-transfer.md` |
+| Whether there are precedents, how other disciplines have handled it: physics → cities, statistical physics → economics, biology → algorithms, mathematics → physics, biomimicry, physics-informed neural networks, the quantitative revolution in geography | `references/cross-disciplinary-cases.md` |
+| Researcher vs engineer: does it work / why it works vs can it work better / how; sciences of the artificial, Pasteur's Quadrant, engineering epistemology, in which discipline the same work counts as science | `references/researcher-vs-engineer.md` |
+| Bench worldview: what counts as a scientific question in this field, disciplinary legitimacy standards, paradigms and research programmes, disciplinary culture, how to judge a project | `references/bench-worldview.md` |
+| How physics / mathematics / statistics / computer science / economics / ecology / sociology / engineering each think about problems; each discipline's strengths and blind spots; how to align a cross-disciplinary conversation | `references/disciplinary-styles.md` |
+| Dimensional analysis, limiting cases, conservation laws, symmetry, scaling and nondimensionalization, thought experiments, Fermi estimation, minimal models, duality, counterexamples | `references/conceptual-tools.md` |
+| Traps of analogy: surface similarity, treating analogy as evidence, ignoring source-domain assumptions, misleading metaphors, physics envy, how to test an analogy | `references/analogy-pitfalls.md` |
+| How cross-disciplinary collaboration actually works: trading zones, boundary objects, shared language, cross-disciplinary conferences, reviewing cross-disciplinary papers, common failure modes | `references/interdisciplinary-practice.md` |
+| Role switching: how researcher / engineer / designer / decision-maker / user phrase the same problem differently, rigor vs relevance, design thinking | `references/role-switching.md` |
 
-## 知识底座：GIStudioNote
+## Knowledge base: GIStudioNote
 
-判断背后要有知识。GIStudioNote 是同系列的知识花园，有更深的讲解（概念、推导、案例）——
-[Think in Differently 专区](https://notes.gistudio.xyz/think/think-differently) · [哲学与城市科学：20 个概念](https://notes.gistudio.xyz/philosophy/index) · [认识论](https://notes.gistudio.xyz/philosophy/epistemology) · [机制](https://notes.gistudio.xyz/philosophy/mechanism) · [还原论](https://notes.gistudio.xyz/philosophy/reductionism) · [Research Philosophy](https://notes.gistudio.xyz/awesome-autonomous-geoai/research-philosophy) · [四阶段研究问题形成方法](https://notes.gistudio.xyz/writing/good-research-question-development)。
-遇到「这个词到底指什么」「这个式子怎么来」时，去那里读更深一层的讲解。
+Judgment needs knowledge behind it. GIStudioNote is the knowledge garden for this series, with deeper explanations
+(concepts, derivations, cases)—
+[Think in Differently section](https://notes.gistudio.xyz/think/think-differently) · [Philosophy and urban science: 20 concepts](https://notes.gistudio.xyz/philosophy/index) · [Epistemology](https://notes.gistudio.xyz/philosophy/epistemology) · [Mechanism](https://notes.gistudio.xyz/philosophy/mechanism) · [Reductionism](https://notes.gistudio.xyz/philosophy/reductionism) · [Research Philosophy](https://notes.gistudio.xyz/awesome-autonomous-geoai/research-philosophy) · [A four-stage method for developing research questions](https://notes.gistudio.xyz/writing/good-research-question-development).
+When the question is "what does this term actually mean" or "where does this equation come from", go there for a
+deeper explanation.
 
-注意：GIStudioNote 为个人维护的笔记，可能存在更新不及时、解释能力有限或错误；请谨慎使用，关键论点请回到原始文献自行求证。
+Note: GIStudioNote is a personally maintained set of notes and may be out of date, limited in explanatory power, or
+wrong; use it with caution and verify key claims against the original literature.
 
-## 维护：增删文献
+## Maintaining the references
 
-文献表不手改。增删走 `scripts/build_references.py`：`search` / `add`（三道闸：第一作者、年份、题目片段）→ `build`
-重新生成 `references.md` 与 `source-notes.md` → `check` 核对正文引用。要点和引用边界写在 `sources.json` 的 note / caveat 字段。
+Do not edit the reference list by hand. Add or remove works through `scripts/build_references.py`: `search` / `add`
+(three gates: first author, year, title fragment) → `build` regenerates `references.md` and `source-notes.md` →
+`check` verifies in-text citations. Key points and citation boundaries live in the note / caveat fields of
+`sources.json`.
 
-## 自查清单
+## Self-check
 
-- [ ] 第一句是观点而不是背景？
-- [ ] 用跨学科三问过了：别处见过吗？科学问题还是工程问题？我以什么角色回答？
-- [ ] 要借类比时写了类比映射表（含「哪里不成立」）？
-- [ ] 每个有文献依据的判断都带引用？引用都在表里、写法合 APA？
-- [ ] 证据强度标了（共识 / 争议 / 前沿 / 价值判断）？
-- [ ] 建议可操作？说了适用边界？
-- [ ] 没有复制原文、没有编数字？
-- [ ] 文末参考文献从 references.md 原样抄？
+- [ ] Does the first sentence state a judgment rather than background?
+- [ ] Did you run the three cross-disciplinary questions: Has this been seen elsewhere? Scientific or engineering
+  problem? What role are you answering in?
+- [ ] When borrowing an analogy, did you write the analogy mapping table (including "Where it breaks")?
+- [ ] Does every literature-backed judgment carry a citation? Are all citations in the list and in APA form?
+- [ ] Is the strength of evidence marked (consensus / contested / frontier / value judgment)?
+- [ ] Is the advice actionable? Does it state the boundary of applicability?
+- [ ] No copied original text and no invented numbers?
+- [ ] Are the end references copied verbatim from references.md?

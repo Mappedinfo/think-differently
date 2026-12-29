@@ -1,148 +1,191 @@
-# 类比的边界与陷阱：什么时候「这就像……」会把你带偏，怎么检验它
+# The boundaries and pitfalls of analogy: When "it's just like…" leads you astray, and how to test it
 
-回答「这个类比靠不靠谱」「物理/生物里的结论能不能搬到社会/工程」「这个隐喻是不是把问题带歪了」
-这类问题。用户听到一个漂亮的类比、准备跨领域搬模型、或被审稿人质疑「类比不当」时读；
-怎么找类比、类比在科学发现里怎么起作用，见 `analogy-and-transfer.md`。
+Answer questions such as "is this analogy sound", "can a conclusion from physics / biology be moved into social science
+/ engineering", or "is this metaphor leading the problem astray". Read it when the user hears a neat analogy, is about
+to move a model across domains, or has been told by a reviewer that the "analogy is inappropriate"; for how to find
+analogies and how analogy works in scientific discovery, see `analogy-and-transfer.md`.
 
-## 核心观点
+## Core claims
 
-1. **表面相似是类比最常见的错误来源：像的是外壳，不是关系。**
-   Tversky (1977) 表明相似性不是对称、传递的度量，它取决于哪些特征被注意到以及语境；Reed et al.
-   (1974) 的实验里，表面相似但结构不同的问题会诱发错误迁移，只有结构对应时才帮助解题。
-   Gentner (1983) 的结构映射（structure mapping）理论把这件事说清楚：类比映射的是源域对象之间的
-   关系，不是属性的相似；Gentner & Markman (1997) 进一步区分表面相似与结构相似，真正迁移依赖
-   结构对齐。**判断类比，先画两边的关系图，再谈像不像。** 证据强度：认知实验与理论框架，稳健。
+1. **Surface similarity is the most common source of error in analogy: what matches is the shell, not the relations.**
+   Tversky (1977) shows that similarity is not a symmetric, transitive measure; it depends on which features are
+   noticed and on context. In the experiments of Reed et al. (1974), problems that were surface-similar but structurally
+   different induced faulty transfer, and only structural correspondence helped solving. Gentner (1983) makes this
+   precise with structure-mapping theory: analogy maps the relations among objects in the source domain, not
+   similarity of attributes; Gentner & Markman (1997) further distinguish surface similarity from structural
+   similarity, and real transfer depends on structural alignment. **To judge an analogy, draw the relational diagram on
+   both sides first, then talk about whether they look alike.** Strength of evidence: cognitive experiments and a
+   theoretical framework; robust.
 
-2. **把类比当证据，是把启发性当成了证明。**
-   Bartha (2010) 指出，好的类比论证必须说清一个可推广的关系，不同关系类型（逻辑、因果、概率）对应
-   不同评价标准；所以「A 像 B，B 有性质 P，所以 A 也有 P」在没说明关系为何可推广时不成立。
-   Holyoak & Thagard (1994) 把类比称为「心理跳跃」：它既是创造力来源，也是错误来源。**类比的位置在
-   假设生成，不在结论担保。** 证据强度：科学哲学与认知科学的规范共识。
+2. **Treating an analogy as evidence mistakes suggestiveness for proof.** Bartha (2010) points out that a good
+   analogical argument must state a generalizable relation, and that different relation types (logical, causal,
+   probabilistic) have different standards of evaluation; so "A is like B, B has property P, therefore A has P" does not
+   stand unless the reason the relation generalizes is made explicit. Holyoak & Thagard (1994) call analogy a "mental
+   leap": it is a source of creativity and a source of error at once. **An analogy belongs in hypothesis generation, not
+   in guaranteeing conclusions.** Strength of evidence: normative consensus in philosophy of science and cognitive
+   science.
 
-3. **「拿来」不是照搬：源领域的假设、边界、失败案例要一起搬。**
-   Hesse (1966) 把模型类比拆成正类比、负类比与中性类比：只有一部分关系能迁移，必须逐条检验。
-   Vincent et al. (2006) 在仿生学里说得更直接：不是模仿生物的外观，而是把生物系统的功能原理抽象
-   出来再用，还要系统方法。Mirowski (1989) 是反例教材：经济学把物理学的「能量/价值」类比搬进理论，
-   结果既误解了物理，也把价值理论自然化了。**每搬一个模型，先列源领域成立的条件——平衡、线性、
-   无摩擦、同分布、无干预、尺度分离——逐条问目标领域满足吗。**
+3. **"Borrowing" is not copying: the source field's assumptions, boundaries, and failure cases must come along.**
+   Hesse (1966) splits a model-analogy into positive, negative, and neutral analogies: only some relations transfer, and
+   each must be tested one by one. Vincent et al. (2006) put it more directly for biomimicry: do not imitate the
+   appearance of organisms; abstract the functional principles of biological systems and then apply them, with a
+   systems approach. Mirowski (1989) is a cautionary textbook case: economics imported the physics analogy of "energy /
+   value" into its theory and ended up both misreading physics and naturalizing the theory of value. **For every model
+   you import, first list the conditions under which it holds in the source field—equilibrium, linearity,
+   frictionlessness, identical distributions, no intervention, separation of scales—and ask, condition by condition,
+   whether the target field satisfies them.**
 
-4. **隐喻决定你看到什么，也决定你忽略什么。**
-   Lakoff & Johnson (1980) 认为隐喻不是修辞装饰，而是我们理解抽象概念的方式（如把争论理解成战争），
-   它会让某些面向自然、某些面向不可见；Black (1962) 的「投射/互动」论说模型与隐喻会把源领域的关联
-   带进目标领域，既启发新见解，也制造系统性曲解。**用法：把隐喻里隐含的假设写出来，问「这个隐喻
-   让我看不见什么」。** 边界：Lakoff & Johnson 以英语日常语料为主，跨语言普适性待检验；Black 是
-   分析哲学文集。
+4. **Metaphors determine what you see and what you ignore.** Lakoff & Johnson (1980) argue that metaphor is not
+   rhetorical decoration but how we understand abstract concepts (understanding argument as war, for instance), making
+   some aspects natural and others invisible; Black (1962) offers a "projection / interaction" account: models and
+   metaphors bring source-domain associations into the target domain, suggesting new insights and producing systematic
+   distortion at the same time. **How to use: write out the assumptions implicit in the metaphor and ask "what does
+   this metaphor make me unable to see?"** Boundary: Lakoff & Johnson draw mainly on everyday English usage, so
+   cross-linguistic generality remains to be tested; Black is a collection of analytic philosophy essays.
 
-5. **既有用法会卡住自己：功能固着让人看不见源领域的新用法。**
-   Duncker (1945) 的「功能固着」（functional fixedness）说明物体与概念的惯常用法会阻碍新解，他用的
-   「肿瘤/射线」问题后来成了类比迁移研究的经典材料。Gick & Holyoak (1980) 发现，被试往往想不到用
-   源问题的解法，除非被提示；类比迁移要经过「提取」与「映射」两个环节，不会自动发生。**所以卡住时，
-   先问「这个工具还能怎么用」，而不是「这个领域的人通常怎么用它」；也要主动给自己提示：别的学科
-   处理过类似结构。**
+5. **Habitual usage gets in your own way: functional fixedness hides new uses of the source domain.** Duncker (1945)
+   introduced "functional fixedness": the customary use of objects and concepts blocks new solutions; his "tumor /
+   radiation" problem later became classic material for analogical-transfer research. Gick & Holyoak (1980) found that
+   participants often fail to think of the source problem's solution unless given a hint; analogical transfer goes
+   through two stages, "retrieval" and "mapping," and does not happen automatically. **So when you are stuck, first ask
+   "how else could this tool be used," not "how do people in this field usually use it"; and give yourself a hint:
+   another discipline has dealt with a similar structure.**
 
-6. **「物理嫉妒」（physics envy）与「黑话挪用」：把物理学的威望当成搬词汇的理由，是双重误解。**
-   Mirowski (1989) 批评经济学以物理为模板；Sokal & Bricmont (1998) 指出一些人文社科作者把数学、物理
-   术语当隐喻随意使用，造成概念混乱——跨界借术语不等于理解。Anderson (1972) 给了方法论上的理由：
-   每个层级都有不能由底层规律直接推出的突现规律，所以「社会现象最终由物理决定，因此可以用物理解释」
-   是还原论的越界。**物理学的权威来自约束与检验，不来自词汇。** 边界：Mirowski 是思想史，
-   Sokal & Bricmont 是论战性著作，对象选择与代表性有争议。
+6. **"Physics envy" and jargon appropriation: taking physics' prestige as a reason to import its vocabulary is a
+   double misunderstanding.** Mirowski (1989) criticizes economics for using physics as its template; Sokal & Bricmont
+   (1998) point out that some authors in the humanities and social sciences use mathematical and physical terms loosely
+   as metaphors, producing conceptual confusion—borrowing terminology across fields is not understanding. Anderson
+   (1972) gives a methodological reason: every level has emergent regularities that cannot be derived directly from
+   lower-level laws, so "social phenomena are ultimately determined by physics, therefore they can be explained
+   physically" is a reductionist overreach. **Physics' authority comes from constraints and tests, not from
+   vocabulary.** Boundary: Mirowski is intellectual history; Sokal & Bricmont is a polemical work whose choice of
+   targets and representativeness are contested.
 
-7. **类比能走多远，看它能不能做可证伪的预测。**
-   Bartha (2010) 要求说清可推广的关系；Hesse (1966) 要求逐条检验正、负、中性类比；Box (1976) 提醒
-   模型皆错、有些有用。操作化就是：**把「如果结构对应成立」写成目标领域里可观察的预测**，例如
-   「若机制相同，换一个尺度、换一个地区也应看到同样的指数」；预测不成立，就修边界或放弃类比。
-   边界：可证伪预测是类比的强检验，不是每个类比都能做到；在探索早期，类比仍可作为发现工具
-   (Nersessian, 2008)。证据强度：方法论建议【经验】。
+7. **How far an analogy can go depends on whether it yields falsifiable predictions.** Bartha (2010) requires stating a
+   generalizable relation; Hesse (1966) requires testing positive, negative, and neutral analogies one by one; Box
+   (1976) reminds us that all models are wrong and some are useful. The operational move is: **write "if the structural
+   correspondence holds" as an observable prediction in the target domain**—for example, "if the mechanism is the same,
+   the same exponent should appear at another scale or in another region"; if the prediction fails, revise the boundary
+   or abandon the analogy. Boundary: a falsifiable prediction is a strong test of an analogy, and not every analogy can
+   meet it; early in exploration, analogy still works as a tool of discovery (Nersessian, 2008). Strength of evidence: a
+   methodological recommendation [Experience].
 
-8. **负类比不是失败，是边界地图：把「哪里不成立」写进类比映射表的最后一列。**
-   Hesse (1966) 的三分里，负类比恰恰告诉你关系在何处断开；Black (1962) 提醒隐喻的投射是系统性的，
-   所以「哪里不成立」通常不是零散例外，而是有结构的。**类比失败的方式常是「关系对了、边界错了」：
-   先承认边界，再判断这个类比还值不值得用。** 用法：把类比做成一张可讨论的映射表，列出源现象、
-   目标现象、结构对应、何处不成立【经验】。
+8. **A negative analogy is not a failure but a boundary map: write "where it breaks" into the last column of the
+   analogy mapping table.** In the three-way split of Hesse (1966), the negative analogy is exactly what tells you
+   where the relation breaks down; Black (1962) reminds us that metaphorical projection is systematic, so "where it breaks" is
+   usually not scattered exceptions but structured. **Analogies often fail as "the relations were right, the boundary
+   was wrong": acknowledge the boundary first, then judge whether the analogy is still worth using.** How to use: turn
+   the analogy into a discussable mapping table listing the source phenomenon, the target phenomenon, the structural
+   correspondence, and where it breaks [Experience].
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**别人递给你一个类比：三步检验**
-1. 画结构：写出源域与目标域的实体、关系、因果链，标出对应 (Gentner, 1983; Gentner & Markman, 1997)。
-   对齐的是关系，不是外观。
-2. 查前提：列出源领域结论成立所依赖的假设（平衡、线性、无摩擦、独立同分布、封闭系统、尺度分离），
-   逐条问目标领域是否成立 (Hesse, 1966; Vincent et al., 2006)。
-3. 问预测：如果结构对应成立，目标领域应该看到什么？什么结果会推翻它？(Bartha, 2010; Box, 1976)
+**Someone hands you an analogy: a three-step test**
+1. Draw the structure: write out the entities, relations, and causal chains in the source and target domains, and mark
+   the correspondences (Gentner, 1983; Gentner & Markman, 1997). What is aligned is relations, not appearance.
+2. Check the premises: list the assumptions the source-field conclusion depends on (equilibrium, linearity,
+   frictionlessness, i.i.d., closed system, separation of scales), and ask of each whether it holds in the target field
+   (Hesse, 1966; Vincent et al., 2006).
+3. Ask for a prediction: if the structural correspondence holds, what should the target field show? What result would
+   refute it? (Bartha, 2010; Box, 1976)
 
-**想用类比写论文开头 / 讨论**
-- 把类比放对位置：生成假设可以，替代证明不行 (Bartha, 2010; Holyoak & Thagard, 1994)。
-- 明确写「这是正类比/负类比/中性类比」，并至少给出一条负类比 (Hesse, 1966)。
-- 给可证伪的预测或一个独立检验，而不是只说「两者结构相似」 (Bartha, 2010)。
-- 借用术语前先定义清楚；不确定定义就不要借 (Sokal & Bricmont, 1998)。
+**Using an analogy in a paper's introduction / discussion**
+- Put the analogy in the right place: acceptable for generating hypotheses, not for replacing proof (Bartha, 2010;
+  Holyoak & Thagard, 1994).
+- State explicitly "this is a positive / negative / neutral analogy," and give at least one negative analogy (Hesse,
+  1966).
+- Give a falsifiable prediction or an independent test rather than only saying "the two are structurally similar"
+  (Bartha, 2010).
+- Define a borrowed term clearly before using it; if you are unsure of the definition, do not borrow it (Sokal &
+  Bricmont, 1998).
 
-**跨学科搬模型（物理→社会、生物→算法等）**
-- 先写「源领域假设清单」，再写「目标领域违背了哪几条」；违背无关紧要的可以继续，违背核心的
-  要么改模型，要么只保留经验规律 (Hesse, 1966; Mirowski, 1989)。
-- 高一层现象不能由低层直接推出，所以「最终都是物理」不是解释 (Anderson, 1972)。
-- 搬标度律时注意：指数是经验关系，不是机制；「城市像生物」只是启发 (Bettencourt et al., 2007)。
-- 仿生与生物启发要先抽象功能原理，再工程实现；表面模仿不是仿生 (Vincent et al., 2006)。
+**Moving a model across disciplines (physics → society, biology → algorithms, etc.)**
+- Write a "source-field assumptions checklist" first, then "which of these the target field violates"; if the violations
+  are peripheral you can proceed, if they are core you either modify the model or keep only the empirical regularity
+  (Hesse, 1966; Mirowski, 1989).
+- Higher-level phenomena cannot be derived directly from lower levels, so "it is ultimately all physics" is not an
+  explanation (Anderson, 1972).
+- When importing scaling laws, note that exponents are empirical relations, not mechanisms; "cities are like organisms"
+  is only a heuristic (Bettencourt et al., 2007).
+- Biomimicry and bio-inspiration must abstract the functional principle before engineering it; surface imitation is not
+  biomimicry (Vincent et al., 2006).
 
-**卡住想不出类比时**
-- 忘掉外观，只写问题的关系骨架（谁制约谁、什么守恒、什么在反馈），再去别的学科找骨架相同的
-  问题 (Gentner, 1983; Gick & Holyoak, 1980)。
-- 给自己一个提示：「别的领域可能处理过这个结构」——提取常常需要提示 (Gick & Holyoak, 1980)。
-- 检查是不是被「这个东西通常用来干什么」卡住了，尝试非常规用法 (Duncker, 1945)。
+**When you are stuck and cannot think of an analogy**
+- Forget appearance; write only the problem's relational skeleton (who constrains whom, what is conserved, what is
+  feeding back), then look in other disciplines for a problem with the same skeleton (Gentner, 1983; Gick & Holyoak,
+  1980).
+- Give yourself a hint: "another field may have handled this structure"—retrieval often needs a hint (Gick & Holyoak,
+  1980).
+- Check whether you are blocked by "what this thing is usually used for," and try unconventional uses (Duncker, 1945).
 
-**审稿 / 被审：如何质疑或捍卫一个类比**
-- 质疑方：要对方给出映射关系、源假设清单与可证伪预测；指出具体哪条不成立，而不是笼统说
-  「类比不当」 (Hesse, 1966; Bartha, 2010)。
-- 捍卫方：承认负类比、把结论限制在边界内；把类比降级为启发，用目标领域证据另做论证 (Box, 1976)。
+**Reviewing / being reviewed: how to challenge or defend an analogy**
+- Challenger: ask for the mapping relations, the source assumptions checklist, and a falsifiable prediction; point to
+  the specific correspondence that fails rather than saying "the analogy is inappropriate" in general (Hesse, 1966;
+  Bartha, 2010).
+- Defender: acknowledge the negative analogy and confine the conclusion within the boundary; downgrade the analogy to a
+  heuristic and argue separately from target-domain evidence (Box, 1976).
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common saying | How the field sees it | Basis |
 |---|---|---|
-| 看起来很像，所以机制一样 | 相似性依赖特征显著性与语境；表面相似会诱发错误迁移 | (Tversky, 1977; Reed et al., 1974) |
-| 结构相似，所以可以当证据 | 类比只生成假设，验证靠目标领域证据 | (Bartha, 2010; Holyoak & Thagard, 1994) |
-| 源领域的结论可以直接搬 | 假设、边界、失败案例要一起搬 | (Hesse, 1966; Vincent et al., 2006) |
-| 社会科学应该学物理用公式 | 搬进了物理的假设，可能既误解物理也误解对象 | (Mirowski, 1989) |
-| 借几个数学/物理术语显得深刻 | 跨界借术语不等于理解 | (Sokal & Bricmont, 1998) |
-| 物理是底层，所以社会现象可用物理解释 | 每一层级有新的突现规律 | (Anderson, 1972) |
-| 隐喻只是修辞，不必当真 | 隐喻系统性地决定看见什么、遮蔽什么 | (Lakoff & Johnson, 1980) |
-| 模型不精确，所以类比没用 | 模型皆错、有些有用；类比给的是假设 | (Box, 1976) |
-| 想到了类比就会自然用上 | 提取与映射需要提示与刻意练习 | (Gick & Holyoak, 1980) |
-| 城市标度律说明城市像生物 | 指数是经验标度关系，不是因果机制 | (Bettencourt et al., 2007) |
-| 仿生就是长得像生物 | 仿生是功能原理迁移，不是外观模仿 | (Vincent et al., 2006) |
-| 类比对不对看它有没有启发性 | 类比是启发；论证要有可推广的关系与检验标准 | (Bartha, 2010; Hesse, 1966) |
+| They look very much alike, so the mechanism is the same | Similarity depends on feature salience and context; surface similarity induces faulty transfer | (Tversky, 1977; Reed et al., 1974) |
+| They are structurally similar, so the analogy can serve as evidence | An analogy only generates hypotheses; verification rests on target-domain evidence | (Bartha, 2010; Holyoak & Thagard, 1994) |
+| The source field's conclusions can be imported directly | Assumptions, boundaries, and failure cases must come along | (Hesse, 1966; Vincent et al., 2006) |
+| Social science should follow physics and use equations | Importing physics' assumptions may misread both physics and the subject matter | (Mirowski, 1989) |
+| Borrowing a few mathematical / physical terms makes the work look deep | Borrowing terminology across fields is not understanding | (Sokal & Bricmont, 1998) |
+| Physics is the underlying level, so social phenomena can be explained physically | Every level has new emergent regularities | (Anderson, 1972) |
+| Metaphor is just rhetoric and need not be taken seriously | Metaphor systematically determines what is seen and what is hidden | (Lakoff & Johnson, 1980) |
+| The model is imprecise, so the analogy is useless | All models are wrong, some are useful; an analogy gives hypotheses | (Box, 1976) |
+| Once you think of an analogy you will naturally use it | Retrieval and mapping need hints and deliberate practice | (Gick & Holyoak, 1980) |
+| Urban scaling laws show that cities are like organisms | The exponent is an empirical scaling relation, not a causal mechanism | (Bettencourt et al., 2007) |
+| Biomimicry means looking like an organism | Biomimicry is transfer of functional principles, not imitation of appearance | (Vincent et al., 2006) |
+| Whether an analogy is right depends on whether it is suggestive | An analogy is a heuristic; an argument needs a generalizable relation and a test criterion | (Bartha, 2010; Hesse, 1966) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **表面相似 vs 本质相似**（真分歧）：Gentner (1983) 与 Gentner & Markman (1997) 强调结构对齐才是
-  迁移的核心；Hofstadter & Sander (2013) 则认为概念本身在无数类比中形成，表面相似与本质相似共同
-  驱动日常思维，类比是思维的燃料。别把「不要看表面」当成绝对定律：探索早期，表面线索常常是入口；
-  要下结论时，必须回到结构检验。
-- **隐喻是否构成思维**：Lakoff & Johnson (1980) 的强版本主张隐喻构成我们理解抽象概念的方式；
-  Black (1962) 的互动论更温和（投射结构）。这一争论跨越语言学、哲学与认知科学，跨语言普适性仍在检验。
-- **Sokal & Bricmont (1998) 的争议**：论战性著作，所批评对象的选取与代表性有争议；它支持的窄结论
-  （不要把术语当隐喻滥用、借用前先定义）比宽结论（「后现代科学批评全错」）更站得住。
-- **「物理嫉妒」是不是稻草人**：Mirowski (1989) 是经济学思想史，不是当代实证；当代经济学对实证
-  因果的重视已不同于早期的物理类比，但「数学形式主义带来虚假精确」的批评仍在【经验】。
-- **类比推理有没有统一评价标准**：Bartha (2010) 把关系分类型给标准，但尚无公认的可操作指标；
-  「可证伪预测」是强检验，不适用于所有类比场合【经验】。
+- **Surface similarity vs deep similarity** (a genuine disagreement): Gentner (1983) and Gentner & Markman (1997)
+  emphasize that structural alignment is the core of transfer; Hofstadter & Sander (2013) argue that concepts themselves
+  form through countless analogies, that surface and deep similarity jointly drive everyday thought, and that analogy
+  is the fuel of thinking. Do not treat "do not look at the surface" as an absolute law: early in exploration, surface
+  cues are often the entry point; when drawing a conclusion, you must return to structural testing.
+- **Does metaphor constitute thought?** The strong version in Lakoff & Johnson (1980) claims that metaphor constitutes
+  how we understand abstract concepts; the interaction theory of Black (1962) is milder (a projective structure). The debate
+  spans linguistics, philosophy, and cognitive science, and cross-linguistic generality is still being tested.
+- **The controversy over Sokal & Bricmont (1998)**: a polemical work whose selection and representativeness of targets
+  are contested; the narrow conclusion it supports (do not abuse terms as metaphors; define before borrowing) is more
+  defensible than the broad conclusion ("postmodern critiques of science are all wrong").
+- **Is "physics envy" a straw man?** Mirowski (1989) is intellectual history of economics, not contemporary empirical
+  work; contemporary economics' emphasis on empirical causality differs from the earlier physics analogy, but the
+  critique that "mathematical formalism brings false precision" persists [Experience].
+- **Is there a unified standard for evaluating analogical reasoning?** Bartha (2010) gives standards by relation type,
+  but there is still no agreed operational metric; a "falsifiable prediction" is a strong test and does not apply to
+  every analogical setting [Experience].
 
-## 引用边界
+## Citation boundaries
 
-- Tversky (1977)：基于特征匹配实验，不是对类比推理的直接测量；相似性依赖显著性与语境。
-- Reed et al. (1974)：实验室解题实验，任务是短文与数学/物理题。
-- Gentner (1983)：框架来自实验室类比实验与认知建模，不是对真实科学发现过程的直接观察。
-- Gentner & Markman (1997)：综述性文章，不是新的实证检验。
-- Hesse (1966)：科学哲学著作，以物理学史为例，不是操作手册。
-- Bartha (2010)：规范性的类比论证理论，不是经验研究。
-- Black (1962)：分析哲学文集，以语言哲学与科学哲学为例。
-- Lakoff & Johnson (1980)：以英语日常语料为主，跨语言与跨文化的普适性需要检验。
-- Mirowski (1989)：经济学思想史，不是当代实证研究。
-- Sokal & Bricmont (1998)：论战性著作，所批评的对象与代表性有争议。
-- Duncker (1945)：早期小样本口语报告研究（出声思维），不是现代受控实验。
-- Gick & Holyoak (1980)：实验室解题实验，被试是大学生。
-- Holyoak & Thagard (1994)：以认知科学综述与理论为主，案例来自多个领域，不是系统实证。
-- Hofstadter & Sander (2013)：以大量日常语言例子做例证式论证，不是受控实验。
-- Vincent et al. (2006)：仿生实践与理论的综述，不是受控实验。
-- Bettencourt et al. (2007)：基于截面数据的标度关系，标度指数本身不是因果机制。
-- Anderson (1972)：以物理学为例的短评，不是跨学科的实证比较。
-- Nersessian (2008)：基于科学史案例的认知—历史分析，不是受控实验。
-- Box (1976)：主席演讲/方法论随笔，不是实证研究。
+- Tversky (1977): based on feature-matching experiments, not a direct measurement of analogical reasoning; similarity
+  depends on salience and context.
+- Reed et al. (1974): laboratory problem-solving experiments; the tasks were short passages and math / physics problems.
+- Gentner (1983): the framework comes from laboratory analogy experiments and cognitive modeling, not direct observation
+  of real scientific discovery.
+- Gentner & Markman (1997): a review article, not a new empirical test.
+- Hesse (1966): a philosophy-of-science work that uses physics history as its example, not an operating manual.
+- Bartha (2010): a normative theory of analogical argument, not empirical research.
+- Black (1962): a collection of analytic philosophy essays, with examples from philosophy of language and of science.
+- Lakoff & Johnson (1980): based mainly on everyday English usage; cross-linguistic and cross-cultural generality needs
+  testing.
+- Mirowski (1989): intellectual history of economics, not contemporary empirical research.
+- Sokal & Bricmont (1998): a polemical work; the targets and representativeness of its critique are contested.
+- Duncker (1945): an early small-sample verbal-report study (thinking aloud), not a modern controlled experiment.
+- Gick & Holyoak (1980): laboratory problem-solving experiments with college students as participants.
+- Holyoak & Thagard (1994): mainly a cognitive-science review and theory, with cases from several fields, not
+  systematic empirical work.
+- Hofstadter & Sander (2013): illustrative argument built on many everyday-language examples, not controlled
+  experiments.
+- Vincent et al. (2006): a review of biomimicry practice and theory, not controlled experiments.
+- Bettencourt et al. (2007): scaling relations based on cross-sectional data; the scaling exponent is not itself a
+  causal mechanism.
+- Anderson (1972): a short essay using physics as its example, not a cross-disciplinary empirical comparison.
+- Nersessian (2008): cognitive-historical analysis based on history-of-science cases, not controlled experiments.
+- Box (1976): a presidential address / methodological essay, not empirical research.

@@ -1,134 +1,173 @@
-# 跨学科案例库：别的学科怎么把自己的问题「搬」成另一个学科的问题
+# Cross-disciplinary case bank: How other disciplines "move" their own problem into another discipline's problem
 
-回答「有没有先例」「别的领域怎么处理过类似问题」「这个方法能不能从 X 搬过来」这类问题时读。
-这里只给案例与边界：迁移怎么工作见 `analogy-and-transfer.md`，常见失败见 `analogy-pitfalls.md`。
-每个案例都标清「搬的是什么结构」与「什么没搬过去」——只背结论会把类比用坏。
+Read this when answering questions such as "is there a precedent", "how has another field handled a similar
+problem", or "can this method be moved over from X". It gives only cases and boundaries: how transfer works is in
+`analogy-and-transfer.md`, common failures in `analogy-pitfalls.md`. Each case marks "what structure was moved" and
+"what was not moved"—memorizing only the conclusion will ruin the analogy.
 
-## 核心观点
+## Core claims
 
-1. **成功的迁移搬的是关系结构或功能原理，不是名词。** McCulloch & Pitts (1943) 用逻辑演算描述神经元网络，
-   说明神经活动可以实现命题逻辑——这是神经科学向计算与人工智能的经典迁移；Vincent et al. (2006) 把仿生学
-   定义为抽象生物系统的功能原理再用于工程。反过来，只借词不借结构的，是失败案例（见第 7 条）。
+1. **Successful transfer moves relational structure or functional principles, not nouns.** McCulloch & Pitts (1943)
+   describe neural networks with logical calculus, showing that neural activity can implement propositional
+   logic—a classic transfer from neuroscience to computing and artificial intelligence; Vincent et al. (2006)
+   define biomimetics as abstracting the functional principles of biological systems and reusing them in
+   engineering. Conversely, borrowing words without structure is a failure case (see item 7).
 
-2. **标度（scaling）是物理向其他领域迁移影响最广的「通用语法」之一。** Barenblatt (1996) 的量纲分析与自相似方法、
-   Schmidt-Nielsen (1984) 的生物标度（体型—代谢—运动受几何与物理约束）、Bettencourt et al. (2007) 的城市
-   标度（基础设施亚线性、经济与创新超线性）——同一种「先找控制参数与无量纲组合，再求幂律」的动作，从动物
-   体型到城市指标反复出现。边界：标度关系是统计规律，本身不是因果机制；城市标度的指数稳健性与普适性
-   有争议（Arcaute et al., 2015）。
+2. **Scaling is one of the most widely influential "universal grammars" transferred from physics to other fields.**
+   The dimensional analysis and self-similarity methods of Barenblatt (1996), the biological scaling of
+   Schmidt-Nielsen (1984) (body size–metabolism–locomotion set by geometric and physical constraints), and urban
+   scaling (Bettencourt et al., 2007) (infrastructure sublinear, economy and innovation superlinear)—the same move
+   of "first find control parameters and dimensionless combinations, then derive power laws" recurs from animal body
+   size to city indicators. Boundary: scaling relations are statistical regularities, not causal mechanisms in themselves; the
+   robustness and universality of urban scaling exponents are contested (Arcaute et al., 2015).
 
-3. **每个层次有自己突现的规律，跨层迁移有天花板。** Anderson (1972) 的「more is different」：高层复杂系统会
-   出现不能由底层规律直接推出的新规律。所以「把物理论文里的那条曲线搬来解释城市」拿到的是形状，不是城市的
-   机制——城市标度研究自己也强调标度指数不等于因果 (Bettencourt et al., 2007)。
+3. **Every level has its own emergent regularities, and cross-level transfer has a ceiling.** Anderson (1972) puts
+   it as "more is different": higher-level complex systems show new regularities that cannot be derived directly from
+   lower-level ones. So "taking a curve from a physics paper to explain the city" gets you the shape, not the
+   city's mechanism—urban scaling research itself stresses that scaling exponents are not causation (Bettencourt
+   et al., 2007).
 
-4. **「自然 → 人工」的算法迁移，靠的是把生物机制砍到只剩算子。** Holland (1975) 的遗传算法只留选择、变异、
-   复制；Dorigo et al. (1996) 的蚁群算法只留信息素正反馈。搬过去的是一个被简化成算子的机制，不是生物学的
-   完整解释——砍掉的部分（生态、生理、群体行为）不是遗漏，而是这种迁移能成立的前提。
+4. **Algorithmic transfer "nature → artifact" works by cutting the biological mechanism down to operators.**
+   The genetic algorithm of Holland (1975) keeps only selection, mutation, and replication; the ant colony
+   algorithm of Dorigo et al. (1996) keeps only pheromone positive feedback. What is moved is a mechanism simplified into operators,
+   not a full biological explanation—the parts cut away (ecology, physiology, colony behavior) are not omissions
+   but the precondition for this kind of transfer to work.
 
-5. **有的迁移是「借语言」而不是「借现象」：数学 → 自然科学。** Wigner (1960) 惊讶于数学概念在自然科学中异常
-   有效，并指出这种有效性既令人惊讶又难以解释：数学是先有的结构，自然科学去找能对应的部分。它提醒：有些
-   跨学科「借鉴」其实是目标学科发现自己的问题能被某个现成数学结构（标度、对称、最优化）表达，方向和
-   「搬现象」不同。
+5. **Some transfers "borrow language" rather than "borrow phenomena": mathematics → natural science.** Wigner
+   (1960) marvels that mathematical concepts are unreasonably effective in the natural sciences and notes that
+   this effectiveness is both surprising and hard to explain: mathematics is a structure that exists first, and
+   natural science looks for the part that can correspond to it. It is a reminder: some cross-disciplinary
+   "borrowing" is really the target discipline discovering that its own problem can be expressed by a ready-made
+   mathematical structure (scaling, symmetry, optimization), a different direction from "moving phenomena".
 
-6. **新方法常来自两个学科的相互嵌入，不是单向搬运。** Raissi et al. (2019) 把物理方程作为约束嵌进神经网络
-   （physics-informed neural network），让机器学习从纯数据拟合变成「数据 + 机制」；神经网络反过来也提供解
-   偏微分方程的新工具。条件：方程已知；验证集中在若干基准 PDE，不是通用解法。
+6. **New methods often come from the mutual embedding of two disciplines, not one-way transfer.** Raissi et al.
+   (2019) embed physical equations as constraints in neural networks (physics-informed neural network), so machine
+   learning moves from pure data fitting to "data + mechanism"; neural networks in turn provide a new tool for
+   solving PDEs. Conditions: the equations are known; validation is concentrated on a few benchmark PDEs, not a
+   general solver.
 
-7. **失败的反面教材也值得放进案例库。** Mirowski (1989)：经济学把物理学的能量/价值类比搬进理论，既误解了
-   物理，也把价值理论自然化了；Sokal & Bricmont (1998)：把数学与物理术语当隐喻随意使用。教训不是「别跨
-   学科」，而是「搬之前先说清源概念在本领域怎么定义、怎么被检验」。
+7. **Failure cases belong in the case bank too.** Mirowski (1989): economics imported the physics analogy of
+   energy / value into its theory, misunderstanding physics and naturalizing value theory; Sokal & Bricmont (1998):
+   using mathematical and physical terms as loose metaphors. The lesson is not "don't go cross-disciplinary" but
+   "before moving, say clearly how the source concept is defined and tested in its own field".
 
-8. **跨学科迁移的产出多是「修补」（tinkering），不是从蓝图推导。** Jacob (1977) 说演化不是按蓝图设计，而是
-   用现成部件拼出新功能。跨学科借鉴也常是这样：把为别的问题演化出来的工具拿来改成本领域能用的东西——所以
-   「像不像原版」不是评价标准，「在本领域能不能用、边界在哪」才是。
+8. **The output of cross-disciplinary transfer is mostly tinkering, not deduction from a blueprint.** Jacob (1977)
+   says evolution does not design from a blueprint but assembles new functions from ready-made parts.
+   Cross-disciplinary borrowing is often like this too: taking tools that evolved for other problems and modifying
+   them for use in one's own field—so "does it look like the original" is not the criterion; "does it work in this
+   field, and where are its boundaries" is.
 
-## 案例库
+## Case bank
 
-| 方向 | 源领域 → 目标领域 | 搬过来的结构 | 文献 | 什么没搬过去（边界） |
+| Direction | Source field → target field | Structure moved over | Literature | What was not moved (boundary) |
 |---|---|---|---|---|
-| 标度 | 物理/复杂系统 → 城市科学 | 城市指标随人口的标度律（基础设施亚线性，经济与创新超线性） | (Bettencourt et al., 2007) | 截面标度不是因果机制；城市不是粒子 |
-| 标度 | 几何/物理 → 动物形态与生理 | 体表面积比、代谢与运动的标度 | (Schmidt-Nielsen, 1984) | 标度指数是统计规律，不是万能定律 |
-| 工具 | 量纲分析 → 一般问题 | 无量纲组合、自相似、中间渐近 | (Barenblatt, 1996; Bridgman, 1922) | 先要选对控制参数；社会科学里搬量纲类比要谨慎 |
-| 语言 | 数学 → 自然科学 | 数学结构与自然规律的对应 | (Wigner, 1960) | 有效性本身难以解释；是演讲随笔，不是经验研究 |
-| 机制 | 神经科学 → 计算与 AI | 逻辑演算描述神经元网络：神经活动可表达命题逻辑 | (McCulloch & Pitts, 1943) | 忽略连续性与学习机制；模型高度简化 |
-| 机制 | 演化生物学 → 优化算法 | 选择、变异、复制 | (Holland, 1975) | 早期理论，性能讨论受当时计算条件限制 |
-| 机制 | 社会性昆虫 → 组合优化 | 信息素正反馈的协作寻路 | (Dorigo et al., 1996) | 是抽象机制，不是蚂蚁行为的完整模型 |
-| 原理 | 生物功能原理 → 工程 | 抽象出的功能原理，不是外观 | (Vincent et al., 2006) | 需要跨学科团队与系统方法；不是表面模仿 |
-| 约束 | 物理方程 → 机器学习 | 把偏微分方程作为约束嵌入网络 | (Raissi et al., 2019) | 方程要已知；验证集中在基准 PDE |
-| 方式 | 演化 → 创新 | 修补：用现成部件拼新功能 | (Jacob, 1977) | 随笔性论述，不是可检验的方法论 |
-| 反面 | 物理 → 经济学 | 能量/价值类比 | (Mirowski, 1989) | 误解物理、自然化价值；思想史，不是当代实证 |
-| 反面 | 数学/物理术语 → 人文社科 | 术语当隐喻 | (Sokal & Bricmont, 1998) | 论战性著作，批评对象与代表性有争议 |
+| Scaling | Physics / complex systems → urban science | Scaling laws of city indicators with population (infrastructure sublinear, economy and innovation superlinear) | (Bettencourt et al., 2007) | Cross-sectional scaling is not a causal mechanism; a city is not a particle |
+| Scaling | Geometry / physics → animal morphology and physiology | Body surface area ratio, scaling of metabolism and locomotion | (Schmidt-Nielsen, 1984) | Scaling exponents are statistical regularities, not universal laws |
+| Tool | Dimensional analysis → general problems | Dimensionless combinations, self-similarity, intermediate asymptotics | (Barenblatt, 1996; Bridgman, 1922) | You must first pick the right control parameters; dimensional analogies in social science need caution |
+| Language | Mathematics → natural science | Correspondence between mathematical structures and natural laws | (Wigner, 1960) | The effectiveness itself is hard to explain; it is a talk essay, not empirical research |
+| Mechanism | Neuroscience → computing and AI | Logical calculus describing neural networks: neural activity can express propositional logic | (McCulloch & Pitts, 1943) | Ignores continuity and learning mechanisms; the model is highly simplified |
+| Mechanism | Evolutionary biology → optimization algorithms | Selection, mutation, replication | (Holland, 1975) | Early theory; performance discussion limited by the computing conditions of the time |
+| Mechanism | Social insects → combinatorial optimization | Cooperative pathfinding by pheromone positive feedback | (Dorigo et al., 1996) | It is an abstract mechanism, not a full model of ant behavior |
+| Principle | Biological functional principles → engineering | Abstracted functional principles, not appearance | (Vincent et al., 2006) | Requires cross-disciplinary teams and systems methods; not surface mimicry |
+| Constraint | Physical equations → machine learning | Embedding PDEs as constraints in a network | (Raissi et al., 2019) | Equations must be known; validation concentrated on benchmark PDEs |
+| Mode | Evolution → innovation | Tinkering: assembling new functions from ready-made parts | (Jacob, 1977) | Essayistic argument, not a testable methodology |
+| Counterexample | Physics → economics | Energy / value analogy | (Mirowski, 1989) | Misreads physics, naturalizes value; history of thought, not contemporary empirical work |
+| Counterexample | Mathematical / physical terms → humanities and social sciences | Terms as metaphors | (Sokal & Bricmont, 1998) | Polemical work; targets and representativeness contested |
 
-**背景案例（不在本 skill 的文献表内，回答里要引用请先另行核实）**
+**Background cases (not in this skill's reference list; verify separately before citing in an answer)**
 
-- 地理学的计量革命（quantitative revolution）：20 世纪 50–60 年代，地理学从区域描述转向寻找空间规律，引入
-  统计检验与空间相互作用模型。Schaefer 是常被提到的旗手。这段在各家学科史里都有，但本表没有对应文献。
-- 城市与区域科学的空间相互作用模型：Wilson 在 1970 年前后用熵最大化导出引力型模型，把统计物理的推理带进
-  城市建模。同样不在本表。
-- 经济物理学（econophysics）：从 1990 年代起，用统计物理的分布与关联工具分析金融与经济数据。表内只有
-  Mirowski (1989) 这个「搬错」的反面教材，没有正面案例文献。
-- 人工免疫算法等「生物学 → 算法」的后续案例：表内只有遗传算法与蚁群两例，其余不要凭记忆补文献。
-- 仿生学的通俗推广（Benyus）：常被引的仿生学通俗著作不在本表；学术上引用仿生学方法与边界，用
-  Vincent et al. (2006)。
+- The quantitative revolution in geography: in the 1950s–60s geography turned from regional description to the
+  search for spatial regularities, introducing statistical tests and spatial interaction models. Schaefer is often
+  named as the standard-bearer. This episode appears in disciplinary histories, but this table has no matching
+  reference.
+- Spatial interaction models in urban and regional science: around 1970 Wilson derived gravity-type models by
+  entropy maximization, bringing statistical-physics reasoning into urban modeling. Also not in this table.
+- Econophysics: since the 1990s, statistical-physics tools for distributions and correlations have been used to
+  analyze financial and economic data. The table has only the failure case Mirowski (1989), no positive case
+  reference.
+- Later "biology → algorithm" cases such as artificial immune algorithms: the table has only the genetic algorithm
+  and ant colony examples; do not fill in references for the rest from memory.
+- Popularization of biomimetics (Benyus): the often-cited popular book on biomimetics is not in this table; for
+  academic citation on biomimetics methods and boundaries, use Vincent et al. (2006).
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**找先例**
+**Finding precedents**
 
-- 先分清你要借的是哪一种：借现象（别处有同类结构）、借方法（有成熟工具）、借语言（有现成数学结构）、
-  借约束（把领域知识嵌进方法）——对应案例库里的不同行【经验】。
-- 找到先例后第一件事是读它的边界与批评，而不是只读它的成功 (Hesse, 1966; Vincent et al., 2006)。
-- 引用先例时给三件事：源领域、搬了什么、没搬什么。只写「借鉴了 X 领域」等于没写。
+- First distinguish which kind you want to borrow: phenomena (a similar structure exists elsewhere), methods
+  (mature tools exist), language (a ready-made mathematical structure exists), constraints (embedding domain
+  knowledge in a method)—each corresponds to a different row of the case bank [Experience].
+- Once you find a precedent, the first thing is to read its boundaries and criticisms, not just its successes
+  (Hesse, 1966; Vincent et al., 2006).
+- When citing a precedent, give three things: the source field, what was moved, and what was not. Writing
+  "drawing on field X" alone is as good as saying nothing.
 
-**判断一个跨学科方向成不成熟**
+**Judging whether a cross-disciplinary direction is mature**
 
-- 看有没有出现「被抽象出来的通用工具」：标度与量纲 (Barenblatt, 1996)、算法算子 (Holland, 1975; Dorigo et al.,
-  1996)、把方程嵌进模型 (Raissi et al., 2019)。停留在借词阶段的，多半还没成熟 (Sokal & Bricmont, 1998)。
-- 看有没有可检验的领域内预测：城市标度给出可检验的指数，但因果机制要另做设计 (Bettencourt et al., 2007)。
-- 看源领域有没有被误读：Mirowski (1989) 式的问题在跨学科热潮里反复出现。
+- See whether "abstracted general-purpose tools" have appeared: scaling and dimensions (Barenblatt, 1996),
+  algorithmic operators (Holland, 1975; Dorigo et al., 1996), embedding equations in models (Raissi et al., 2019).
+  Work that stays at the level of borrowing words is probably not yet mature (Sokal & Bricmont, 1998).
+- See whether there are testable within-field predictions: urban scaling gives testable exponents, but the causal
+  mechanism needs a separate design (Bettencourt et al., 2007).
+- See whether the source field is being misread: problems of the Mirowski (1989) type recur in cross-disciplinary
+  booms.
 
-**给论文写「跨学科」贡献**
+**Writing a "cross-disciplinary" contribution for a paper**
 
-- 说清你在搬运链条里的位置：源方法 → 你做的抽象或改造 → 目标问题上的结果【经验】。
-- 把「我们借用了 X 的框架」改写成「X 的哪条关系在 Y 里对应什么、我们改了什么、哪里不成立」【经验】。
-- 反面条件别藏：源领域的失败条件写出来 (Hesse, 1966)。
+- State your position in the transfer chain: source method → the abstraction or adaptation you made → results on
+  the target problem [Experience].
+- Rewrite "we borrowed X's framework" as "which relation of X corresponds to what in Y, what we changed, and where
+  it does not hold" [Experience].
+- Don't hide the negative conditions: state the source field's failure conditions (Hesse, 1966).
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 内行怎么看 | 依据 |
+| Common saying | How insiders see it | Basis |
 |---|---|---|
-| 物理学的标度律能解释城市 | 标度关系是统计规律，不是因果机制；跨层次有突现规律 | (Bettencourt et al., 2007; Anderson, 1972) |
-| 神经网络是照大脑做的 | 源头是高度简化的形式神经元模型，忽略了连续性与学习机制 | (McCulloch & Pitts, 1943) |
-| 遗传算法、蚁群算法证明了演化或蚁群的行为 | 算法只搬了选择/变异/复制或信息素正反馈的算子，不解释生物学 | (Holland, 1975; Dorigo et al., 1996) |
-| 仿生学就是长得像生物 | 仿生学搬的是抽象的功能原理，不是外观 | (Vincent et al., 2006) |
-| 数学在物理里这么好用，说明数学就是自然的语言 | Wigner 自己说这种有效性令人惊讶且难以解释；是提问不是结论 | (Wigner, 1960) |
-| 经济学像物理学一样建模就能变成科学 | 能量/价值类比搬错的教训 | (Mirowski, 1989) |
-| 跨学科就是拿别的学科的理论来解释本学科 | 成功的例子多是工具互嵌或把机制抽象成算子，单向搬运较少 | (Raissi et al., 2019; Holland, 1975) |
-| 转移得越像原版越好 | 迁移靠的是抽象与改造；不像原版不是缺点 | (Jacob, 1977; Vincent et al., 2006) |
+| Physics scaling laws can explain cities | Scaling relations are statistical regularities, not causal mechanisms; cross-level emergence exists | (Bettencourt et al., 2007; Anderson, 1972) |
+| Neural networks are modeled on the brain | The source is a highly simplified formal neuron model that ignores continuity and learning mechanisms | (McCulloch & Pitts, 1943) |
+| Genetic algorithms and ant colony algorithms prove evolution or ant behavior | The algorithms moved only the operators of selection / mutation / replication or pheromone positive feedback; they do not explain biology | (Holland, 1975; Dorigo et al., 1996) |
+| Biomimetics is looking like a living thing | Biomimetics moves abstracted functional principles, not appearance | (Vincent et al., 2006) |
+| Mathematics works so well in physics that it must be the language of nature | Wigner himself says this effectiveness is surprising and hard to explain; it is a question, not a conclusion | (Wigner, 1960) |
+| If economics models itself on physics, it can become a science | The lesson of the energy / value analogy gone wrong | (Mirowski, 1989) |
+| Interdisciplinarity is using another discipline's theory to explain your own | Successful cases are mostly mutual tool embedding or abstracting mechanisms into operators; one-way transfer is rarer | (Raissi et al., 2019; Holland, 1975) |
+| The more the transfer resembles the original, the better | Transfer works through abstraction and adaptation; not resembling the original is not a flaw | (Jacob, 1977; Vincent et al., 2006) |
 
-## 争议与前沿
+## Controversies and frontiers
 
-- **标度律能不能解释城市**（主流有争议）：Bettencourt et al. (2007) 给出有影响力的标度关系（基础设施亚线性、
-  社会经济产出超线性）；Arcaute et al. (2015) 用数千种边界划分检验发现大多数指标随人口近似线性、普适标度律
-  未获证实；另一批评认为截面标度不提供因果机制。这是「描述规律 vs 解释机制」的老争论，两派都要给；
-  引用前者的结论时带上后者的限定。
-- **「机制 + 数据」的方法**（前沿，初步证据）：Raissi et al. (2019) 把方程嵌进网络，验证集中在若干 PDE
-  基准；方程已知是前提，不能外推成通用的「科学机器学习」结论。
-- **econophysics 的定位**（表内无正面文献）：本表只有 Mirowski (1989) 这个反面案例，无法给文献依据的
-  评价；被问到就说明这一点，另找文献。
+- **Can scaling laws explain cities** (mainstream view contested): Bettencourt et al. (2007) give influential
+  scaling relations (infrastructure sublinear, socioeconomic output superlinear); Arcaute et al. (2015) test with
+  thousands of boundary divisions and find most indicators are approximately linear with population, with no
+  universal scaling law confirmed; another critique holds that cross-sectional scaling does not provide a causal
+  mechanism. This is the old debate of "describing regularities vs. explaining mechanisms"—give both sides; when
+  citing the former's conclusions, carry the latter's qualification.
+- **"Mechanism + data" methods** (frontier, preliminary evidence): Raissi et al. (2019) embed equations in a
+  network, with validation concentrated on several PDE benchmarks; known equations are a precondition, and this
+  cannot be extrapolated into a general "scientific machine learning" conclusion.
+- **The position of econophysics** (no positive reference in the table): this table has only the failure case
+  Mirowski (1989) and cannot give a literature-based evaluation; when asked, say so and look for other references.
 
-## 引用边界
+## Citation boundaries
 
-- Bettencourt et al. (2007)：截面数据的标度关系；标度指数不是因果机制，不能写成「城市变大导致……」。
-- Schmidt-Nielsen (1984)：以动物形态与生理为主；标度指数是统计规律，非万能定律。
-- Barenblatt (1996)、Bridgman (1922)：以物理与应用数学为主；社会科学里的量纲类比要谨慎。
-- Wigner (1960)：演讲/哲学随笔；「unreasonable effectiveness」是修辞性提法，不是经验发现。
-- McCulloch & Pitts (1943)：高度简化的形式模型，只作思想史源头引用。
-- Holland (1975)：早期理论著作，算法性能的讨论以当时计算条件为限。
-- Dorigo et al. (1996)：把蚂蚁行为抽象成算法，不是对蚂蚁行为本身的完整理论。
-- Vincent et al. (2006)：仿生学实践综述，结论对仿生领域最直接。
-- Raissi et al. (2019)：方法论文，验证集中在若干偏微分方程基准问题。
-- Jacob (1977)：以生物演化为例的随笔性论述，不是可检验的跨学科方法论。
-- Mirowski (1989)：经济学思想史，不是当代实证研究。
-- Sokal & Bricmont (1998)：论战性著作，批评对象与代表性有争议。
-- 背景案例（地理学计量革命、Wilson 的空间相互作用模型、econophysics、人工免疫算法）：不在本表；回答里
-  若要用，标【待核实引用】或另行查证，不要写成带引用的判断。
+- Bettencourt et al. (2007): scaling relations from cross-sectional data; scaling exponents are not causal
+  mechanisms and cannot be written as "cities getting bigger causes…".
+- Schmidt-Nielsen (1984): mainly animal morphology and physiology; scaling exponents are statistical regularities,
+  not universal laws.
+- Barenblatt (1996), Bridgman (1922): mainly physics and applied mathematics; dimensional analogies in the social
+  sciences need caution.
+- Wigner (1960): a talk / philosophical essay; "unreasonable effectiveness" is a rhetorical phrase, not an
+  empirical finding.
+- McCulloch & Pitts (1943): a highly simplified formal model, cited only as an intellectual-history source.
+- Holland (1975): an early theoretical work; discussion of algorithm performance is limited by the computing
+  conditions of its time.
+- Dorigo et al. (1996): abstracts ant behavior into an algorithm, not a complete theory of ant behavior itself.
+- Vincent et al. (2006): a review of biomimetics practice; its conclusions apply most directly to the biomimetics
+  field.
+- Raissi et al. (2019): a methods paper, with validation concentrated on several PDE benchmark problems.
+- Jacob (1977): an essayistic argument using biological evolution as its example, not a testable cross-disciplinary
+  methodology.
+- Mirowski (1989): a history of economic thought, not contemporary empirical research.
+- Sokal & Bricmont (1998): a polemical work; targets and representativeness contested.
+- Background cases (the quantitative revolution in geography, Wilson's spatial interaction models, econophysics,
+  artificial immune algorithms): not in this table; if used in an answer, mark [Citation to verify] or check
+  separately; do not write them as cited judgments.

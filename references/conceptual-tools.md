@@ -1,150 +1,190 @@
-# 通用思维工具：量纲、极限、标度、估算——各学科共用的检查工具
+# Conceptual tools: Dimensional analysis, limits, scaling, and estimation — checks shared across disciplines
 
-回答「这个结论是不是明显错了」「这个量大概多大」「模型该取哪些参数」「这个标度/公式能不能信」这类问题。
-用户在做建模、写理论、快速判断可行性、审别人的模型或跨学科借工具时读；怎么找类比见
-`analogy-and-transfer.md`，类比何时失效见 `analogy-pitfalls.md`。
+Use when answering questions such as "is this conclusion obviously wrong", "roughly how big is this quantity", "which
+parameters should the model include", or "can this scaling / equation be trusted". Read it when the user is modeling,
+writing theory, quickly judging feasibility, reviewing someone else's model, or borrowing tools across disciplines;
+for how to find analogies see `analogy-and-transfer.md`, and for when analogies fail see `analogy-pitfalls.md`.
 
-## 核心观点
+## Core claims
 
-1. **量纲一致是跨学科最便宜的正确性检查：等式两边量纲不同，一定错；量纲对，只是「还没错」。**
-   Bridgman (1922) 把「物理量之间的关系必须量纲一致」作为出发点，由此推出哪些无量纲组合可以出现、
-   关系该长什么样。用法：先给每个变量写单位，再把等式两边量纲对齐；对不上就说明漏了参数或假设。
-   反过来，量纲只能给函数结构，比例常数要由实验或理论定。边界：Bridgman 以物理为主，社会科学里
-   直接做量纲类比要谨慎。证据强度：方法论共识（物理学标准做法）。
+1. **Dimensional consistency is the cheapest correctness check across disciplines: if the two sides of an equation
+   have different dimensions, it is wrong; if the dimensions match, it is only "not yet wrong".** Bridgman (1922)
+   starts from the requirement that relations among physical quantities be dimensionally consistent and derives from
+   it which dimensionless combinations can appear and what form the relations can take. How to use: write the unit for
+   every variable, then align the dimensions on both sides; a mismatch means a parameter or assumption is missing.
+   Conversely, dimensions determine only the functional form; proportionality constants must come from experiment or
+   theory. Boundary: Bridgman is mainly about physics; dimensional analogies in the social sciences must be made
+   cautiously. Strength of evidence: methodological consensus (standard practice in physics).
 
-2. **无量纲化（nondimensionalization）把「这个领域的问题」变成「所有尺度共用的问题」。**
-   Barenblatt (1996) 的路线是：找出控制参数，拼成无量纲组合，再求标度律（scaling law）与中间渐近——
-   小尺度细节在大尺度上被洗掉，留下普适形式。Schmidt-Nielsen (1984) 用它解释动物为什么不能无限放大：结构、
-   代谢、运动随体重的标度由几何与物理约束决定。Bettencourt et al. (2007) 是同一方法迁到城市：
-   基础设施、经济产出、犯罪等随人口规模呈亚线性或超线性标度。**同一个「随尺度变化」的工具，可以从
-   动物用到城市。** 证据强度：标度关系是稳健的经验规律；机制解释仍有争议（见「争议与前沿」）。
+2. **Nondimensionalization turns "a problem in this field" into "a problem shared by all scales".** Barenblatt (1996)
+   gives the route: identify the controlling parameters, combine them into dimensionless groups, then derive scaling
+   laws and intermediate asymptotics—small-scale details wash out at large scales, leaving a universal form.
+   Schmidt-Nielsen (1984) uses this to explain why animals cannot be scaled up indefinitely: the scaling of structure,
+   metabolism, and locomotion with body weight is set by geometric and physical constraints. Bettencourt et al. (2007)
+   apply the same method to cities: infrastructure, economic output, crime, and so on scale sublinearly or
+   superlinearly with population size. **The same tool for "how things change with scale" can go from animals to
+   cities.** Strength of evidence: scaling relations are robust empirical regularities; the mechanism is still
+   contested (see "Controversies and frontier").
 
-3. **先看极限情形与极端值：模型在 0、∞、极大、极小时行为荒谬，它大概率错了。**
-   Mahajan (2010) 把量纲、极端情形、类比与近似当作「街斗数学」的四种启发式，用于快速估计与检验
-   答案；极端情形包括把参数推到 0 或无穷、把所有量取 1、看最坏情况。Polya (1945) 的「特殊化」是
-   同一动作：先解特例、再推广，并检查通式是否真的包含特例。**如果一般结论在某个特例上不成立，
-   结论就该改。**
+3. **Check limiting cases and extreme values first: if a model behaves absurdly at 0, ∞, very large, or very small
+   values, it is probably wrong.** Mahajan (2010) treats dimensions, extreme cases, analogy, and approximation as the
+   four heuristics of street-fighting mathematics for quickly estimating and checking answers; extreme cases include
+   pushing parameters to 0 or infinity, setting every quantity to 1, and looking at the worst case. Specialization
+   in Polya (1945) is the same move: solve a special case first, then generalize, and check whether the general
+   formula really contains the special case. **If a general conclusion fails on a special case, the conclusion must
+   change.**
 
-4. **费米估算（Fermi estimation）不是瞎猜：把问题拆成可独立估计的因子，用数量级排除方向。**
-   Weinstein & Adam (2008) 的做法是把问题拆成几个能各自估计的因子，用数量级推理给出粗略但有用的
-   答案；Mahajan (2014) 则把分而治之、抽象与比例推理作为掌控复杂性的通用手段。**估算的用途是排除，
-   不是证明**：两个方案差两个数量级时，再谈细节没有意义；差不多的，才值得回去精算。边界：估算不能
-   替代精确测量，也不能写进需要精确数字的结论。证据强度：实践方法论，不是实证发现。
+4. **Fermi estimation is not guessing: split the problem into factors that can be estimated independently, and use
+   orders of magnitude to rule out directions.** Weinstein & Adam (2008) break the problem into factors that can each
+   be estimated, using order-of-magnitude reasoning to give a rough but useful answer; Mahajan (2014) treats
+   divide-and-conquer, abstraction, and proportional reasoning as general means of mastering complexity. **The purpose
+   of estimation is elimination, not proof**: when two options differ by two orders of magnitude, arguing details is
+   pointless; only when they are close is it worth going back to precise calculation. Boundary: estimation cannot
+   replace precise measurement or go into a conclusion that needs exact numbers. Strength of evidence: practical
+   methodology, not an empirical finding.
 
-5. **守恒律与对称性先把「什么不能变」划出来，再谈「什么可以变」。**
-   物理里的常规动作是先找守恒量（能量、动量、概率归一、总预算），再找对称性（平移、旋转、标度、
-   排列不变）——对称性决定哪些结论在结构上不可能。Anderson (1972) 用对称性破缺说明层级结构：
-   上层突现规律在低层对称性破缺后才出现，所以「底层规律能推出一切」不成立。**对非物理问题，先问
-   「总量守恒吗、交换轴吗、重排会变吗」，常常比直接建模快。** 边界：守恒量与对称性是建模假设，
-   不是修辞；Anderson 是物理学短评，不是跨学科实证。
+5. **Conservation laws and symmetry first mark out what cannot change, and only then discuss what can.** The standard
+   move in physics is to look first for conserved quantities (energy, momentum, probability normalization, total
+   budget), then for symmetries (translation, rotation, scaling, permutation invariance)—symmetry determines which
+   conclusions are structurally impossible. Anderson (1972) uses symmetry breaking to explain hierarchy: higher-level
+   emergent regularities appear only after the lower-level symmetry is broken, so "lower-level laws imply everything"
+   does not hold. **For non-physical problems, asking first "is the total conserved, does swapping the axes matter,
+   does reordering change it" is often faster than modeling directly.** Boundary: conservation laws and symmetry are
+   modeling assumptions, not rhetoric; Anderson is a short physics commentary, not a cross-disciplinary empirical
+   study.
 
-6. **模型全错，但有些有用：极简模型（toy model）的价值是隔离一个机制，不是预测。**
-   Box (1976) 的核心判断是：所有模型都不精确，但可以在「构建—批评—检验」的迭代中变得有用。
-   Hesse (1966) 补充操作规则：模型是类比构造，要分清哪些关系是正类比、哪些是负类比、哪些只是中性
-   类比。用法：toy model 只保留一两个变量，用来证明「单靠这个机制就足以产生那个现象」；它不该被
-   当成预测工具。**写 toy model 时，把「我故意忽略了什么」写在第一段。** 证据强度：方法论共识。
+6. **All models are wrong, some are useful: the value of a toy model is to isolate one mechanism, not to predict.**
+   Box (1976) makes the central claim that all models are inexact, but they can become useful through iterations of
+   "build—criticize—test". Hesse (1966) adds an operating rule: a model is an analogical construct, and one must
+   distinguish which relations are positive analogies, which are negative, and which are merely neutral. How to use: a
+   toy model keeps only one or two variables to show that "this mechanism alone is enough to produce that
+   phenomenon"; it should not be treated as a prediction tool. **When writing a toy model, put "what I deliberately
+   ignored" in the first paragraph.** Strength of evidence: methodological consensus.
 
-7. **思想实验与反事实是 toy model 的近亲：把条件推到不可能处，看哪个假设在干活。**
-   Pearl (2009) 用结构因果模型与 do-算子区分「观察到 X」与「干预 X」，这是反事实问题的形式化；
-   Nersessian (2008) 对麦克斯韦电磁学等案例的分析表明，科学概念常通过类比、视觉推理与思想实验生成。
-   用法：写下一个理想实验，明确边条件与「如果干预会怎样」；若结论依赖一个不可观测的假设，把它标
-   出来。**思想实验的产出是假设，不是证据。**
+7. **Thought experiments and counterfactuals are close cousins of the toy model: push the conditions to the impossible
+   and see which assumption is doing the work.** Pearl (2009) uses structural causal models and the do-operator to
+   distinguish "observing X" from "intervening on X"—a formalization of counterfactuals; the analysis in Nersessian
+   (2008) of cases such as Maxwell's electromagnetism shows that scientific concepts are often generated through
+   analogy, visual reasoning, and thought experiments. How to use: write down an idealized experiment, make the boundary
+   conditions and "what if we intervened" explicit; if the conclusion depends on an unobservable assumption, flag it.
+   **The output of a thought experiment is a hypothesis, not evidence.**
 
-8. **抽象层次决定问题属于谁：换一层看，变量与规律都变。**
-   Anderson (1972) 的「多者异也」（more is different）是标准表述：每一层级都有不能由底层直接推出的
-   突现规律，所以不同层级需要不同学科的工具。Mahajan (2014) 把抽象列为掌控复杂性的第一步：先
-   决定忽略什么，再决定计算什么。Polya (1945) 的「找一个相关的熟悉问题」与「辅助问题」是换表示的
-   入门版本；数学与优化里的对偶（原始—对偶、傅里叶变换、拉格朗日乘子）是同一思路的强版本：把约束
-   换成变量、把最小换成最大，问题可能变简单（对偶属学科常识，表内无专门文献，标【经验】）。
-   反例是最后一道检查：全称命题找到一个反例即被推翻，Polya (1945) 的特殊化常能逼出反例。
+8. **The level of abstraction decides whose problem it is: change the level and both the variables and the
+   regularities change.** Anderson (1972) gives the standard statement, "more is different": each level has emergent
+   regularities that cannot be derived directly from the level below, so different levels need different disciplinary
+   tools. Mahajan (2014) lists abstraction as the first step in mastering complexity: decide what to ignore, then
+   decide what to compute. The "find a related familiar problem" and "auxiliary problem" moves in Polya (1945) are
+   entry-level versions of changing representation; duality in mathematics and optimization (primal–dual, Fourier
+   transform, Lagrange multipliers) is a strong version of the same idea: turn constraints into variables, turn minimization into
+   maximization, and the problem may become simpler (duality is disciplinary common knowledge, with no dedicated
+   source in the list; marked [Experience]). Counterexamples are the final check: a universal claim is refuted by a
+   single counterexample, and specialization in Polya (1945) often forces one out.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**新问题上手：先写三张纸**
-- 第一张写量与单位：列出所有变量及其量纲，检查等式两边是否一致 (Bridgman, 1922)；拼出可能的
-  无量纲组合，看哪些参数可以消掉 (Barenblatt, 1996)。
-- 第二张估量级：把答案拆成可独立估计的因子，算一个费米估计 (Weinstein & Adam, 2008)；先粗后细，
-  量级不对就别进入精算。
-- 第三张写极端情形：令每个参数取 0、1、∞，看结论是否自相矛盾或违反守恒量 (Mahajan, 2010; Polya, 1945)。
+**Starting a new problem: write out three sheets first**
+- Sheet 1, quantities and units: list all variables and their dimensions, check that both sides of each equation agree
+  (Bridgman, 1922); form candidate dimensionless groups and see which parameters cancel (Barenblatt, 1996).
+- Sheet 2, order of magnitude: split the answer into independently estimable factors and do a Fermi estimate
+  (Weinstein & Adam, 2008); go coarse to fine—if the order of magnitude is off, do not move on to precise calculation.
+- Sheet 3, extreme cases: set each parameter to 0, 1, ∞ and see whether the conclusion contradicts itself or violates
+  a conserved quantity (Mahajan, 2010; Polya, 1945).
 
-**检验别人的模型或结论**
-- 量纲检查：单位不齐的公式直接退回 (Bridgman, 1922)。
-- 极限检查：把模型推到参数边界，问「这里还合理吗」 (Mahajan, 2010)。
-- 尺度检查：结论依赖的标度指数是否跨尺度稳定、样本是否落在同一尺度区间 (Barenblatt, 1996;
-  Schmidt-Nielsen, 1984)。
-- 守恒检查：模型允许总预算、概率、质量或排列数减少吗？不允许却减少了，就是错了【经验】。
-- 反例检查：尝试构造一个满足所有前提、结论却不成立的例子 (Polya, 1945)。
-- 机制检查：标度指数与相关性本身不是因果机制，问「什么过程产生了这个数」 (Bettencourt et al., 2007)。
+**Testing someone else's model or conclusion**
+- Dimensional check: reject outright any formula whose units do not balance (Bridgman, 1922).
+- Limit check: push the model to parameter boundaries and ask "is it still reasonable here" (Mahajan, 2010).
+- Scale check: is the scaling exponent the conclusion relies on stable across scales, and do the samples fall in the
+  same scale range (Barenblatt, 1996; Schmidt-Nielsen, 1984).
+- Conservation check: does the model allow total budget, probability, mass, or permutations to decrease? If they
+  cannot and the model decreases them, it is wrong [Experience].
+- Counterexample check: try to construct a case that satisfies all premises but violates the conclusion (Polya, 1945).
+- Mechanism check: a scaling exponent and a correlation are not themselves causal mechanisms; ask "what process
+  produced this number" (Bettencourt et al., 2007).
 
-**工具速查：什么时候用哪个**
+**Tool quick reference: which to use when**
 
-| 工具 | 回答什么 | 怎么用 | 什么时候失效 |
+| Tool | Answers | How to use | When it fails |
 |---|---|---|---|
-| 量纲分析 | 公式结构对不对 | 拼无量纲组合、对齐单位 (Bridgman, 1922) | 给不出常数；类比到社科需谨慎 |
-| 无量纲化 / 标度律 | 跨尺度有没有普适规律 | 找控制参数与指数 (Barenblatt, 1996) | 尺度分离不成立时失效 |
-| 极限 / 极端值 | 模型边界是否荒谬 | 令参数取 0、1、∞ (Mahajan, 2010) | 只查必要不充分，过了极限不代表全对 |
-| 费米估算 | 量级多大、值不值得细算 | 拆因子相乘 (Weinstein & Adam, 2008) | 需要精确数字与精度时 |
-| 守恒律 / 对称性 | 哪些结论结构上不可能 | 找不变量与变换不变性【经验】 | 把近似守恒当精确守恒会出错 |
-| toy model | 哪个机制足以产生现象 | 只留 1–2 个变量，写明忽略项 (Box, 1976) | 不能当预测；外推会失真 |
-| 思想实验 / 反事实 | 哪个假设在干活 | 写清干预与边条件 (Pearl, 2009) | 产出是假设，不是证据 |
-| 抽象层次 | 问题该归哪一层、忽略什么 | 明确层级与忽略项 (Anderson, 1972; Mahajan, 2014) | 跨层推断会漏掉突现规律 |
-| 相关 / 辅助问题 / 对偶 | 换个表示能否变简单 | 换变量、换目标函数【经验】 | 变换后约束与边界可能变 |
-| 反例 | 全称命题是否成立 | 特殊化到最简情形 (Polya, 1945) | 无反例只是还没找到，不是已证明 |
+| Dimensional analysis | Is the structure of the formula right | Form dimensionless groups, align units (Bridgman, 1922) | Gives no constants; analogies to social science need caution |
+| Nondimensionalization / scaling laws | Is there a universal regularity across scales | Find controlling parameters and exponents (Barenblatt, 1996) | Fails when scale separation does not hold |
+| Limits / extreme values | Is the model absurd at its boundaries | Set parameters to 0, 1, ∞ (Mahajan, 2010) | Only a necessary, not sufficient, check: passing it does not make the model right |
+| Fermi estimation | How big is it, is it worth computing precisely | Split into factors and multiply (Weinstein & Adam, 2008) | When exact numbers and precision are required |
+| Conservation laws / symmetry | Which conclusions are structurally impossible | Find invariants and transformation invariances [Experience] | Treating approximate conservation as exact leads to error |
+| Toy model | Which mechanism is sufficient to produce the phenomenon | Keep only 1–2 variables, state what is ignored (Box, 1976) | Cannot be used for prediction; extrapolation distorts |
+| Thought experiment / counterfactual | Which assumption is doing the work | State the intervention and boundary conditions explicitly (Pearl, 2009) | The output is a hypothesis, not evidence |
+| Level of abstraction | Which level the problem belongs to, what to ignore | Specify the level and the ignored terms (Anderson, 1972; Mahajan, 2014) | Cross-level inference misses emergent regularities |
+| Related / auxiliary problems / duality | Can a change of representation simplify it | Change variables, change the objective function [Experience] | Constraints and boundaries may change under the transformation |
+| Counterexample | Does a universal claim hold | Specialize to the simplest case (Polya, 1945) | No counterexample only means none found yet, not proved |
 
-**跨学科借工具时**
-- 先检查工具依赖的假设（连续、平衡、同分布、线性、尺度分离）在目标领域是否成立，再借
-  (Barenblatt, 1996; Bridgman, 1922)。
-- 借了要一起借「怎么检验」：量纲、极限、数据拟合三者一起看 (Mahajan, 2010; Box, 1976)。
-- 标度律迁移是成功先例，但指数只是经验规律：不要把城市标度指数当作因果机制 (Bettencourt et al., 2007)。
+**When borrowing a tool across disciplines**
+- First check whether the assumptions the tool relies on (continuity, equilibrium, identical distribution, linearity,
+  scale separation) hold in the target field, then borrow it (Barenblatt, 1996; Bridgman, 1922).
+- Borrow the "how to test it" along with the tool: examine dimensions, limits, and data fitting together (Mahajan,
+  2010; Box, 1976).
+- Transferring scaling laws is a success story, but exponents are only empirical regularities: do not treat urban
+  scaling exponents as causal mechanisms (Bettencourt et al., 2007).
 
-**面向决策者时**
-- 给量级与区间，不给假精确的小数点；写明每个估计用了哪个假设【经验】。
-- 把估算写成可检验的预测：说清在什么数据下这个估计会被推翻 (Box, 1976)。
+**When addressing decision-makers**
+- Give orders of magnitude and ranges, not falsely precise decimals; state which assumption each estimate used
+  [Experience].
+- Write the estimate as a testable prediction: say what data would refute it (Box, 1976).
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common saying | How the field sees it | Basis |
 |---|---|---|
-| 量纲和单位只是形式 | 量纲不一致必错；这是最便宜的正确性检查 | (Bridgman, 1922) |
-| 尺度变化不影响规律 | 标度律由几何与物理约束决定，指数是经验规律 | (Barenblatt, 1996; Schmidt-Nielsen, 1984) |
-| 模型越精细越可靠 | 模型皆错、有些有用；toy model 用来隔离机制 | (Box, 1976) |
-| 估算不准，所以没价值 | 数量级估算足以排除方向与方案 | (Weinstein & Adam, 2008; Mahajan, 2010) |
-| 数据范围内拟合好就行 | 还要查极端情形、跨尺度与反例 | (Mahajan, 2010; Polya, 1945) |
-| 底层规律能解释上层现象 | 每层有突现规律，不能直接推出 | (Anderson, 1972) |
-| 物理能用，社会也能直接套 | 量纲与守恒假设未必满足，类比需检验 | (Bridgman, 1922; Anderson, 1972) |
-| 相关就是因果 | 要区分观察与干预 | (Pearl, 2009) |
-| 每个学科的工具可以无条件搬 | 工具依赖尺度、平衡、同分布等假设 | (Barenblatt, 1996) |
-| 估算是为了给出精确答案 | 估算是为了排除，不是证明 | (Mahajan, 2010) |
+| Dimensions and units are just formalism | Dimensional inconsistency is certain error; this is the cheapest correctness check | (Bridgman, 1922) |
+| Change of scale does not affect the laws | Scaling laws are set by geometric and physical constraints; exponents are empirical regularities | (Barenblatt, 1996; Schmidt-Nielsen, 1984) |
+| The more detailed the model, the more reliable | All models are wrong, some are useful; toy models isolate mechanisms | (Box, 1976) |
+| Estimates are inaccurate, so they are worthless | Order-of-magnitude estimates suffice to rule out directions and options | (Weinstein & Adam, 2008; Mahajan, 2010) |
+| A good fit within the data range is enough | Also check extreme cases, cross-scale behavior, and counterexamples | (Mahajan, 2010; Polya, 1945) |
+| Lower-level laws explain higher-level phenomena | Each level has emergent regularities that cannot be derived directly | (Anderson, 1972) |
+| If it works in physics it applies directly to society | Dimensional and conservation assumptions may not hold; analogies must be tested | (Bridgman, 1922; Anderson, 1972) |
+| Correlation is causation | Distinguish observation from intervention | (Pearl, 2009) |
+| Tools transfer across disciplines unconditionally | Tools rely on assumptions such as scale, equilibrium, and identical distribution | (Barenblatt, 1996) |
+| Estimation is for giving precise answers | Estimation is for elimination, not proof | (Mahajan, 2010) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **城市标度律的机制**（有争议）：Bettencourt et al. (2007) 给出超线性/亚线性的标度关系，但指数来自
-  截面数据，不是因果机制；指数稳健性与普适性也有争议（Arcaute et al., 2015）；后续对「指数为什么是这个值」
-  有不同解释。别把「标度律」写成「城市像生物一样按定律运行」。
-- **量纲分析能否用于社会科学**：Bridgman (1922) 的框架以物理为主；社科里的量纲类比常停留在隐喻层面，
-  是「物理嫉妒」的温和版本（见 `analogy-pitfalls.md`）。
-- **数学在自然科学中为何异常有效**：Wigner (1960) 把它作为哲学惊奇提出，是修辞性提法，不是经验研究，
-  不能拿来证明「数学必然有效」。
-- **「模型皆错、有些有用」的边界**：Box (1976) 是方法论随笔，不是实证；它不说明「不需要更精确的模型」。
-- **好的启发式边界在哪**：Mahajan (2010) 的启发式用于早期探索，不是证明；「用哪个近似」没有算法，
-  依赖判断【经验】。
-- **机制约束 + 数据的新组合**（前沿，初步）：把方程作为约束嵌入神经网络（如 Raissi et al., 2019）
-  是「数据+机制」的新方法，验证集中在若干偏微分方程基准问题，不能当成通则。
+- **The mechanism behind urban scaling laws** (contested): Bettencourt et al. (2007) report superlinear / sublinear
+  scaling relations, but the exponents come from cross-sectional data, not from a causal mechanism; the robustness
+  and universality of the exponents are also contested (Arcaute et al., 2015); later work offers different
+  explanations for "why the exponent has this value". Do not write "scaling laws" as "cities run by laws like
+  organisms".
+- **Whether dimensional analysis applies to the social sciences**: the framework in Bridgman (1922) is mainly about
+  physics; dimensional analogies in the social sciences often remain at the level of metaphor, a mild version of
+  "physics envy" (see `analogy-pitfalls.md`).
+- **Why mathematics is unreasonably effective in the natural sciences**: Wigner (1960) raises this as a philosophical
+  wonder; it is a rhetorical formulation, not empirical research, and cannot be used to prove that "mathematics must
+  be effective".
+- **The boundary of "all models are wrong, some are useful"**: Box (1976) is a methodological essay, not empirical
+  work; it does not imply that "more precise models are unnecessary".
+- **Where the boundary of a good heuristic lies**: the heuristics in Mahajan (2010) are for early exploration, not
+  proof; there is no algorithm for "which approximation to use"—it depends on judgment [Experience].
+- **A new combination of mechanistic constraints and data** (frontier, preliminary): embedding equations as
+  constraints in neural networks (e.g., Raissi et al., 2019) is a new "data + mechanism" approach, with validation
+  concentrated on a set of PDE benchmark problems; it cannot be taken as a general rule.
 
-## 引用边界
+## Citation boundaries
 
-- Bridgman (1922)：以物理为主；社会科学里的量纲类比需谨慎；所用 ISBN 是 AMS 重印本。
-- Barenblatt (1996)：量纲分析给结构不给常数；中间渐近依赖尺度分离的假设。
-- Schmidt-Nielsen (1984)：以动物形态与生理为主；标度指数是统计规律，不是万能定律。
-- Bettencourt et al. (2007)：基于截面数据的标度关系；标度指数本身不是因果机制。
-- Mahajan (2010)：启发式用于早期探索与检验，不是证明，不替代严格推导。
-- Mahajan (2014)：把复杂性拆成可估计部件的策略，不是具体的测量方法。
-- Weinstein & Adam (2008)：数量级估算，不用于需要精确数字的场合。
-- Polya (1945)：以数学解题为主，向其他领域推广需要判断。
-- Box (1976)：主席演讲/方法论随笔，不是实证研究。
-- Anderson (1972)：以物理学为例的短评，不是跨学科的实证比较。
-- Pearl (2009)：偏计算机科学与统计的因果推断框架；社会科学里的识别问题仍需设计。
-- Hesse (1966)：科学哲学著作，以物理学史为例，不是操作手册。
-- Nersessian (2008)：基于科学史案例的认知—历史分析，不是受控实验。
-- Wigner (1960)：演讲/哲学随笔；「unreasonable effectiveness」是修辞性提法。
-- Raissi et al. (2019)：方法论文，验证集中在若干偏微分方程基准问题。
+- Bridgman (1922): mainly physics; dimensional analogies in the social sciences need caution; the ISBN used is the
+  AMS reprint.
+- Barenblatt (1996): dimensional analysis gives structure, not constants; intermediate asymptotics rely on the
+  assumption of scale separation.
+- Schmidt-Nielsen (1984): mainly animal morphology and physiology; scaling exponents are statistical regularities,
+  not universal laws.
+- Bettencourt et al. (2007): scaling relations based on cross-sectional data; the scaling exponent itself is not a
+  causal mechanism.
+- Mahajan (2010): heuristics are for early exploration and checking, not proof, and do not replace rigorous
+  derivation.
+- Mahajan (2014): a strategy for breaking complexity into estimable parts, not a concrete measurement method.
+- Weinstein & Adam (2008): order-of-magnitude estimation, not for situations requiring exact numbers.
+- Polya (1945): mainly mathematical problem solving; extending it to other fields requires judgment.
+- Box (1976): a presidential address / methodological essay, not empirical research.
+- Anderson (1972): a short commentary using physics as its example, not a cross-disciplinary empirical comparison.
+- Pearl (2009): a causal inference framework leaning toward computer science and statistics; identification problems in
+  the social sciences still require design.
+- Hesse (1966): a work in philosophy of science, using history of physics as its example, not an operating manual.
+- Nersessian (2008): a cognitive-historical analysis based on history-of-science cases, not a controlled experiment.
+- Wigner (1960): a lecture / philosophical essay; "unreasonable effectiveness" is a rhetorical formulation.
+- Raissi et al. (2019): a methods paper whose validation is concentrated on a set of PDE benchmark problems.

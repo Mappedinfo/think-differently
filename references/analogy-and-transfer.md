@@ -1,122 +1,158 @@
-# 类比与迁移：卡住时，怎么去别的学科借一个结构
+# Analogy and transfer: When you are stuck, how to borrow a structure from another discipline
 
-回答「卡住了，能不能去别的学科找思路」「这个类比靠不靠谱」「别人的方法能不能搬过来」这类问题。
-用户在做跨学科假设、写引言里的类比、或用别的学科的理论解释本学科现象时读。案例库见
-`cross-disciplinary-cases.md`，类比的陷阱清单见 `analogy-pitfalls.md`。
+Answer questions such as "I'm stuck—can I look for ideas in another discipline", "is this analogy sound", or "can
+someone else's method be moved over". Read it when the user is forming a cross-disciplinary hypothesis, writing an
+analogy into an introduction, or using another discipline's theory to explain a phenomenon in their own. For the case
+bank see `cross-disciplinary-cases.md`; for the checklist of analogy pitfalls see `analogy-pitfalls.md`.
 
-## 核心观点
+## Core claims
 
-1. **类比看的是关系结构，不是表面相似。** Gentner (1983) 的结构映射理论（structure-mapping）说，类比是把源域中
-   对象之间的关系系统地投射到目标域，对象属性像不像只是次要线索；Gentner & Markman (1997) 把相似性拆成表面
-   相似与结构相似，真正支撑迁移的是结构对齐。Tversky (1977) 的实验还提醒：相似性不对称、不可传递，随语境和
-   显著特征变化。所以判断一个类比靠不靠谱，先画「谁和谁是什么关系」，而不是「两个东西像不像」。
+1. **Analogy is about relational structure, not surface similarity.** Gentner (1983) proposes structure-mapping theory:
+   analogy systematically projects the relations among objects in the source domain onto the target domain;
+   whether object attributes look alike is only a secondary cue. Gentner & Markman (1997) split similarity into surface
+   similarity and structural similarity: what really supports transfer is structural alignment. Tversky (1977) adds a
+   reminder from experiments: similarity is asymmetric, not transitive, and varies with context and salient features.
+   So to judge whether an analogy holds up, first draw "who stands in what relation to whom," not "do the two things
+   look alike."
 
-2. **表面像、结构不像的类比会把解法带错。** Reed et al. (1974) 让被试解表面相似但结构不同的问题：表面的像会
-   诱发错误迁移，只有结构对应时类比才有帮助。Duncker (1945) 的「功能固着」（functional fixedness）说明人会
-   被对象或概念的惯常用法卡住；他提出的「肿瘤/射线」问题后来成了类比迁移研究的经典材料。本学科的概念同样
-   能把人锁在原地。
+2. **An analogy that is surface-alike but structurally different leads the solution astray.** Reed et al. (1974) had
+   participants solve problems that were surface-similar but structurally different: surface likeness induced faulty
+   transfer, and analogy helped only when the structure corresponded. Duncker (1945) introduced "functional fixedness":
+   people get stuck on the customary use of an object or concept; his "tumor / radiation" problem later became
+   classic material for analogical-transfer research. Your own discipline's concepts can lock you in place just the
+   same.
 
-3. **类比不会自动发生：先要提取（retrieval），再要映射（mapping）。** Gick & Holyoak (1980) 的实验里，被试
-   不被提示时往往想不到用源问题的解法；一被提示，迁移效果就明显。这说明「想到别处」是一个独立、容易被跳过
-   的环节——跨学科灵感不是等来的。所以「先问别的学科有没有类似结构」必须当固定动作来练。
+3. **Analogy does not happen automatically: retrieval comes first, then mapping.** In the experiments of Gick &
+   Holyoak (1980), participants often failed to think of the source problem's solution without a hint; with a hint,
+   transfer improved markedly. This shows that "thinking of somewhere else" is a separate stage that is easily
+   skipped—cross-disciplinary inspiration is not something you wait for. So "first ask whether another discipline has a
+   similar structure" has to be practiced as a fixed move.
 
-4. **科学家在真实实验室里就是这么推理的，不只是修辞。** Dunbar (1994) 观察真实实验室发现，类比是科学家形成
-   假设、解释意外结果时常用的推理方式；Nersessian (2008) 对麦克斯韦电磁学等案例的分析，把类比、视觉推理与
-   思想实验看作概念生成的核心过程；Hofstadter & Sander (2013) 更进一步，认为概念本身就是在无数类比里形成的。
-   证据强度：实验室观察与科学史个案，不是受控实验——能说「类比是常态」，不能说「每个发现都靠类比」。
+4. **This is how scientists actually reason in real laboratories, not just a figure of speech.** Dunbar (1994), in
+   observations of real laboratories, found analogy to be a common mode of reasoning when scientists form hypotheses and
+   explain unexpected results; Nersessian (2008), analyzing Maxwell's electromagnetism and other cases, treats
+   analogy, visual reasoning, and thought experiments as core processes of concept formation; Hofstadter & Sander (2013)
+   go further and argue that concepts themselves are formed through countless analogies. Strength of evidence:
+   laboratory observation and history-of-science cases, not controlled experiments—enough to say "analogy is routine,"
+   not "every discovery rests on analogy."
 
-5. **远距离类比既是创造力来源，也是错误来源。** Holyoak & Thagard (1994) 把类比叫「心理跳跃」（mental leaps）：
-   人在相似性、结构、目的等多重约束下建立源域到目标域的映射，新想法和错误一起从这里冒出来。跨学科把距离
-   拉远，表面约束更少：本学科看不见的结构更容易冒出来，代价是源域的假设更容易被悄悄带进来而没人检查。
+5. **Distant analogies are a source of creativity and a source of error at once.** Holyoak & Thagard (1994) call
+   analogy a "mental leap": people build a source-to-target mapping under multiple constraints—similarity, structure,
+   purpose—and new ideas and errors both emerge from there. Cross-disciplinary work increases the distance and relaxes
+   surface constraints: structures invisible within your own discipline are more likely to surface, at the cost that
+   source-domain assumptions are more easily smuggled in unnoticed.
 
-6. **类比是假设生成器，不是证据。** Hesse (1966) 说科学模型是对现象世界的类比构造，要分正类比、负类比与
-   中性类比：哪些关系能迁移、哪些不能，必须逐条检验。Bartha (2010) 的要求更明确：好的类比论证必须说出一条
-   可推广的关系，关系类型（逻辑的、因果的、概率的）不同，评价标准也不同。所以流程永远是：类比 → 写清迁移
-   假设 → 在目标域检验，「X 领域也这样，所以我们也这样」不构成论证。
+6. **An analogy is a hypothesis generator, not evidence.** Hesse (1966) says a scientific model is an analogical
+   construct of the phenomenal world and must be separated into positive, negative, and neutral analogies: which
+   relations transfer and which do not must be tested one by one. Bartha (2010) is more explicit: a good analogical
+   argument must state a generalizable relation, and relation types (logical, causal, probabilistic) carry different
+   standards of evaluation. So the sequence is always: analogy → state the transfer hypothesis → test in the target
+   domain; "X also does it this way, so we do too" is not an argument.
 
-7. **「拿来」要连假设、适用条件、失败案例一起搬。** Vincent et al. (2006) 的仿生学结论是：不是照着生物的
-   样子抄，而是把生物系统的功能原理抽象出来再用于工程，并且需要跨学科团队与系统方法。Hesse (1966) 的负类比
-   是同一件事的反面提醒：源理论靠什么条件成立？那些条件在目标域在不在？不在，搬来的关系与结论一起失效。
+7. **"Borrowing" means bringing the assumptions, conditions of applicability, and failure cases along.** Vincent et
+   al. (2006) conclude from biomimicry that one should not copy the way organisms look; abstract the functional
+   principles of biological systems and apply them in engineering, which requires an interdisciplinary team and a
+   systems approach. The negative analogy in Hesse (1966) is the same point from the other side: what conditions does
+   the source theory depend on? Are those conditions present in the target domain? If not, the transferred relations and
+   conclusions fail together.
 
-8. **找类比的入口是抽象：先把问题从本学科的名词里剥出来，写成关系骨架。** Polya (1945) 的解题启发法把「找
-   一个相关的熟悉问题」「特殊化与一般化」当作通用动作；Mahajan (2010) 把量纲、极端情形、类比、近似当作
-   「有教养的猜测」的工具。具体做法：列出实体、关系、约束、时间尺度、成败指标，再把名词换成占位符——
-   剩下的骨架就是能拿去别的学科匹配的东西【经验】。Nersessian (2008) 的案例里，类比常与视觉化推理、思想
-   实验一起起作用，不只是文字游戏。
+8. **The entry point to analogy is abstraction: first strip the problem of your discipline's nouns and write it as a
+   relational skeleton.** Polya (1945) offers problem-solving heuristics that treat "find a related familiar problem" and
+   "specialization and generalization" as general moves; Mahajan (2010) treats dimensions, extreme cases, analogy, and
+   approximation as tools for "educated guessing." In practice: list entities, relations, constraints, time scales, and
+   success/failure metrics, then replace the nouns with placeholders—what remains is the skeleton you can take to other
+   disciplines for matching [Experience]. In the cases of Nersessian (2008), analogy usually works together with visual
+   reasoning and thought experiments, not as mere wordplay.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**场景一：卡住了，去别的学科找思路**
+**Scenario 1: You are stuck—look for ideas in another discipline**
 
-1. 写关系骨架：实体、关系、约束、尺度、目标。【经验】例：不是「模型训练不稳定」，而是「一个带延迟的反馈系统
-   在放大误差」。
-2. 按关系类型扫源域，不按名词扫：扩散/传播、排队/拥堵、反馈/控制、竞争/选择、搜索/探索、相变/阈值、库存/缓冲、
-   分工/比较优势（一份常用清单，【经验】）。每个源域快速问三句：他们怎么叫它？核心模型是什么？成立条件是什么？
-3. 读源域的假设与失败案例，不只读成功论文 (Hesse, 1966; Vincent et al., 2006)；先例可查
-   `cross-disciplinary-cases.md`。
-4. 写一张类比映射表（模板见 SKILL.md 的「招牌模板」）：结构对应一列只填关系，边界一列必须写满。
-5. 从表里摘 1–2 条可在目标域证伪的推论，回去检验；摘不出来，就只把它当假设 (Bartha, 2010)。
-6. 用「提示」逼自己提取：把问题改写成「如果这是物理学 / 生物学 / 经济学的问题，它会是什么样」
-   (Gick & Holyoak, 1980)。
+1. Write the relational skeleton: entities, relations, constraints, scale, goal. [Experience] Example: not "model
+   training is unstable" but "a feedback system with delay is amplifying error."
+2. Scan source domains by relation type, not by noun: diffusion / spread, queuing / congestion, feedback / control,
+   competition / selection, search / exploration, phase transition / threshold, inventory / buffer, division of labor /
+   comparative advantage (a common list, [Experience]). For each source domain, ask three quick questions: what do they
+   call it? What is the core model? What are its conditions of validity?
+3. Read the source domain's assumptions and failure cases, not only its successful papers (Hesse, 1966; Vincent et al.,
+   2006); for precedents see `cross-disciplinary-cases.md`.
+4. Write an analogy mapping table (for the template see "Signature template" in SKILL.md): the structural
+   correspondence column lists relations only, and the boundary column must be filled in.
+5. Extract 1–2 inferences falsifiable in the target domain from the table and go test them; if none can be extracted,
+   treat it only as a hypothesis (Bartha, 2010).
+6. Use a "hint" to force retrieval: rewrite the problem as "if this were a physics / biology / economics problem, what
+   would it look like" (Gick & Holyoak, 1980).
 
-**场景二：判断一个类比或隐喻靠不靠谱**
+**Scenario 2: Judging whether an analogy or metaphor holds up**
 
-- 查关系结构：把「两个东西像」翻译成「哪几个关系一一对应」，翻译不出来就是表面像 (Gentner, 1983;
-  Gentner & Markman, 1997)。
-- 查源域前提（负类比）：源模型靠哪些条件成立，这些条件在目标域在不在 (Hesse, 1966)。
-- 查可证伪的推论：说不清怎么被推翻的类比，只是修辞 (Bartha, 2010)。
-- 查隐喻预设了什么：模型与隐喻会系统性遮蔽 (Black, 1962; Lakoff & Johnson, 1980)；问「这个比喻让我忽略
-  了什么」。
-- 查是不是只借了术语：能不能把借来的词换成可操作的定义？「熵」「能量」「场」是重灾区【经验】；不能操作化
-  的借用就是隐喻滥用 (Sokal & Bricmont, 1998)。
+- Check the relational structure: translate "the two things are alike" into "which relations correspond one to one"; if
+  you cannot, it is surface likeness (Gentner, 1983; Gentner & Markman, 1997).
+- Check the source-domain premises (negative analogy): what conditions does the source model depend on, and are they
+  present in the target domain (Hesse, 1966).
+- Check for falsifiable inferences: an analogy that cannot say how it would be refuted is only rhetoric (Bartha, 2010).
+- Check what the metaphor presupposes: models and metaphors produce systematic concealment (Black, 1962; Lakoff &
+  Johnson, 1980); ask "what does this metaphor make me ignore?"
+- Check whether only the terminology was borrowed: can the borrowed word be replaced by an operational definition?
+  "Entropy," "energy," and "field" are the worst offenders [Experience]; borrowing that cannot be operationalized is
+  metaphor abuse (Sokal & Bricmont, 1998).
 
-**场景三：在论文里写「跨学科借鉴」**
+**Scenario 3: Writing "cross-disciplinary borrowing" into a paper**
 
-- 写清三段：源域做法 → 抽象出的结构或原理 → 目标域的对应与差异。别只写「借鉴了 X 领域的方法」。
-- 把负类比写出来：哪里不成立、为什么不成立；写出来反而增加可信度 (Hesse, 1966)。
-- 引源域的原始文献与综述，别只引二手转述【经验】；仿生学强调抽象功能原理，不是外观模仿 (Vincent et al., 2006)。
+- Write three steps: the source-domain practice → the abstracted structure or principle → the correspondence and
+  differences in the target domain. Do not just write "we borrowed the method of field X."
+- Write out the negative analogy: where it fails and why; stating it actually increases credibility (Hesse, 1966).
+- Cite the source domain's primary literature and reviews, not only second-hand accounts [Experience]; biomimicry
+  emphasizes abstract functional principles, not imitation of appearance (Vincent et al., 2006).
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 内行怎么看 | 依据 |
+| Common saying | How insiders see it | Basis |
 |---|---|---|
-| 两个问题看起来很像，解法可以照搬 | 表面相似会诱发错误迁移；要看关系结构是否对应 | (Gentner & Markman, 1997; Reed et al., 1974) |
-| 想不出类比是没灵感，灵感来了自然就有 | 类比要经过提取与映射；不提示就想不起来 | (Gick & Holyoak, 1980; Duncker, 1945) |
-| 类比就是打个比方，说说而已 | 类比是科学概念生成与假设形成的常用机制 | (Dunbar, 1994; Nersessian, 2008; Hofstadter & Sander, 2013) |
-| 别的学科这么做成功了，照搬也会成 | 源域的假设、边界与失败案例要一起搬 | (Hesse, 1966; Vincent et al., 2006) |
-| 类比能解释通，就说明机制找对了 | 类比只生成假设，正确性要在目标域独立检验 | (Hesse, 1966; Bartha, 2010) |
-| 借用别的学科的关键词显得理论水平高 | 术语不是洞见；不能操作化的借用是隐喻滥用 | (Sokal & Bricmont, 1998; Black, 1962) |
-| 跨学科类比靠天赋，没有方法 | 有可操作流程：抽象关系、找同构、写映射、做检验 | (Gentner, 1983; Polya, 1945) |
-| 类比越远越有创新性 | 远类比同时是创造力与错误的来源 | (Holyoak & Thagard, 1994) |
-| 相似的东西就是能类比的东西 | 相似性不对称、不可传递，依赖语境与显著特征 | (Tversky, 1977) |
+| The two problems look very similar, so the solution can be copied over | Surface similarity induces faulty transfer; check whether the relational structure corresponds | (Gentner & Markman, 1997; Reed et al., 1974) |
+| Failing to think of an analogy means lacking inspiration; it comes when it comes | Analogy requires retrieval and mapping; without a hint you will not recall it | (Gick & Holyoak, 1980; Duncker, 1945) |
+| An analogy is just a figure of speech, nothing more | Analogy is a common mechanism for generating scientific concepts and forming hypotheses | (Dunbar, 1994; Nersessian, 2008; Hofstadter & Sander, 2013) |
+| Another discipline succeeded this way, so copying it will succeed too | The source domain's assumptions, boundaries, and failure cases must come along | (Hesse, 1966; Vincent et al., 2006) |
+| If the analogy explains it, the mechanism is right | An analogy only generates hypotheses; correctness must be tested independently in the target domain | (Hesse, 1966; Bartha, 2010) |
+| Borrowing another discipline's keywords shows theoretical sophistication | Jargon is not insight; borrowing that cannot be operationalized is metaphor abuse | (Sokal & Bricmont, 1998; Black, 1962) |
+| Cross-disciplinary analogy depends on talent; there is no method | There is an operational process: abstract the relations, find an isomorphism, write the mapping, run tests | (Gentner, 1983; Polya, 1945) |
+| The more distant the analogy, the more innovative | Distant analogies are a source of creativity and of error at once | (Holyoak & Thagard, 1994) |
+| Anything similar is something you can reason about by analogy | Similarity is asymmetric, not transitive, and depends on context and salient features | (Tversky, 1977) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **结构映射能否覆盖真实科学里的类比**（主流接受框架，边界有争议）：Gentner (1983) 的框架来自实验室类比实验
-  与认知建模；Hofstadter & Sander (2013) 强调表面相似与本质相似共同驱动思维，不把结构映射当唯一机制；
-  Nersessian (2008) 的科学史案例里视觉、情境与思想实验作用更大。分歧在「真实发现里的类比有多少是纯结构
-  映射」，没有定论。
-- **类比在发现中是当场起作用还是事后讲述**（初步证据）：Dunbar (1994) 的实验室观察支持「当场使用」；但
-  样本是少数实验室，学科覆盖有限。
-- **「好的类比论证」有没有统一标准**（哲学讨论，暂无共识）：Bartha (2010) 要求说出可推广的关系，但关系类型
-  不同标准不同，没有公认的判分表。
-- 表内没有关于「大模型如何改变类比检索」的文献；被问到就明说这是表外问题，不要编。
+- **Can structure-mapping cover analogies in real science?** (mainstream accepted framework, contested boundaries):
+  The framework of Gentner (1983) comes from laboratory analogy experiments and cognitive modeling; Hofstadter & Sander
+  (2013) emphasize that surface and deep similarity jointly drive thought and do not treat structure-mapping as the only
+  mechanism; in the history-of-science cases of Nersessian (2008), visual, contextual, and thought-experimental factors
+  play a larger role. The disagreement is over "how much of analogy in real discovery is pure structure-mapping," and
+  there is no settled answer.
+- **Is analogy at work in discovery in real time or only told afterward?** (preliminary evidence): the laboratory
+  observations of Dunbar (1994) support "used on the spot," but the sample is a few laboratories with limited
+  disciplinary coverage.
+- **Is there a unified standard for a "good analogical argument"?** (philosophical discussion, no consensus yet):
+  Bartha (2010) requires stating a generalizable relation, but different relation types carry different standards, and
+  there is no agreed scoring rubric.
+- There is no literature in the table on "how large models change analogical retrieval"; if asked, say plainly that
+  this is outside the table and do not make it up.
 
-## 引用边界
+## Citation boundaries
 
-- Gentner (1983)、Gentner & Markman (1997)：框架来自实验室类比实验与认知建模，不是对真实科学发现的直接观察，
-  不能写成「科学家实际就是这样」。
-- Tversky (1977)：特征匹配实验，测的是相似性判断，不是类比推理本身。
-- Reed et al. (1974)：实验材料是表面相似但有结构差异的问题；「表面像导致错迁移」是实验室结论，不是对所有
-  失败案例的统计。
-- Gick & Holyoak (1980)：大学生、短文与数学/物理题；「提示」效应的强度与情境有关。
-- Duncker (1945)：早期小样本口语报告研究，不是现代受控实验。
-- Dunbar (1994)：对少数实验室的观察研究，不能推广到所有学科。
-- Nersessian (2008)：科学史个案的认知-历史分析，不是受控实验。
-- Hofstadter & Sander (2013)：以日常语言例子做例证式论证，不是实验证据。
-- Holyoak & Thagard (1994)：认知科学综述与理论，案例来自多领域，不是系统实证。
-- Hesse (1966)：科学哲学著作，以物理学史为例；正/负/中性类比是分析工具，不是操作手册。
-- Bartha (2010)：哲学论证，不提供自动判定好类比的方法。
-- Vincent et al. (2006)：仿生学的实践综述，结论对仿生领域最直接。
-- Sokal & Bricmont (1998)：论战性著作，所批评的对象与代表性有争议；用它提醒「术语不等于理解」，不要用它
-  一棍子打死跨学科借用。
+- Gentner (1983), Gentner & Markman (1997): the framework comes from laboratory analogy experiments and cognitive
+  modeling, not direct observation of real scientific discovery; do not write "this is what scientists actually do."
+- Tversky (1977): feature-matching experiments measuring similarity judgments, not analogical reasoning itself.
+- Reed et al. (1974): the materials were problems that were surface-similar but structurally different; "surface
+  likeness causes faulty transfer" is a laboratory finding, not a statistic over all failure cases.
+- Gick & Holyoak (1980): college students, short passages, and math / physics problems; the strength of the "hint"
+  effect depends on the setting.
+- Duncker (1945): an early small-sample verbal-report study, not a modern controlled experiment.
+- Dunbar (1994): an observational study of a few laboratories; cannot be generalized to all disciplines.
+- Nersessian (2008): cognitive-historical analysis of history-of-science cases, not controlled experiments.
+- Hofstadter & Sander (2013): illustrative argument built on everyday-language examples, not experimental evidence.
+- Holyoak & Thagard (1994): a cognitive-science review and theory with cases from several fields, not systematic
+  empirical work.
+- Hesse (1966): a philosophy-of-science work using physics history as its example; positive / negative / neutral analogy
+  are analytical tools, not an operating manual.
+- Bartha (2010): a philosophical argument that does not provide a method for automatically judging a good analogy.
+- Vincent et al. (2006): a review of biomimicry practice; its conclusions apply most directly to the biomimicry field.
+- Sokal & Bricmont (1998): a polemical work whose targets and representativeness are contested; use it to remind that
+  "terminology is not understanding," not to condemn cross-disciplinary borrowing wholesale.

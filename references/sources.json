@@ -39,7 +39,9 @@
       "year_label": "1983",
       "override": {
         "title": "Structure-mapping: A theoretical framework for analogy"
-      }
+      },
+      "note_en": "The core of analogy is the systematic mapping of relational structure: relations among objects in the source domain are projected onto the target domain, rather than surface-feature similarity. Supports 'analogy is about relational structure'.",
+      "caveat_en": "The framework rests mainly on laboratory analogy experiments and cognitive modeling, not direct observation of real scientific discovery."
     },
     {
       "id": "10.1037/0003-066x.52.1.45",
@@ -92,7 +94,9 @@
       "year_label": "1997",
       "override": {
         "title": "Structure mapping in analogy and similarity"
-      }
+      },
+      "note_en": "Analogy and similarity can be unified under the structure-mapping framework: similarity too divides into surface similarity and structural similarity, and genuine transfer depends on structural alignment. Supports 'do not be misled by surface resemblance; look for structural correspondence'.",
+      "caveat_en": "A review article, not a new empirical test."
     },
     {
       "id": "10.1016/0010-0285(80)90013-4",
@@ -142,7 +146,9 @@
       "note": "人往往想不到使用源问题的解法，除非被提示；一旦被提示，类比迁移的效果就明显。说明类比需要「提取」与「映射」两个环节，不会自动发生。支撑「要刻意去找别处的同类结构」。",
       "caveat": "实验室解题实验，被试是大学生，任务为短文与数学/物理题。",
       "cite_year": "1980",
-      "year_label": "1980"
+      "year_label": "1980",
+      "note_en": "People often fail to think of using the source problem's solution unless prompted; once prompted, analogical transfer is evident. This shows that analogy involves two stages, retrieval and mapping, and does not happen automatically. Supports 'deliberately look for analogous structures elsewhere'.",
+      "caveat_en": "A laboratory problem-solving experiment with college-student participants and short-story and math/physics problems."
     },
     {
       "id": "10.7551/mitpress/4549.001.0001",
@@ -192,7 +198,9 @@
       "note": "类比是「心理跳跃」：人们通过多重约束（相似性、结构、目的）在源域与目标域之间建立映射，从而生成新想法，也可能因此犯错。支撑「类比既是创造力来源，也是错误来源」。",
       "caveat": "以认知科学的综述与理论为主，案例来自多个领域，不是系统实证。",
       "cite_year": "1994",
-      "year_label": "1994"
+      "year_label": "1994",
+      "note_en": "Analogy is a 'mental leap': people build mappings between source and target under multiple constraints (similarity, structure, purpose), generating new ideas and also errors. Supports 'analogy is both a source of creativity and a source of error'.",
+      "caveat_en": "Mainly a cognitive-science review and theory, with cases drawn from several fields rather than systematic empirical work."
     },
     {
       "id": "10.7551/mitpress/7967.001.0001",
@@ -230,7 +238,9 @@
       "note": "科学概念常通过类比、视觉推理与思想实验等认知过程生成；对麦克斯韦电磁学等案例的分析表明，类比是概念创新的核心工具。支撑「跨学科迁移是科学概念形成的常见机制」。",
       "caveat": "基于科学史案例的认知-历史分析，不是受控实验。",
       "cite_year": "2008",
-      "year_label": "2008"
+      "year_label": "2008",
+      "note_en": "Scientific concepts are often generated through cognitive processes such as analogy, visual reasoning, and thought experiments; analyses of cases such as Maxwell's electromagnetism show that analogy is a core tool of conceptual innovation. Supports 'cross-disciplinary transfer is a common mechanism of scientific concept formation'.",
+      "caveat_en": "A cognitive-historical analysis of science-history cases, not a controlled experiment."
     },
     {
       "id": "10.7551/mitpress/4879.003.0017",
@@ -280,7 +290,9 @@
             "given": "Janet E."
           }
         ]
-      }
+      },
+      "note_en": "Observations of real laboratories found that analogy is a common reasoning device scientists use to form hypotheses and explain unexpected results, not something confined to teaching. Supports 'first ask whether another discipline has a similar structure' as a routine move in actual research.",
+      "caveat_en": "An observational study of a few laboratories; the conclusions cannot be generalized directly to all disciplines."
     },
     {
       "id": "hesse-1966-models-analogies",
@@ -312,7 +324,9 @@
       "note": "科学模型是对现象世界的类比构造；类比有正类比、负类比与中性类比，必须检验哪些关系能迁移、哪些不能。支撑「拿来不是照搬，源学科的假设和边界要一起搬」。",
       "caveat": "科学哲学著作，以物理学史为例，不是操作手册。",
       "cite_year": "1966",
-      "year_label": "1966"
+      "year_label": "1966",
+      "note_en": "Scientific models are analogical constructions of the phenomenal world; analogies can be positive, negative, or neutral, and one must test which relations transfer and which do not. Supports 'borrowing is not copying: the source discipline's assumptions and boundaries come along too'.",
+      "caveat_en": "A philosophy-of-science work using physics history as examples, not a how-to manual."
     },
     {
       "id": "hofstadter-2013-surfaces-essences",
@@ -348,7 +362,9 @@
       "note": "概念本身是在无数类比中形成的；表面相似与本质相似共同驱动日常思维，类比是思维的燃料而非修辞装饰。支撑「类比是基本认知机制」。",
       "caveat": "以大量日常语言例子做例证式论证，不是受控实验。",
       "cite_year": "2013",
-      "year_label": "2013"
+      "year_label": "2013",
+      "note_en": "Concepts themselves form through countless analogies; surface similarity and essential similarity jointly drive everyday thought, and analogy is the fuel of thinking rather than rhetorical ornament. Supports 'analogy is a basic cognitive mechanism'.",
+      "caveat_en": "An illustrative argument built on many everyday-language examples, not a controlled experiment."
     },
     {
       "id": "10.1126/science.860134",
@@ -390,7 +406,9 @@
       "note": "演化不是按蓝图设计，而是「修补」（tinkering）：用现成部件拼凑出新功能。支撑「跨学科迁移常是从现有结构拼出新解」。",
       "caveat": "以生物演化为例的随笔性论述，不是可检验的跨学科方法论。",
       "cite_year": "1977",
-      "year_label": "1977"
+      "year_label": "1977",
+      "note_en": "Evolution does not proceed by blueprint but by tinkering: new functions are assembled from available parts. Supports 'cross-disciplinary transfer often assembles new solutions from existing structures'.",
+      "caveat_en": "An essayistic argument using biological evolution as the example, not a testable cross-disciplinary methodology."
     },
     {
       "id": "10.1002/cpa.3160130102",
@@ -431,7 +449,9 @@
       "year_label": "1960",
       "override": {
         "title": "The unreasonable effectiveness of mathematics in the natural sciences"
-      }
+      },
+      "note_en": "Mathematical concepts are unreasonably effective in the natural sciences; this effectiveness is both surprising and hard to explain. Supports 'mathematics is a common language across disciplines, but its effectiveness itself warrants reflection'.",
+      "caveat_en": "A lecture/philosophical essay, not empirical research; 'unreasonable effectiveness' is a rhetorical phrase."
     },
     {
       "id": "10.1007/bf02478259",
@@ -484,7 +504,9 @@
       "year_label": "1943",
       "override": {
         "container": "The Bulletin of Mathematical Biophysics"
-      }
+      },
+      "note_en": "Describes neural networks with a logical calculus, showing that neural activity can realize propositional logic; a classic transfer from neuroscience to computation and artificial intelligence. Supports 'another discipline's structure can become a new discipline's tool'.",
+      "caveat_en": "A highly simplified model that ignores neuronal continuity and learning mechanisms."
     },
     {
       "id": "holland-1975-adaptation-natural",
@@ -516,7 +538,9 @@
       "note": "遗传算法把生物演化的选择、变异与复制机制搬到计算机优化中，开创「自然→人工」的算法迁移。支撑「生物学机制可迁移为工程方法」。",
       "caveat": "早期理论著作，算法性能的讨论以当时的计算条件为限。",
       "cite_year": "1975",
-      "year_label": "1975"
+      "year_label": "1975",
+      "note_en": "Genetic algorithms move the mechanisms of biological evolution—selection, mutation, and replication—into computer optimization, pioneering 'natural-to-artificial' algorithmic transfer. Supports 'biological mechanisms can transfer into engineering methods'.",
+      "caveat_en": "An early theoretical work; discussion of algorithmic performance is bounded by the computing conditions of its time."
     },
     {
       "id": "10.1109/3477.484436",
@@ -577,7 +601,9 @@
       },
       "note": "蚂蚁用信息素协作找路的行为被抽象成蚁群优化算法，用于旅行商等组合优化问题。支撑「社会性昆虫的行为→分布式算法」的跨学科案例。",
       "cite_year": "1996",
-      "year_label": "1996"
+      "year_label": "1996",
+      "note_en": "Ants' pheromone-based collaborative path finding is abstracted into ant colony optimization, applied to combinatorial optimization problems such as the traveling salesman problem. Supports the cross-disciplinary case 'social insect behavior to distributed algorithms'.",
+      "caveat_en": ""
     },
     {
       "id": "10.1073/pnas.0610172104",
@@ -686,7 +712,9 @@
       "note": "城市的基础设施、经济产出、创新与犯罪等指标随人口规模呈超线性或亚线性标度，可用复杂系统与标度律解释。支撑「物理/复杂科学的标度思维迁移到城市科学」。",
       "caveat": "基于截面数据的标度关系，标度指数本身不是因果机制。",
       "cite_year": "2007",
-      "year_label": "2007"
+      "year_label": "2007",
+      "note_en": "Urban indicators such as infrastructure, economic output, innovation, and crime scale superlinearly or sublinearly with population size and can be explained by complex systems and scaling laws. Supports 'transferring scaling thinking from physics and complexity science into urban science'.",
+      "caveat_en": "Scaling relations based on cross-sectional data; scaling exponents are not themselves causal mechanisms."
     },
     {
       "id": "10.1098/rsif.2006.0127",
@@ -791,7 +819,9 @@
       },
       "note": "仿生学不是表面模仿，而是把生物系统的功能原理抽象出来再用于工程；需要跨学科团队与系统方法。支撑「仿生是结构迁移，不是外观模仿」。",
       "cite_year": "2006",
-      "year_label": "2006"
+      "year_label": "2006",
+      "note_en": "Biomimetics is not surface mimicry but abstracting the functional principles of biological systems for engineering use; it requires interdisciplinary teams and a systems approach. Supports 'biomimetics is structural transfer, not appearance mimicry'.",
+      "caveat_en": ""
     },
     {
       "id": "10.1016/j.jcp.2018.10.045",
@@ -857,7 +887,9 @@
       "note": "把物理方程作为约束嵌入神经网络，使机器学习从纯数据拟合走向「数据+机制」。支撑「学科工具的相互嵌入产生新方法」。",
       "caveat": "方法论文，验证集中在若干偏微分方程基准问题。",
       "cite_year": "2019",
-      "year_label": "2019"
+      "year_label": "2019",
+      "note_en": "Embeds physical equations as constraints in neural networks, moving machine learning from pure data fitting toward 'data plus mechanism'. Supports 'mutual embedding of disciplinary tools produces new methods'.",
+      "caveat_en": "A methods paper whose validation concentrates on several PDE benchmark problems."
     },
     {
       "id": "simon-1969-sciences-artificial",
@@ -889,7 +921,9 @@
       "note": "人工科学（工程、设计、管理）关注「事物可以成为什么」，而不是「事物是什么」；设计是在有限理性下的搜索。研究者研究一个方法是否有效、为什么生效，工程师探索一个方法是否可以更有效、如何更有效。支撑「研究者与工程师是两种问题」。",
       "caveat": "哲学性论述，不是对具体工程实践的实证研究；所用 ISBN 为 1981 年第 2 版，初版 1969。",
       "cite_year": "1969",
-      "year_label": "1969"
+      "year_label": "1969",
+      "note_en": "The sciences of the artificial (engineering, design, management) ask 'what things can be' rather than 'what things are'; design is search under bounded rationality. Researchers study whether a method works and why; engineers explore whether a method can work better and how. Supports 'researchers and engineers face two different kinds of questions'.",
+      "caveat_en": "A philosophical argument, not an empirical study of specific engineering practice; the ISBN is the 1981 second edition, originally published 1969."
     },
     {
       "id": "vincenti-1990-what-engineers",
@@ -921,7 +955,9 @@
       "note": "通过航空史案例，工程知识有自己的类型与生成方式（设计概念、技术决策、理论工具、数据、实践考虑等），不能还原为科学知识。支撑「工程师有独立的知识论」。",
       "caveat": "案例集中在航空工程史，结论对其他工程领域的适用性需具体判断。",
       "cite_year": "1990",
-      "year_label": "1990"
+      "year_label": "1990",
+      "note_en": "Through aeronautical-history cases, shows that engineering knowledge has its own types and modes of generation (design concepts, technical decisions, theoretical tools, data, practical considerations, etc.) and cannot be reduced to scientific knowledge. Supports 'engineers have an independent epistemology'.",
+      "caveat_en": "The cases are concentrated in aeronautical engineering history; applicability to other engineering fields must be judged case by case."
     },
     {
       "id": "10.5040/9780815757368",
@@ -958,7 +994,9 @@
       },
       "note": "用「是否追求理解」与「是否追求用途」两个维度取代「基础/应用」二分：巴斯德象限既追求理解也追求用途。支撑「研究者与工程师不是对立，而是不同象限」。",
       "cite_year": "1997",
-      "year_label": "1997"
+      "year_label": "1997",
+      "note_en": "Replaces the basic/applied dichotomy with two dimensions—whether the work seeks understanding and whether it seeks use; Pasteur's quadrant seeks both understanding and use. Supports 'researchers and engineers are not opposites but different quadrants'.",
+      "caveat_en": ""
     },
     {
       "id": "10.4159/9780674974135",
@@ -1007,7 +1045,9 @@
       },
       "note": "发现与发明是循环互动而非线性链条；把研究分为「基础/应用」会误导科技政策与组织设计。支撑「研究者和工程师的角色是交替、循环的」。",
       "cite_year": "2016",
-      "year_label": "2016"
+      "year_label": "2016",
+      "note_en": "Discovery and invention interact cyclically rather than forming a linear chain; dividing research into 'basic/applied' misleads science policy and organizational design. Supports 'the roles of researcher and engineer alternate and recur in cycles'.",
+      "caveat_en": ""
     },
     {
       "id": "bush-1945-science-endless",
@@ -1042,7 +1082,9 @@
       "year_label": "1945",
       "override": {
         "title": "Science, the endless frontier: A report to the President"
-      }
+      },
+      "note_en": "Proposes the 'linear model' in which government funds basic research and basic research is the source of technological progress; it is the classic policy statement of the researcher-versus-engineer division and has since been criticized. Supports 'the origins and limits of the linear model'.",
+      "caveat_en": "A policy report, not empirical research; it is the text under discussion, not evidence."
     },
     {
       "id": "petroski-1985-engineer-is",
@@ -1074,7 +1116,9 @@
       "note": "工程设计的核心是预判并管理失败；成功设计往往通过分析失败案例学习。支撑「工程师的知识来自失败与迭代」。",
       "caveat": "以案例随笔为主，不是系统的工程史研究。",
       "cite_year": "1985",
-      "year_label": "1985"
+      "year_label": "1985",
+      "note_en": "The core of engineering design is anticipating and managing failure; successful design often learns by analyzing failures. Supports 'engineering knowledge comes from failure and iteration'.",
+      "caveat_en": "Mainly case essays, not systematic engineering-history research."
     },
     {
       "id": "schon-1983-reflective-practitioner",
@@ -1106,7 +1150,9 @@
       "note": "专业实践是在行动中反思：面对不确定、独特的情境，实践者通过「与情境对话」不断重构问题，而不是套用现成理论。支撑「设计者/实践者有自己的认知方式」。",
       "caveat": "以建筑、心理治疗、工程等职业实践的案例与访谈为基础，偏解释性。",
       "cite_year": "1983",
-      "year_label": "1983"
+      "year_label": "1983",
+      "note_en": "Professional practice is reflection-in-action: facing uncertain, unique situations, practitioners continually reframe the problem through a 'conversation with the situation' rather than applying ready-made theory. Supports 'designers and practitioners have their own ways of knowing'.",
+      "caveat_en": "Based on cases and interviews from professional practice in architecture, psychotherapy, and engineering; interpretive in orientation."
     },
     {
       "id": "kuhn-1962-structure-scientific",
@@ -1138,7 +1184,9 @@
       "note": "常规科学在范式内解谜；范式决定了什么问题算问题、什么算解答，危机与革命才改变标准。支撑「什么问题才算科学问题，取决于学科范式」。",
       "caveat": "科学史与哲学论述，不是对社会学意义上的「学科」的实证比较；所用 ISBN 为 1970 年第 2 版，初版 1962。",
       "cite_year": "1962",
-      "year_label": "1962"
+      "year_label": "1962",
+      "note_en": "Normal science solves puzzles within a paradigm; the paradigm determines what counts as a question and as an answer, and only crisis and revolution change the standards. Supports 'what counts as a scientific question depends on the disciplinary paradigm'.",
+      "caveat_en": "A history-and-philosophy-of-science argument, not an empirical comparison of disciplines in the sociological sense; the ISBN is the 1970 second edition, originally published 1962."
     },
     {
       "id": "10.1017/cbo9781139171434.009",
@@ -1188,7 +1236,9 @@
             "given": "Alan"
           }
         ]
-      }
+      },
+      "note_en": "Science is not the falsification of single theories but the progress or degeneration of 'research programmes': a hard core, protective belt, and heuristics together determine what is worth investigating. Supports 'a discipline's legitimacy standards have a historical structure'.",
+      "caveat_en": "A philosophical program with physics history as its main case material."
     },
     {
       "id": "laudan-1977-progress-its",
@@ -1220,7 +1270,9 @@
       "note": "用「解决经验问题」的能力衡量科学进步；不同研究传统竞争的是问题解决的有效性。支撑「科学问题是在传统内被定义和评价的」。",
       "caveat": "科学哲学著作，不是经验社会学研究。",
       "cite_year": "1977",
-      "year_label": "1977"
+      "year_label": "1977",
+      "note_en": "Measures scientific progress by the capacity to solve empirical problems; competing research traditions vie over problem-solving effectiveness. Supports 'scientific questions are defined and evaluated within a tradition'.",
+      "caveat_en": "A philosophy-of-science work, not an empirical sociological study."
     },
     {
       "id": "10.7208/chicago/9780226001050.001.0001",
@@ -1261,7 +1313,9 @@
       "year_label": "2000",
       "override": {
         "year": 2001
-      }
+      },
+      "note_en": "The splitting and merging of disciplines follows a fractal pattern: new schools often do not negate the old order but reinvent its basic oppositions. Supports 'disciplinary boundaries and legitimacy standards are not fixed'.",
+      "caveat_en": "A macro-sociological argument with limited empirical testing."
     },
     {
       "id": "10.1016/0039-3681(92)90024-z",
@@ -1299,7 +1353,9 @@
       "note": "科学有若干「推理风格」（数学、实验室、分类、概率、历史-演化等），每种风格有自己的对象与真实性标准。支撑「学科有自己的思维方式与合法性标准」。",
       "caveat": "哲学史论述，不是对各学科当前实践的调查。",
       "cite_year": "1992",
-      "year_label": "1992"
+      "year_label": "1992",
+      "note_en": "Science has several 'styles of reasoning' (mathematical, laboratory, taxonomic, probabilistic, historical-evolutionary, etc.), each with its own objects and standards of truth. Supports 'disciplines have their own ways of thinking and legitimacy standards'.",
+      "caveat_en": "A philosophical-historical argument, not a survey of current practice in each discipline."
     },
     {
       "id": "10.1093/oso/9780199240531.001.0001",
@@ -1340,7 +1396,9 @@
       "year_label": "2000",
       "override": {
         "publisher": "Oxford University Press"
-      }
+      },
+      "note_en": "Knowledge production in a discipline is organized along two dimensions, mutual dependence and task uncertainty, producing different social structures and different kinds of knowledge. Supports 'how a discipline is organized shapes its scientific standards'.",
+      "caveat_en": "A theoretical framework with limited empirical cases."
     },
     {
       "id": "becher-2001-academic-tribes",
@@ -1376,7 +1434,9 @@
       "note": "学科是「学术部落」：有各自的领地、语言、规范与文化；硬/软、纯/应用等维度塑造学者的行为。支撑「跨学科要先理解各学科的部落文化」。",
       "caveat": "基于英国高校的访谈，偏社会学描述。",
       "cite_year": "2001",
-      "year_label": "2001"
+      "year_label": "2001",
+      "note_en": "Disciplines are 'academic tribes' with their own territories, languages, norms, and cultures; dimensions such as hard/soft and pure/applied shape scholars' behavior. Supports 'interdisciplinary work must first understand each discipline's tribal culture'.",
+      "caveat_en": "Based on interviews in UK universities; predominantly sociological description."
     },
     {
       "id": "10.1214/aoms/1177704711",
@@ -1414,7 +1474,9 @@
       "note": "数据分析应被看作一门独立的科学，不只是统计学的一个分支：要处理真实数据、允许探索性分析，并形成自己的判断标准。支撑「每个学科有自己的方法论与合法性标准」。",
       "caveat": "纲领性文章，不是具体方法论文。",
       "cite_year": "1962",
-      "year_label": "1962"
+      "year_label": "1962",
+      "note_en": "Data analysis should be regarded as an independent science, not merely a branch of statistics: it deals with real data, permits exploratory analysis, and develops its own criteria of judgment. Supports 'each discipline has its own methodology and legitimacy standards'.",
+      "caveat_en": "A programmatic article, not a specific methods paper."
     },
     {
       "id": "10.1080/01621459.1976.10480949",
@@ -1459,7 +1521,9 @@
       "note": "统计学是「经验学习的科学」：通过迭代的模型批判与数据检验来学习，所有模型都错但有些有用。支撑「统计的思维方式是迭代与证伪」。",
       "caveat": "主席演讲/方法论随笔，不是实证研究。",
       "cite_year": "1976",
-      "year_label": "1976"
+      "year_label": "1976",
+      "note_en": "Statistics is the science of learning from experience: learning proceeds through iterative model criticism and data checking; all models are wrong, but some are useful. Supports 'statistical thinking is iterative and falsificationist'.",
+      "caveat_en": "A presidential address/methodological essay, not empirical research."
     },
     {
       "id": "hamming-1986-you-your",
@@ -1491,7 +1555,9 @@
       "note": "科研产出更多取决于问题选择、持续投入与开放的心态，而不是单纯的天赋；要研究重要问题、与优秀的人合作。支撑「研究品味与问题选择是学科思维的一部分」。",
       "caveat": "演讲转录，经验性建议，非系统研究。",
       "cite_year": "1986",
-      "year_label": "1986, March 7"
+      "year_label": "1986, March 7",
+      "note_en": "Research output depends more on problem choice, sustained effort, and an open mind than on raw talent alone; one should work on important problems and collaborate with excellent people. Supports 'research taste and problem choice are part of disciplinary thinking'.",
+      "caveat_en": "A transcribed talk offering experiential advice, not systematic research."
     },
     {
       "id": "simon-1947-administrative-behavior",
@@ -1523,7 +1589,9 @@
       "note": "有限理性：决策者受信息、计算与认知限制，只能追求「满意」而非最优解；组织通过程序化决策节约理性。支撑「理性是有限的，科学问题要按领域约束来看」。",
       "caveat": "以行政组织为对象，不是对所有学科的普适结论；所用 ISBN 为 1976 年再版。",
       "cite_year": "1947",
-      "year_label": "1947"
+      "year_label": "1947",
+      "note_en": "Bounded rationality: decision makers are limited by information, computation, and cognition and can only seek 'satisficing' rather than optimal solutions; organizations economize on rationality through programmed decisions. Supports 'rationality is bounded, and scientific questions must be viewed under disciplinary constraints'.",
+      "caveat_en": "Concerns administrative organizations and is not a universal conclusion for all disciplines; the ISBN is the 1976 reprint edition."
     },
     {
       "id": "10.1017/cbo9780511803161",
@@ -1561,7 +1629,9 @@
       "note": "因果不能用相关替代：用结构因果模型与 do-算子区分观察与干预，才能回答「如果改变会怎样」。支撑「计算机科学里的因果思维与统计学的方差思维不同」。",
       "caveat": "偏计算机科学与统计的因果推断框架，社会科学的识别问题仍需设计。",
       "cite_year": "2009",
-      "year_label": "2009"
+      "year_label": "2009",
+      "note_en": "Causation cannot be replaced by correlation: structural causal models and the do-operator distinguish observation from intervention, which is needed to answer 'what if we change something'. Supports 'causal thinking in computer science differs from variance thinking in statistics'.",
+      "caveat_en": "A causal-inference framework oriented toward computer science and statistics; identification problems in the social sciences still require research design."
     },
     {
       "id": "10.1126/science.177.4047.393",
@@ -1606,7 +1676,9 @@
       "year_label": "1972",
       "override": {
         "title": "More is different: Broken symmetry and the nature of the hierarchical structure of science"
-      }
+      },
+      "note_en": "Complex systems at each level exhibit new emergent regularities that cannot be derived directly from lower-level laws; reductionism is insufficient to explain higher-level phenomena. Supports 'different disciplines have regularities and questions at their own levels'.",
+      "caveat_en": "A short commentary using physics as the example, not an empirical cross-disciplinary comparison."
     },
     {
       "id": "10.1515/9781400828678",
@@ -1644,7 +1716,9 @@
       "note": "解题有通用启发法：理解问题、制定计划、执行、回顾；「找一个相关的熟悉问题」「特殊化与一般化」都是跨领域可用的工具。支撑「通用思维工具」。",
       "caveat": "以数学解题为主，向其他领域的推广需要判断。",
       "cite_year": "1945",
-      "year_label": "1945"
+      "year_label": "1945",
+      "note_en": "Problem solving has general heuristics: understand the problem, devise a plan, carry it out, look back; 'find a related familiar problem' and 'specialize and generalize' are tools usable across domains. Supports 'general-purpose thinking tools'.",
+      "caveat_en": "Primarily about mathematical problem solving; extending it to other fields requires judgment."
     },
     {
       "id": "10.1017/cbo9781107050242",
@@ -1681,7 +1755,9 @@
       },
       "note": "量纲分析与自相似、中间渐近是处理复杂问题的通用方法：先找出控制参数与无量纲组合，再求标度律。支撑「scaling laws 与量纲思维」。",
       "cite_year": "1996",
-      "year_label": "1996"
+      "year_label": "1996",
+      "note_en": "Dimensional analysis, self-similarity, and intermediate asymptotics are general methods for complex problems: first identify controlling parameters and dimensionless combinations, then derive scaling laws. Supports 'scaling laws and dimensional thinking'.",
+      "caveat_en": ""
     },
     {
       "id": "bridgman-1922-dimensional-analysis",
@@ -1713,7 +1789,9 @@
       "note": "物理量之间的关系必须量纲一致，由此可推出无量纲组合与标度关系；量纲分析是跨学科的通用检查工具。支撑「量纲检查」。",
       "caveat": "以物理为主，社会科学中的量纲类比需谨慎；所用 ISBN 为 AMS 重印本。",
       "cite_year": "1922",
-      "year_label": "1922"
+      "year_label": "1922",
+      "note_en": "Relations among physical quantities must be dimensionally consistent, from which dimensionless combinations and scaling relations can be derived; dimensional analysis is a general cross-disciplinary checking tool. Supports 'dimensional checking'.",
+      "caveat_en": "Primarily physics; dimensional analogies in the social sciences require caution; the ISBN is the AMS reprint edition."
     },
     {
       "id": "10.7551/mitpress/7728.001.0001",
@@ -1750,7 +1828,9 @@
       },
       "note": "用「街斗数学」的启发式（量纲、极端情形、类比、近似）快速估计与检验答案，比精确推导更适合早期探索。支撑「educated guessing / order-of-magnitude」。",
       "cite_year": "2010",
-      "year_label": "2010"
+      "year_label": "2010",
+      "note_en": "Uses 'street-fighting' heuristics (dimensions, extreme cases, analogy, approximation) to estimate and check answers quickly, which suits early exploration better than exact derivation. Supports 'educated guessing / order-of-magnitude'.",
+      "caveat_en": ""
     },
     {
       "id": "10.7551/mitpress/9017.001.0001",
@@ -1787,7 +1867,9 @@
       },
       "note": "通过分而治之、抽象、量纲与比例推理来「掌控复杂性」，把复杂问题化约成可估计的部件。支撑「把复杂问题拆成可估计的部分」。",
       "cite_year": "2014",
-      "year_label": "2014"
+      "year_label": "2014",
+      "note_en": "Uses divide and conquer, abstraction, dimensional analysis, and proportional reasoning to 'master complexity', reducing complex problems to estimable parts. Supports 'breaking complex problems into estimable parts'.",
+      "caveat_en": ""
     },
     {
       "id": "10.1515/9781400824441",
@@ -1836,7 +1918,9 @@
       },
       "note": "费米估算：把问题拆成可估计的因子，用数量级推理给出粗略但有意义的答案。支撑「Fermi problem / order-of-magnitude」。",
       "cite_year": "2008",
-      "year_label": "2008"
+      "year_label": "2008",
+      "note_en": "Fermi estimation: break a problem into estimable factors and use order-of-magnitude reasoning to produce a rough but meaningful answer. Supports 'Fermi problem / order-of-magnitude'.",
+      "caveat_en": ""
     },
     {
       "id": "10.1017/cbo9781139167826",
@@ -1874,7 +1958,9 @@
       "note": "生物体的结构、代谢与运动随体重的标度关系由几何与物理约束决定；标度律解释为什么动物不能无限放大。支撑「scaling laws 是跨学科通用工具」。",
       "caveat": "以动物形态与生理为主，标度指数是统计规律而非万能定律。",
       "cite_year": "1984",
-      "year_label": "1984"
+      "year_label": "1984",
+      "note_en": "Scaling relations of organisms' structure, metabolism, and locomotion with body mass are set by geometric and physical constraints; scaling laws explain why animals cannot be scaled up indefinitely. Supports 'scaling laws are a general cross-disciplinary tool'.",
+      "caveat_en": "Mainly animal morphology and physiology; scaling exponents are statistical regularities rather than universal laws."
     },
     {
       "id": "10.4159/9780674039681",
@@ -1912,7 +1998,9 @@
       "note": "不同学科有各自的「认知文化」：实验室组织、工具、证据标准与什么算发现都不同（如高能物理与分子生物学）。支撑「同一件事在不同学科算不算科学问题不同」。",
       "caveat": "基于两个学科的实验室民族志，不能代表所有学科。",
       "cite_year": "1999",
-      "year_label": "1999"
+      "year_label": "1999",
+      "note_en": "Different disciplines have their own 'epistemic cultures': laboratory organization, instruments, standards of evidence, and what counts as a discovery all differ (e.g., high-energy physics and molecular biology). Supports 'whether the same thing counts as a scientific question differs across disciplines'.",
+      "caveat_en": "Laboratory ethnography of two disciplines; cannot represent all disciplines."
     },
     {
       "id": "lakoff-1980-metaphors-we",
@@ -1948,7 +2036,9 @@
       "note": "隐喻不是修辞装饰，而是我们理解抽象概念的方式（如「争论是战争」）；隐喻会系统性地遮蔽某些面向。支撑「类比/隐喻会决定我们看到什么、忽略什么」。",
       "caveat": "以英语日常语料为主，跨语言与跨文化的普适性需要检验。",
       "cite_year": "1980",
-      "year_label": "1980"
+      "year_label": "1980",
+      "note_en": "Metaphor is not rhetorical ornament but how we understand abstract concepts (e.g., 'argument is war'); metaphors systematically hide certain aspects. Supports 'analogy and metaphor determine what we see and what we ignore'.",
+      "caveat_en": "Mainly based on everyday English data; cross-linguistic and cross-cultural generality needs testing."
     },
     {
       "id": "10.1093/acprof:oso/9780195325539.001.0001",
@@ -1985,7 +2075,9 @@
       },
       "note": "好的类比论证必须说清一个可推广的关系；不同关系类型（逻辑、因果、概率）对应不同的评价标准。支撑「类比需要论证标准，不能当证据」。",
       "cite_year": "2010",
-      "year_label": "2010"
+      "year_label": "2010",
+      "note_en": "A good analogical argument must articulate a generalizable relation; different relation types (logical, causal, probabilistic) call for different evaluative standards. Supports 'analogy needs standards of argument and cannot serve as evidence'.",
+      "caveat_en": ""
     },
     {
       "id": "10.1017/cbo9780511559990",
@@ -2023,7 +2115,9 @@
       "note": "经济学把物理学的「能量/价值」类比搬进理论，结果既误解了物理，也把经济学的价值理论自然化。支撑「physics envy 与类比搬错的后果」。",
       "caveat": "经济学思想史，不是当代实证研究。",
       "cite_year": "1989",
-      "year_label": "1989"
+      "year_label": "1989",
+      "note_en": "Economics imported the physics analogy of energy/value into its theory, thereby both misunderstanding physics and naturalizing economic value theory. Supports 'physics envy and the consequences of misapplied analogies'.",
+      "caveat_en": "History of economic thought, not contemporary empirical research."
     },
     {
       "id": "10.1037/0033-295x.84.4.327",
@@ -2064,7 +2158,9 @@
       "year_label": "1977",
       "override": {
         "title": "Features of similarity"
-      }
+      },
+      "note_en": "Similarity is not a symmetric, transitive metric: it depends on feature salience and context, and surface features can mislead analogy. Supports 'looking alike is not structural similarity'.",
+      "caveat_en": "Based on feature-matching experiments, not a direct measure of analogical reasoning."
     },
     {
       "id": "10.1037/h0093599",
@@ -2105,7 +2201,9 @@
       "year_label": "1945",
       "override": {
         "title": "On problem-solving"
-      }
+      },
+      "note_en": "Problem solving is affected by functional fixedness: habitual uses of objects and concepts block new solutions; the 'tumor/ray' problem became classic material for later analogical-transfer research. Supports 'analogy gets stuck on established uses'.",
+      "caveat_en": "An early small-sample verbal-protocol (think-aloud) study, not a modern controlled experiment."
     },
     {
       "id": "10.1016/0010-0285(74)90020-6",
@@ -2166,7 +2264,9 @@
       },
       "note": "表面相似但结构不同的问题会诱发错误迁移；只有结构对应时才有助于解题。支撑「表面像、结论错」。",
       "cite_year": "1974",
-      "year_label": "1974"
+      "year_label": "1974",
+      "note_en": "Problems that are superficially similar but structurally different induce erroneous transfer; only structural correspondence helps solve the problem. Supports 'superficial resemblance, wrong conclusions'.",
+      "caveat_en": ""
     },
     {
       "id": "sokal-1998-fashionable-nonsense",
@@ -2202,7 +2302,9 @@
       "note": "指出一些人文与社科作者把数学、物理术语当作隐喻随意使用，造成概念混乱；跨界借用术语不等于理解。支撑「不要用学科的黑话冒充洞见」。",
       "caveat": "论战性著作，所批评的对象与代表性有争议。",
       "cite_year": "1998",
-      "year_label": "1998"
+      "year_label": "1998",
+      "note_en": "Points out that some humanities and social-science authors use mathematical and physical terms loosely as metaphors, producing conceptual confusion; borrowing terms across fields is not understanding. Supports 'do not pass off disciplinary jargon as insight'.",
+      "caveat_en": "A polemical work; the targets criticized and their representativeness are disputed."
     },
     {
       "id": "10.7591/9781501741326",
@@ -2240,7 +2342,9 @@
       "note": "模型与隐喻都有「投射」结构：把源领域的关联带进目标领域（互动论），既启发新见解，也制造系统性曲解。支撑「模型/隐喻既构造知识也带来偏误」。",
       "caveat": "分析哲学文集，以语言哲学与科学哲学为例。",
       "cite_year": "1962",
-      "year_label": "1962"
+      "year_label": "1962",
+      "note_en": "Models and metaphors both have a 'projection' structure: they carry associations from a source domain into a target domain (interaction theory), yielding new insight while also producing systematic distortion. Supports 'models and metaphors both construct knowledge and introduce bias'.",
+      "caveat_en": "A collection of analytic-philosophy essays using philosophy of language and philosophy of science as examples."
     },
     {
       "id": "galison-1997-image-logic",
@@ -2272,7 +2376,9 @@
       "note": "物理学家与工程师围绕探测器展开「交易区」合作：在没有共同语言时，用局部、实用的共同规则交换信息。支撑「跨学科需要交易区」。",
       "caveat": "以 20 世纪粒子物理探测器史为主要案例。",
       "cite_year": "1997",
-      "year_label": "1997"
+      "year_label": "1997",
+      "note_en": "Physicists and engineers cooperate around detectors in a 'trading zone': without a shared language, they exchange information using local, practical shared rules. Supports 'interdisciplinarity needs a trading zone'.",
+      "caveat_en": "Main case material is the twentieth-century history of particle-physics detectors."
     },
     {
       "id": "10.1177/030631289019003001",
@@ -2332,7 +2438,9 @@
       "year_label": "1989",
       "override": {
         "title": "Institutional ecology, 'translations' and boundary objects: Amateurs and professionals in Berkeley's Museum of Vertebrate Zoology, 1907-39"
-      }
+      },
+      "note_en": "'Boundary objects' are forms (specimens, maps, standard forms) that different groups can use differently while still sharing them; they let groups without consensus collaborate. Supports 'interdisciplinary collaboration needs boundary objects'.",
+      "caveat_en": ""
     },
     {
       "id": "klein-1990-interdisciplinarity-history",
@@ -2364,7 +2472,9 @@
       "note": "系统梳理跨学科的历史、理论类型与实践模式；跨学科不是简单拼盘，而是有方法与制度的。支撑「跨学科实践有章可循」。",
       "caveat": "以人文与社科文献为主，成书较早。",
       "cite_year": "1990",
-      "year_label": "1990"
+      "year_label": "1990",
+      "note_en": "Systematically reviews the history, theoretical types, and practice models of interdisciplinarity; interdisciplinarity is not a simple assemblage but has methods and institutions. Supports 'interdisciplinary practice follows identifiable procedures'.",
+      "caveat_en": "Mainly based on humanities and social-science literature; published relatively early."
     },
     {
       "id": "repko-2017-interdisciplinary-research",
@@ -2400,7 +2510,9 @@
       "note": "给出跨学科研究的完整流程：界定问题、识别相关学科、整合见解、评估整合质量。支撑「跨学科研究是可操作的流程」。",
       "caveat": "教科书式的规范流程，不是对所有跨学科项目的经验评估。",
       "cite_year": "2017",
-      "year_label": "2017"
+      "year_label": "2017",
+      "note_en": "Provides a full workflow for interdisciplinary research: define the problem, identify relevant disciplines, integrate insights, and assess the quality of integration. Supports 'interdisciplinary research is an operational process'.",
+      "caveat_en": "A textbook-style normative process, not an empirical evaluation of all interdisciplinary projects."
     },
     {
       "id": "2017-oxford-handbook-interdisciplinarity",
@@ -2440,7 +2552,9 @@
       "note": "权威手册，覆盖跨学科与超学科的理论、方法、制度与案例，可作为跨学科实践的参考总览。支撑「跨学科研究的制度与教育实践」。",
       "cite_year": "2017",
       "year_label": "2017",
-      "cite_as": "Frodeman"
+      "cite_as": "Frodeman",
+      "note_en": "An authoritative handbook covering the theory, methods, institutions, and cases of interdisciplinarity and transdisciplinarity; serves as a reference overview for interdisciplinary practice. Supports 'the institutional and educational practice of interdisciplinary research'.",
+      "caveat_en": ""
     },
     {
       "id": "national-research-council-2015",
@@ -2471,7 +2585,9 @@
       "note": "科学团队的有效性取决于成员构成、领导、沟通与共享心智模型等可干预因素。支撑「团队科学 / 跨学科合作的组织条件」。",
       "caveat": "文献综述与专家委员会报告，不是单一实验。",
       "cite_year": "2015",
-      "year_label": "2015"
+      "year_label": "2015",
+      "note_en": "The effectiveness of science teams depends on intervenable factors such as member composition, leadership, communication, and shared mental models. Supports 'team science / organizational conditions for interdisciplinary collaboration'.",
+      "caveat_en": "A literature review and expert-committee report, not a single experiment."
     },
     {
       "id": "10.2307/257905",
@@ -2524,7 +2640,9 @@
       "year_label": "1977",
       "override": {
         "page": "217-230"
-      }
+      },
+      "note_en": "Organizations use boundary-spanning roles to buffer environmental uncertainty and obtain resources and information; interdisciplinary scholars are boundary spanners in academic organizations. Supports 'boundary spanning'.",
+      "caveat_en": "An organizational-theory review and an early work."
     },
     {
       "id": "gibbons-1994-new-production",
@@ -2576,7 +2694,9 @@
       "note": "知识生产从学科内部（Mode 1）转向面向应用、跨学科、异质团队的 Mode 2。支撑「跨学科是知识生产模式的变化」。",
       "caveat": "宏观论述，经验证据有限。",
       "cite_year": "1994",
-      "year_label": "1994"
+      "year_label": "1994",
+      "note_en": "Knowledge production shifts from within disciplines (Mode 1) to Mode 2, which is application-oriented, interdisciplinary, and organized in heterogeneous teams. Supports 'interdisciplinarity is a change in the mode of knowledge production'.",
+      "caveat_en": "A macro-level argument with limited empirical evidence."
     },
     {
       "id": "norman-2013-design-everyday",
@@ -2608,7 +2728,9 @@
       "note": "设计者必须从用户的心理模型出发；同一物件在设计师与用户眼里是不同的东西。支撑「换一个角色，问题就变了」。",
       "caveat": "以日常物品设计为例的设计心理学著作，不是实证研究。",
       "cite_year": "2013",
-      "year_label": "2013"
+      "year_label": "2013",
+      "note_en": "Designers must start from users' mental models; the same object is a different thing in the eyes of designer and user. Supports 'change roles and the problem changes'.",
+      "caveat_en": "A design-psychology book using everyday-object design as examples, not an empirical study."
     },
     {
       "id": "brown-2008-design-thinking",
@@ -2640,7 +2762,9 @@
       "note": "设计思维把设计师的工作方式（共情、原型、迭代）带进管理与创新；强调从使用者视角重新定义问题。支撑「设计者角色如何切换」。",
       "caveat": "管理学实践文章，不是实证研究。",
       "cite_year": "2008",
-      "year_label": "2008, June 1"
+      "year_label": "2008, June 1",
+      "note_en": "Design thinking brings designers' working style (empathy, prototyping, iteration) into management and innovation; it emphasizes reframing problems from the user's perspective. Supports 'how the designer role switches'.",
+      "caveat_en": "A management-practice article, not empirical research."
     },
     {
       "id": "10.5465/amr.2006.22527385",
@@ -2709,7 +2833,9 @@
             "given": "Paul E."
           }
         ]
-      }
+      },
+      "note_en": "The gap between theory and practice is not just a knowledge-transfer problem but a problem of how knowledge is produced; proposes 'engaged scholarship' as a collaborative path. Supports 'the different questions of researchers and practitioners'.",
+      "caveat_en": ""
     },
     {
       "id": "10.1177/0149206314529160",
@@ -2769,7 +2895,9 @@
       "year_label": "2014",
       "override": {
         "title": "Academics and practitioners are alike and unlike: The paradoxes of academic-practitioner relationships"
-      }
+      },
+      "note_en": "Academics and practitioners are both alike and unlike: differences often lie in tensions over logic, time horizon, communication style, rigor versus relevance, and incentives; these tensions can become research resources. Supports 'role switching requires understanding both sides' evaluation functions'.",
+      "caveat_en": ""
     },
     {
       "id": "10.2307/1511637",
@@ -2809,7 +2937,9 @@
       "year_label": "1992",
       "override": {
         "page": "5-21"
-      }
+      },
+      "note_en": "Design deals with 'wicked problems': the problem has no determinate definition, and solutions and problem definitions constitute each other; design thinking suits such problems. Supports 'the designer role handles wicked problems'.",
+      "caveat_en": ""
     },
     {
       "id": "10.1017/cbo9780511818110",
@@ -2855,7 +2985,9 @@
             "given": "Roger A."
           }
         ]
-      }
+      },
+      "note_en": "Scientists have four roles in policy: pure scientist, science arbiter, issue advocate, and honest broker; different roles carry different responsibilities. Supports 'policymakers' roles differ from those of researchers'.",
+      "caveat_en": "Mainly based on US science and technology policy cases."
     },
     {
       "id": "10.5465/amj.2007.26279170",
@@ -2897,7 +3029,9 @@
       "note": "管理研究的「严谨 vs 相关」之争需要边界跨越者；学者既要进入实践者的世界，也要守住学术标准。支撑「rigor-relevance 与角色切换」。",
       "caveat": "主编评论/立场文章，不是实证研究。",
       "cite_year": "2007",
-      "year_label": "2007"
+      "year_label": "2007",
+      "note_en": "The rigor-versus-relevance debate in management research needs boundary spanners; scholars must both enter practitioners' world and uphold academic standards. Supports 'rigor-relevance and role switching'.",
+      "caveat_en": "An editor's commentary/position piece, not empirical research."
     },
     {
       "id": "10.1098/rsif.2014.0745",
@@ -3026,7 +3160,9 @@
         "doi": "10.1098/rsif.2014.0745"
       },
       "note": "用英格兰和威尔士数千种城市边界划分方案检验城市标度律：多数城市指标随人口近似线性，指数对边界定义高度敏感；普适标度律未得到证实——城市标度这一「物理→城市」的迁移案例，指数稳健性有争议。",
-      "caveat": "单一国别案例；不能据此否定所有标度发现，但说明具体指数需谨慎。"
+      "caveat": "单一国别案例；不能据此否定所有标度发现，但说明具体指数需谨慎。",
+      "note_en": "Tests urban scaling laws using thousands of city-boundary definitions for England and Wales: most urban indicators scale approximately linearly with population, and exponents are highly sensitive to boundary definition; universal scaling laws were not confirmed—in this 'physics to cities' transfer case, the robustness of exponents is contested.",
+      "caveat_en": "A single-country case; it cannot refute all scaling findings, but it shows that specific exponents require caution."
     },
     {
       "id": "10.1016/j.amepre.2008.05.010",
@@ -3062,7 +3198,9 @@
         "doi": "10.1016/j.amepre.2008.05.010"
       },
       "note": "综述跨学科与超学科研究的评价文献：梳理评价这类研究的困难与多种评价路径，强调需要适配跨学科研究的多维评价。",
-      "caveat": "文献综述，不是实证检验；跨学科评价指标尚无统一标准。"
+      "caveat": "文献综述，不是实证检验；跨学科评价指标尚无统一标准。",
+      "note_en": "Reviews the literature on evaluating interdisciplinary and transdisciplinary research: it sorts out the difficulties of such evaluation and multiple evaluation approaches, emphasizing the need for multidimensional evaluation suited to interdisciplinary research.",
+      "caveat_en": "A literature review, not an empirical test; there is still no unified standard for interdisciplinary evaluation indicators."
     },
     {
       "id": "10.1146/annurev-soc-070308-115954",
@@ -3118,7 +3256,21 @@
         "doi": "10.1146/annurev-soc-070308-115954"
       },
       "note": "批判性综述跨学科研究：梳理跨学科沟通、知识扩散、研究评价与跨学科中心的经验研究，并检视大学推动跨学科的假设与制度碎片化；跨学科并非天然更好，定义与效果都需要检验。",
-      "caveat": "综述以美国大学与人文社科的证据为主，不是对所有国家/学科的普适结论。"
+      "caveat": "综述以美国大学与人文社科的证据为主，不是对所有国家/学科的普适结论。",
+      "note_en": "Critically reviews interdisciplinary research: it surveys empirical work on interdisciplinary communication, knowledge diffusion, research evaluation, and interdisciplinary centers, and examines universities' assumptions about promoting interdisciplinarity and the fragmentation of institutions; interdisciplinarity is not inherently better, and both its definition and effects need scrutiny.",
+      "caveat_en": "The review draws mainly on evidence from US universities and the humanities and social sciences; it is not a universal conclusion for all countries or disciplines."
     }
-  ]
+  ],
+  "themes_en": {
+    "类比与迁移": "Analogy and transfer",
+    "跨学科案例": "Cross-disciplinary cases",
+    "研究者与工程师": "Researchers and engineers",
+    "板凳世界观": "Bench worldview",
+    "学科思维方式": "Disciplinary thinking styles",
+    "通用思维工具": "General-purpose thinking tools",
+    "类比的陷阱": "Pitfalls of analogy",
+    "跨学科实践": "Interdisciplinary practice",
+    "角色切换": "Role switching",
+    "研究范式综述": "Reviews of research paradigms"
+  }
 }

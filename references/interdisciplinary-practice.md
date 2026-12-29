@@ -1,155 +1,197 @@
-# 跨学科合作怎么真的做成：交易区（trading zone）、边界物与共同语言
+# How interdisciplinary collaboration actually gets done: Trading zones, boundary objects, and shared language
 
-回答「怎么跟另一个学科的人合作」「跨学科会议怎么开」「跨学科论文怎么审」「为什么跨学科项目总是
-失败」这类问题。用户是准备拉跨学科团队的研究者、参加跨学科项目的研究生、审跨学科稿件的编辑时读。
-它讲组织与沟通的做法；「怎么借别的学科的思路」见 `analogy-and-transfer.md`，「角色怎么换」见
-`role-switching.md`。
+Answer questions such as "how do I work with people from another discipline", "how should an interdisciplinary meeting
+be run", "how do I review an interdisciplinary paper", or "why do interdisciplinary projects always fail". Read it when
+the user is a researcher assembling an interdisciplinary team, a graduate student in an interdisciplinary project, or
+an editor reviewing an interdisciplinary manuscript. It covers organizational and communication practice; for "how to
+borrow ideas from another discipline" see `analogy-and-transfer.md`, and for "how to switch roles" see
+`role-switching.md`.
 
-## 核心观点
+## Core claims
 
-1. **跨学科的第一道墙不是词汇，而是「什么算好问题、什么算证据」不同。**
-   对高能物理与分子生物学的实验室民族志研究 (Knorr Cetina, 1999) 表明，不同学科有不同的「认知文化」
-   （epistemic cultures）：实验室组织、工具、证据标准、什么算发现都不同。Becher & Trowler (2001)
-   把学科称为「学术部落」（academic tribes）：各自有领地、语言、规范与文化，硬/软、纯/应用等维度
-   塑造学者行为。Hacking (1992) 则说科学有若干「推理风格」，每种风格有自己的对象与真实性标准。
-   **所以跨学科先对齐标准（什么算回答），再对齐词汇。** 证据强度：民族志与社会学描述，基于少数
-   案例/英国高校访谈。
+1. **The first wall in interdisciplinary work is not vocabulary but differing views of "what counts as a good question
+   and what counts as evidence."** A laboratory ethnography of high-energy physics and molecular biology (Knorr Cetina,
+   1999) shows that disciplines have different "epistemic cultures": laboratory organization, tools, standards of
+   evidence, and what counts as a discovery all differ. Becher & Trowler (2001) call disciplines "academic tribes":
+   each has its own territory, language, norms, and culture, and dimensions such as hard/soft and pure/applied shape
+   scholars' behavior. Hacking (1992) argues that science has several "styles of reasoning," each with its own objects
+   and standards of truth. **So in interdisciplinary work, align on standards (what counts as an answer) before aligning
+   vocabulary.** Strength of evidence: ethnographic and sociological description based on a few cases / interviews in
+   UK universities.
 
-2. **「交易区」：没有共同语言时，合作靠局部、实用的共同规则，而不是先统一理论。**
-   Galison (1997) 研究 20 世纪粒子物理的探测器合作：物理学家与工程师在没有共同语言时，用局部、
-   实用的共同规则交换信息，形成「交易区」。含义很具体：跨学科项目一开始就该产出可交换的「局部协议」
-   ——数据格式、误差口径、交付物、什么叫「做完了」——而不是先争论本体论。**交易区不要求共识，
-   只要求能交换。** 边界：这一结论主要来自粒子物理探测器史。
+2. **The "trading zone": when there is no shared language, collaboration rests on local, pragmatic shared rules rather
+   than a prior unification of theory.** Galison (1997) studied detector collaborations in twentieth-century particle
+   physics: physicists and engineers without a common language exchanged information through local, pragmatic shared
+   rules, forming a "trading zone." The implication is concrete: an interdisciplinary project should produce
+   exchangeable "local protocols" from the start—data formats, error conventions, deliverables, what "done" means—instead
+   of arguing over ontology first. **A trading zone does not require consensus, only the ability to exchange.** Boundary:
+   this conclusion comes mainly from the history of particle-physics detectors.
 
-3. **「边界物」让没有共识的群体也能协作：可共享、可各自解读的形式。**
-   Star & Griesemer (1989) 的博物馆个案里，标本、地图、标准表格这类「边界物」（boundary object）
-   被不同群体以不同方式使用，却仍能共享，从而在没有共识时也能协作。对跨学科项目，边界物就是：
-   共享数据集、统一定义的指标表、共同维护的术语表、原型或联合模型。**先造边界物，比先写大论文
-   更能让团队动起来。** 证据强度：STS 经典个案，概念后被广泛泛化使用。
+3. **"Boundary objects" let groups without consensus collaborate: forms that can be shared while each group interprets
+   them its own way.** In the museum case of Star & Griesemer (1989), "boundary objects" such as specimens, maps, and
+   standard forms were used differently by different groups yet still shared, allowing collaboration without consensus.
+   For an interdisciplinary project, boundary objects are: shared datasets, metric tables with agreed definitions, a
+   jointly maintained glossary, prototypes, or a joint model. **Building a boundary object first gets a team moving
+   better than writing the big paper first.** Strength of evidence: a classic STS case; the concept was later
+   generalized widely.
 
-4. **学科边界不是固定的，团队结构要匹配任务的不确定性。**
-   Abbott (2001) 认为学科之间分分合合呈分形模式：新学派往往不是否定旧秩序，而是重新发明基本对立。
-   Whitley (2000) 用「相互依赖」与「任务不确定性」两个维度解释学科的知识生产是如何被组织的。
-   Klein (1990) 梳理跨学科的历史、理论与类型，核心结论是：跨学科不是拼盘，而是有方法与制度的。
-   跨学科研究的领域总览（理论、方法、制度与案例）见 Frodeman et al. (2017) 的跨学科手册。
-   **任务越不确定，团队越需要边做边定问题、需要边界跨越者；任务越确定，越可以按分工推进。**
-   证据强度：宏观社会学与理论框架，经验检验有限。
+4. **Disciplinary boundaries are not fixed, and team structure must match the uncertainty of the task.** Abbott (2001)
+   argues that the splitting and merging of disciplines follows a fractal pattern: new schools often do not overturn
+   the old order but reinvent the basic oppositions. Whitley (2000) uses two dimensions—"mutual dependence" and "task
+   uncertainty"—to explain how a discipline's knowledge production is organized. Klein (1990) traces the history,
+   theory, and types of interdisciplinarity, with the core conclusion that interdisciplinarity is not a patchwork but
+   has methods and institutions. For a field overview of interdisciplinary research (theory, methods, institutions, and
+   cases), see the interdisciplinary handbook by Frodeman et al. (2017). **The more uncertain the task, the more the
+   team needs to define the problem as it goes and to have boundary spanners; the more certain the task, the more it
+   can proceed by division of labor.** Strength of evidence: macro-sociological argument and theoretical frameworks,
+   with limited empirical testing.
 
-5. **跨学科是知识生产模式的变化，不只是「几个人合作」。**
-   Gibbons et al. (1994) 把知识生产从学科内部（Mode 1）到面向应用、跨学科、异质团队的转向称为
-   Mode 2。含义：资助、考核、署名与评审制度是跨学科成败的硬约束，不是背景噪音。边界：
-   Gibbons et al. 是宏观论述，经验证据有限。
+5. **Interdisciplinarity is a change in the mode of knowledge production, not just "a few people cooperating."** Gibbons
+   et al. (1994) call the shift from knowledge produced inside disciplines (Mode 1) to application-oriented,
+   interdisciplinary, heterogeneous teams Mode 2. Implication: funding, evaluation, authorship, and review systems are
+   hard constraints on whether interdisciplinarity succeeds, not background noise. Boundary: Gibbons et al. is a
+   macro-level argument with limited empirical evidence.
 
-6. **跨学科研究有可操作流程：界定问题→识别相关学科→整合见解→评估整合质量。**
-   Repko & Szostak (2017) 把它写成一套流程；Klein (1990) 说明跨学科有章可循。**关键在「整合」**：
-   把两个学科并列各写一段是拼盘；判断标准是是否产生了单一学科拿不出的解释、方法或对象。
-   证据强度：教科书式规范流程，不是对所有跨学科项目的经验评估。
+6. **Interdisciplinary research has an operational process: define the problem → identify relevant disciplines →
+   integrate insights → evaluate the quality of integration.** Repko & Szostak (2017) set it out as a process; Klein
+   (1990) shows that interdisciplinarity has a method. **The key is "integration"**: writing one section per discipline
+   side by side is a patchwork; the test is whether an explanation, method, or object emerges that no single discipline
+   could deliver. Strength of evidence: a textbook-style normative process, not an empirical evaluation of all
+   interdisciplinary projects.
 
-7. **团队有效性的杠杆是可干预的：成员构成、领导、沟通、共享心智模型。**
-   National Research Council 在 2015 年的报告里综述科学团队研究：团队有效性取决于成员构成、领导、
-   沟通与共享心智模型等可干预因素（文献综述与专家委员会报告，不是单一实验）。组织理论里的
-   「边界跨越角色」是同一件事的机制：组织通过边界跨越者缓冲环境不确定性、获取资源与信息
-   (Aldrich & Herker, 1977)；跨学科者就是学术组织的边界跨越者。**所以：指定跨越者、建共享术语与
-   共享模型、定期对齐——这些是可设计的，不是靠默契。**
+7. **Team effectiveness has levers you can intervene on: member composition, leadership, communication, and shared
+   mental models.** The National Research Council's 2015 report reviews the science-of-teams literature: team
+   effectiveness depends on intervenable factors such as member composition, leadership, communication, and shared
+   mental models (a literature review and expert-committee report, not a single experiment). The "boundary-spanning
+   role" in organizational theory is the mechanism behind the same thing: organizations use boundary spanners to
+   buffer environmental uncertainty and acquire resources and information (Aldrich & Herker, 1977); interdisciplinary
+   scholars are the boundary spanners of academic organizations. **So: designate spanners, build shared terminology and
+   shared models, align regularly—these are design choices, not a matter of chemistry.**
 
-8. **跨学科合作失败的头号原因是评价与激励不对齐，不是「沟通不畅」。**
-   理论与实践（及不同知识群体）之间的鸿沟不只是知识传播问题，而是知识生产方式的问题
-   (Van de Ven & Johnson, 2006)，因此他们提出「参与式学术」（engaged scholarship）。Bartunek & Rynes (2014)
-   指出学者与实践者的差异集中在逻辑、时间尺度、沟通风格、严谨与相关、激励等张力上，这些张力也
-   可以成为研究资源。Gulati (2007) 说严谨 vs 相关之争需要边界跨越者：学者既要进入实践者世界，
-   也要守住学术标准。**项目开始就谈署名、数据归属、考核口径、时间表，比事后调解便宜。**
-   证据强度：立场/概念文章与定性综述，不是因果实证。
+8. **The number-one cause of failed interdisciplinary collaboration is misaligned evaluation and incentives, not "poor
+   communication."** The gap between theory and practice (and between different knowledge communities) is not merely a
+   problem of knowledge dissemination but a problem of how knowledge is produced (Van de Ven & Johnson, 2006), which
+   is why they propose "engaged scholarship." Bartunek & Rynes (2014) note that differences between scholars and
+   practitioners cluster around tensions in logic, timescales, communication styles, rigor versus relevance, and
+   incentives, and that these tensions can also become research resources. Gulati (2007) argues that the rigor vs
+   relevance debate needs boundary spanners: scholars must both enter the practitioner's world and hold to academic
+   standards. **Discussing authorship, data ownership, evaluation criteria, and timelines at the start of a project is
+   cheaper than mediating afterward.** Strength of evidence: position / conceptual pieces and qualitative reviews, not
+   causal empirical evidence.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**启动跨学科项目**
-- 写一页问题陈述，标出哪些部分超出本学科、需要哪个学科补 (Repko & Szostak, 2017)。
-- 每个学科写一页「我们怎么判断一个解释好不好」：证据标准、可接受的误差、什么算贡献
-  (Knorr Cetina, 1999; Becher & Trowler, 2001; Hacking, 1992)。
-- 先选一个边界物做起来：共享数据集、统一定义的指标表、术语表或原型 (Star & Griesemer, 1989)。
-- 先谈署名、数据归属、考核口径、时间表——这些是激励问题，不是沟通问题
-  (Van de Ven & Johnson, 2006; Bartunek & Rynes, 2014)。
-- 指定边界跨越者或项目经理；任务越不确定，越需要有人在两边翻译 (Aldrich & Herker, 1977; Whitley, 2000)。
+**Starting an interdisciplinary project**
+- Write a one-page problem statement marking which parts fall outside your discipline and which discipline is needed to
+  fill them (Repko & Szostak, 2017).
+- Have each discipline write one page on "how we judge whether an explanation is good": standards of evidence,
+  acceptable error, what counts as a contribution (Knorr Cetina, 1999; Becher & Trowler, 2001; Hacking, 1992).
+- Pick one boundary object and start building it: a shared dataset, a metric table with agreed definitions, a glossary,
+  or a prototype (Star & Griesemer, 1989).
+- Talk about authorship, data ownership, evaluation criteria, and timelines first—these are incentive problems, not
+  communication problems (Van de Ven & Johnson, 2006; Bartunek & Rynes, 2014).
+- Designate a boundary spanner or project manager; the more uncertain the task, the more you need someone who can
+  translate between the two sides (Aldrich & Herker, 1977; Whitley, 2000).
 
-**开跨学科会议**
-- 先讲问题，再讲方法；每个学科先讲「我们怎么判断一个答案好不好」 (Knorr Cetina, 1999)。
-- 每次会议要产出可交换的局部协议：数据格式、误差口径、交付物、下一步谁做什么 (Galison, 1997)。
-  不产出协议的会只是交流，不是协作。
-- 用边界物做讨论媒介（同一张表、同一个数据集），少用各自的黑话 (Star & Griesemer, 1989)。
-- 分歧写进「未决问题清单」，标明它属于哪个学科的假设冲突【经验】。
+**Running an interdisciplinary meeting**
+- Discuss the problem before the methods; have each discipline first say how it judges whether an answer is good
+  (Knorr Cetina, 1999).
+- Every meeting should produce exchangeable local protocols: data formats, error conventions, deliverables, who does
+  what next (Galison, 1997). A meeting that produces no protocol is only an exchange, not collaboration.
+- Use a boundary object as the medium of discussion (the same table, the same dataset), and rely less on each side's
+  jargon (Star & Griesemer, 1989).
+- Write disagreements into an "open issues list" and mark which discipline's assumption conflict each belongs to
+  [Experience].
 
-**建立共同语言**
-- 做术语表：每个术语给目标读者版定义、本学科版定义与一个例子【经验】。
-- 不要追求完全统一：交易区允许局部规则与局部共识 (Galison, 1997)。
-- 共享模型与共享数据比共享口号有用：团队有效性依赖共享心智模型 (National Research Council, 2015)。
+**Building a shared language**
+- Build a glossary: for each term, give a definition for the target audience, a definition from your own discipline, and
+  one example [Experience].
+- Do not aim for complete unification: a trading zone allows local rules and local consensus (Galison, 1997).
+- Shared models and shared data are more useful than shared slogans: team effectiveness depends on shared mental models
+  (National Research Council, 2015).
 
-**写跨学科论文**
-- 贡献声明分开写：对本学科的贡献、对另一学科的贡献、对整合的贡献【经验】。
-- 整合段落要回答「1+1>2 在哪」：单一学科拿不出来的是什么 (Repko & Szostak, 2017; Klein, 1990)。
-- 每个学科的假设和边界都写清，别让读者替你们补 (Klein, 1990)。
-- 标明定位：是在学科内部推进，还是面向应用、异质团队的 Mode 2 (Gibbons et al., 1994)。
+**Writing an interdisciplinary paper**
+- Write the contribution statement in separate parts: contribution to your own discipline, contribution to the other
+  discipline, contribution to integration [Experience].
+- The integration paragraph must answer "where is 1 + 1 > 2": what is it that no single discipline could deliver
+  (Repko & Szostak, 2017; Klein, 1990).
+- State each discipline's assumptions and boundaries explicitly; do not leave readers to fill them in (Klein, 1990).
+- State your positioning: advancing within a discipline, or Mode 2 with its application orientation and heterogeneous
+  teams (Gibbons et al., 1994).
 
-**审跨学科稿件 / 项目**
-- 看问题是否真的需要多学科：单学科能做到的「跨学科」是包装 (Repko & Szostak, 2017)。
-- 看整合质量：是否产生新解释/新方法，还是各写一段的拼盘 (Klein, 1990)。
-- 看假设是否越界：一个学科的结论有没有被搬到不满足前提的另一个学科（见 `analogy-pitfalls.md`）。
-- 看边界物与共同数据是否存在、术语是否定义 (Star & Griesemer, 1989)【经验】。
-- 评审人构成：至少一位来自另一个学科，并被要求评「可理解性」而不只是「正确性」【经验】。
+**Reviewing an interdisciplinary manuscript / project**
+- Check whether the problem really needs multiple disciplines: "interdisciplinary" work that a single discipline could
+  do is packaging (Repko & Szostak, 2017).
+- Check the quality of integration: does it produce a new explanation / method, or is it a patchwork of one section per
+  discipline (Klein, 1990).
+- Check whether assumptions cross their bounds: has a conclusion from one discipline been moved to another that does
+  not satisfy its premises (see `analogy-pitfalls.md`).
+- Check whether a boundary object and shared data exist and whether terms are defined (Star & Griesemer, 1989)
+  [Experience].
+- Reviewer composition: at least one reviewer from another discipline, asked to assess "intelligibility," not only
+  "correctness" [Experience].
 
-**找互补的学科与伙伴**
-- 按「缺什么机制、方法、数据」找学科，不按「哪个领域热」找【经验】。
-- 用 Whitley (2000) 的「相互依赖 / 任务不确定性」判断合作方式：不确定性高的领域更需要长期驻留与
-  共同产出，而不只是共享数据。
-- 仿生、工程—生物这类合作要先有跨学科团队与系统方法，不是找个生物学家配色 (Vincent et al., 2006)。
+**Finding complementary disciplines and partners**
+- Choose disciplines by "what mechanism, method, or data are missing," not by "which field is hot" [Experience].
+- Use the "mutual dependence / task uncertainty" dimensions of Whitley (2000) to decide the mode of collaboration:
+  fields with high uncertainty need longer stays and joint output, not just shared data.
+- Collaboration of the biomimicry or engineering–biology kind needs an interdisciplinary team and a systems approach
+  from the start, not a biologist hired for decoration (Vincent et al., 2006).
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common saying | How the field sees it | Basis |
 |---|---|---|
-| 跨学科就是各写一块拼起来 | 拼盘不是跨学科，要看整合质量 | (Klein, 1990; Repko & Szostak, 2017) |
-| 先统一术语和理论，再开始合作 | 交易区允许局部共同规则，不必先统一 | (Galison, 1997) |
-| 沟通不畅就多开几个会 | 更缺的是边界物、共享模型与激励对齐 | (Star & Griesemer, 1989; National Research Council, 2015) |
-| 学科差异只是词汇问题 | 证据标准、什么算发现都不同 | (Knorr Cetina, 1999; Hacking, 1992) |
-| 跨学科研究没有方法 | 有流程：界定问题、识别学科、整合、评估 | (Repko & Szostak, 2017) |
-| 跨学科项目失败主要是性格冲突 | 激励、时间尺度、严谨—相关张力是结构性原因 | (Bartunek & Rynes, 2014; Van de Ven & Johnson, 2006) |
-| 学科边界是固定的 | 学科边界分分合合，是历史性的 | (Abbott, 2001) |
-| 跨学科成果要按单学科标准评 | 需要边界跨越者守住标准，也需要跨学科评价 | (Gulati, 2007; Klein, 1990) |
-| 团队越大越好 | 有效性取决于构成、领导、沟通与共享心智模型 | (National Research Council, 2015) |
-| 跨学科是几个人好心合作 | 是知识生产模式与制度的变化 | (Gibbons et al., 1994) |
-| 学科差异靠一次工作坊能解决 | 需要持续的边界物与边界跨越角色 | (Galison, 1997; Aldrich & Herker, 1977) |
-| 有应用价值的问题就是跨学科 | 跨学科的关键是整合，不是有没有应用 | (Klein, 1990; Gibbons et al., 1994) |
+| Interdisciplinarity is each person writing a block and stitching them together | A patchwork is not interdisciplinary work; check the quality of integration | (Klein, 1990; Repko & Szostak, 2017) |
+| Unify terminology and theory first, then start collaborating | A trading zone allows local shared rules; no need to unify first | (Galison, 1997) |
+| If communication is poor, hold more meetings | What is missing is boundary objects, shared models, and aligned incentives | (Star & Griesemer, 1989; National Research Council, 2015) |
+| Disciplinary differences are just a matter of vocabulary | Standards of evidence and what counts as a discovery differ too | (Knorr Cetina, 1999; Hacking, 1992) |
+| Interdisciplinary research has no method | It has a process: define the problem, identify disciplines, integrate, evaluate | (Repko & Szostak, 2017) |
+| Interdisciplinary projects fail mainly because of personality clashes | Incentives, timescales, and the rigor–relevance tension are structural causes | (Bartunek & Rynes, 2014; Van de Ven & Johnson, 2006) |
+| Disciplinary boundaries are fixed | Disciplinary boundaries split and merge; they are historical | (Abbott, 2001) |
+| Interdisciplinary output should be judged by single-discipline standards | It needs boundary spanners who hold the standards, and it needs interdisciplinary evaluation | (Gulati, 2007; Klein, 1990) |
+| Bigger teams are better | Effectiveness depends on composition, leadership, communication, and shared mental models | (National Research Council, 2015) |
+| Interdisciplinarity is a few people cooperating in good faith | It is a change in the mode of knowledge production and in institutions | (Gibbons et al., 1994) |
+| One workshop can resolve disciplinary differences | It needs sustained boundary objects and boundary-spanning roles | (Galison, 1997; Aldrich & Herker, 1977) |
+| A problem with application value is interdisciplinary | The key to interdisciplinarity is integration, not whether there is an application | (Klein, 1990; Gibbons et al., 1994) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **Mode 2 是否真的取代了 Mode 1**（有争议）：Gibbons et al. (1994) 是宏观论述、经验证据有限；
-  不少领域仍以学科内部生产为主，跨学科多为补充。别把「Mode 2 到来」当既成事实引用。
-- **跨学科评审标准**：尚无统一规范；Repko & Szostak (2017) 是教科书式规范流程，不是对所有跨学科
-  项目的经验评估。「整合质量」如何度量，仍无公认指标【经验】。
-- **交易区能否推广**：Galison (1997) 只基于 20 世纪粒子物理探测器史；把它套到人文与社科跨学科
-  合作上是类比使用，需要检验边界（见 `analogy-pitfalls.md`）。
-- **边界物概念的泛化**：Star & Griesemer (1989) 是单一博物馆个案，后来成为 STS 的通用概念；
-  用得过宽时容易把任何共享文件都叫边界物【经验】。
-- **超学科（transdisciplinarity）**：常与跨学科混用；区别在于是否引入非学术参与者，是规范问题，
-  不只是术语之争【经验】。
-- **团队科学的证据强度**：National Research Council 在 2015 年的报告是文献综述与专家委员会报告；
-  团队构成与有效性的因果方向受观测条件限制。
+- **Has Mode 2 really replaced Mode 1?** (contested): Gibbons et al. (1994) is a macro-level argument with limited
+  empirical evidence; many fields still produce knowledge mainly within disciplines, with interdisciplinarity as a
+  supplement. Do not cite "the arrival of Mode 2" as an established fact.
+- **Interdisciplinary review standards**: there is no unified standard yet; Repko & Szostak (2017) offer a textbook-style
+  normative process, not an empirical evaluation of all interdisciplinary projects. How to measure "quality of
+  integration" still has no agreed metric [Experience].
+- **Can the trading zone be generalized?** Galison (1997) is based only on the history of twentieth-century
+  particle-physics detectors; applying it to interdisciplinary collaboration in the humanities and social sciences is
+  analogical use and needs its boundaries checked (see `analogy-pitfalls.md`).
+- **Generalization of the boundary-object concept**: Star & Griesemer (1989) is a single museum case that later became a
+  general STS concept; used too loosely, it makes any shared file a "boundary object" [Experience].
+- **Transdisciplinarity**: often conflated with interdisciplinarity; the difference is whether non-academic participants
+  are included, which is a normative question, not just a terminological dispute [Experience].
+- **Strength of evidence in the science of teams**: the National Research Council's 2015 report is a literature review
+  and expert-committee report; the causal direction between team composition and effectiveness is limited by the
+  observational conditions.
 
-## 引用边界
+## Citation boundaries
 
-- Galison (1997)：以 20 世纪粒子物理探测器史为主要案例，不是通用操作手册。
-- Star & Griesemer (1989)：单一博物馆个案；「边界物」后来被泛化使用。
-- Knorr Cetina 在 1999 年的实验室民族志：基于两个学科，不能代表所有学科。
-- Becher & Trowler (2001)：基于英国高校的访谈，偏社会学描述。
-- Hacking (1992)：哲学史论述，不是对各学科当前实践的调查。
-- Whitley (2000)：理论框架，经验案例有限。
-- Abbott (2001)：宏观社会学论述，经验检验有限。
-- Gibbons et al. (1994)：宏观论述，经验证据有限。
-- Klein (1990)：以人文与社科文献为主，成书较早。
-- Frodeman et al. (2017)：手册/总览，不是系统实证。
-- Repko & Szostak (2017)：教科书式规范流程，不是对所有跨学科项目的经验评估。
-- National Research Council 在 2015 年的报告：文献综述与专家委员会报告，不是单一实验。
-- Aldrich & Herker (1977)：组织理论综述，早期文献。
-- Gulati (2007)：主编评论/立场文章，不是实证研究。
-- Van de Ven & Johnson 在 2006 年的概念性论文：不是实证研究。
-- Bartunek & Rynes (2014)：概念性/综述文章，不是因果实证。
-- Vincent et al. (2006)：仿生实践与理论的综述，不是对跨学科团队的实证研究。
+- Galison (1997): the main case is the history of twentieth-century particle-physics detectors, not a general operating
+  manual.
+- Star & Griesemer (1989): a single museum case; "boundary object" was later generalized.
+- Knorr Cetina (1999): laboratory ethnography based on two disciplines; cannot represent all disciplines.
+- Becher & Trowler (2001): based on interviews in UK universities, a mainly sociological description.
+- Hacking (1992): a philosophical-historical essay, not a survey of current practice in each discipline.
+- Whitley (2000): a theoretical framework with limited empirical cases.
+- Abbott (2001): a macro-sociological argument with limited empirical testing.
+- Gibbons et al. (1994): a macro-level argument with limited empirical evidence.
+- Klein (1990): based mainly on humanities and social-science literature; an older book.
+- Frodeman et al. (2017): a handbook / overview, not systematic empirical work.
+- Repko & Szostak (2017): a textbook-style normative process, not an empirical evaluation of all interdisciplinary
+  projects.
+- National Research Council's 2015 report: a literature review and expert-committee report, not a single experiment.
+- Aldrich & Herker (1977): an organizational-theory review, an early work.
+- Gulati (2007): an editor's commentary / position piece, not an empirical study.
+- Van de Ven & Johnson's 2006 conceptual paper: not an empirical study.
+- Bartunek & Rynes (2014): a conceptual / review article, not causal empirical evidence.
+- Vincent et al. (2006): a review of biomimicry practice and theory, not an empirical study of interdisciplinary teams.

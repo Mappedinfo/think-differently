@@ -1,81 +1,181 @@
-# 研究者 vs 工程师：同一种工作，两种问题、两套判据
+# Researcher vs engineer: One kind of work, two kinds of problems, two sets of criteria
 
-回答"研究者和工程师到底差在哪""我现在做的是科研还是工程""为什么同一件事在 A 领域算工程、在 B 领域算科学""论文里的工程贡献怎么定位"。读 `bench-worldview.md` 看"在什么领域，什么问题才算科学问题"；读 `disciplinary-styles.md` 看各学科的思维习惯；设计者 / 决策者 / 用户等其它角色在 `role-switching.md`。
+Use when answering "what actually separates researchers from engineers", "am I doing research or engineering right
+now", "why is the same work engineering in field A and science in field B", or "how should an engineering contribution
+be positioned in a paper". Read `bench-worldview.md` for "in a given field, what counts as a scientific question";
+read `disciplinary-styles.md` for each discipline's habits of thought; other roles—designer, decision-maker, user—are
+in `role-switching.md`.
 
-> 「研究者是研究一个方法是否有效，为什么生效；工程师是探索一个方法是否可以更有效，如何更有效。如果只是修改了一个组件，只是提高了运行的效率，在城市科学上一般不是科学问题，是工程问题；在计算机科学上算是科学问题。如果发现了某学科的一个运行规律以及内在机制，这就是这个学科的科学问题，其他算工程问题。这也就是板凳世界观——在什么领域上，什么问题才算是科学问题。」
+> A researcher studies whether a method works and why it works; an engineer explores whether a method can work better
+> and how to make it work better. If you only modify one component and only improve operating efficiency, in urban
+> science that is generally not a scientific question but an engineering problem; in computer science it counts as a
+> scientific question. If you discover a regularity of how a field operates and its underlying mechanism, that is a
+> scientific question in that field; everything else is an engineering problem. This is the bench worldview—in a given
+> field, what counts as a scientific question.
 
-## 核心观点
+## Core claims
 
-1. **研究者问"这个方法有没有效、为什么有效"，工程师问"能不能更有效、怎么更有效"——这是两种问题，不是同一个问题的两个难度等级。** Simon (1969) 把工程、设计、管理这类"人工科学"（sciences of the artificial）的对象定为"事物可以成为什么"，而不是"事物是什么"；设计被看作有限理性下的搜索。判断你在回答哪一类，看"答案最后长什么样"比看头衔、岗位名称可靠。
-2. **两类问题的成功判据不同：研究者要交出可推广、可反驳的规律或机制；工程师要交出满足约束、可部署、可维护的解。** Vincenti (1990) 用航空史说明工程知识有自己独立的类型——设计概念、技术决策、理论工具、数据、实践考虑——不能还原为科学知识；Simon (1969) 同样把设计放在约束之下。推论：机制不明的指标提升，在工程上仍可能是好贡献，在科学上通常只算一次调参配方。
-3. **"工程 = 应用科学"的线性模型是一个政策叙事，不是对研发过程的准确描述。** Bush (1945) 的《科学：无尽的前沿》把基础研究写成技术进步的源泉，是这一模型的经典文本，也成了后来被批评的对象；Narayanamurti & Odumosu (2016) 论证发现与发明是循环互动，把研究切成"基础 / 应用"会误导科技政策与组织设计。别用"上游 / 下游"给两类问题排座次。
-4. **换成"是否追求理解"和"是否追求用途"两个维度，研究者和工程师就不再对立。** Stokes (1997) 的巴斯德象限（Pasteur's Quadrant）把"只追求理解"（玻尔）、"只追求用途"（爱迪生）、"两者都追求"（巴斯德）分开。一个项目、甚至一个人，可以同时在两个象限里工作。争议：象限是分析框架，不是对每项研究的实证分类。
-5. **工程知识来自失败、迭代与折衷；研究知识来自可重复的证据与对竞争解释的排除。** Petroski (1985) 认为工程设计的核心是预判并管理失败，成功设计往往从失败案例里学；Vincenti (1990) 的设计概念与技术决策也不是从科学理论演绎出来的。所以工程师的"证据"常是"在约束下跑通了、坏了能修"，而不是"在控制条件下排除了别的解释"。
-6. **同一件事在 A 领域算工程、在 B 领域算科学，是因为各领域"什么算科学问题"的尺子不同。** 用户给的例子：只修改一个组件、只提高运行效率，在城市科学一般算工程问题，在计算机科学可以算科学问题。原因就是板凳世界观：如果该领域把"构造可推广的方法 / 机制"当知识，方法改进加"为什么有效"就是科学问题；如果它把"发现本领域系统的运行规律"当知识，组件级提效只是工程问题 (Kuhn, 1962; Knorr Cetina, 1999) 详见 `bench-worldview.md`。边界：这是对领域惯例的判断，不是普适定理，同一学科的不同子领域或期刊也可能不一致【经验】。
-7. **评价者问什么，暴露他站在哪一边：研究者追问机制与边界，工程师追问指标、成本与可靠性。** Simon (1947) 的有限理性（bounded rationality）提醒：工程决策从不在全信息下求全局最优，而是在信息、计算与时间约束下找"满意"解；拿最优性标准审工程问题、拿"能跑"标准审科学问题，都会系统性误判。一个人常同时被两套判据评价——论文看机制，项目看交付——冲突时要显式选。
-8. **研究手艺的一半是选对问题，工程手艺的一半是识别真约束——两样都不在设计模板里。** Hamming (1986) 的演讲认为科研产出更多取决于问题选择、持续投入与开放心态，而不是天赋，并反复主张研究重要问题、与优秀的人合作。工程侧对应的是先分辨约束的真伪：预算是硬约束还是习惯、时延和安全哪个先、可维护性算不算指标【经验】。
-9. **角色是循环的，不是忠诚宣言：发现→发明→再发现，在一个人身上也成立。** Narayanamurti & Odumosu (2016) 主张打破发现与发明的线性分隔；Schön (1983) 描述实践者在不确定、独特的情境里"行动中反思"、与情境对话，问题在做的过程中被不断重构。同一个课题里"为什么"和"怎么做"来回切换是常态，把自己锁死在一边反而会漏掉问题。
+1. **A researcher asks "does this method work, and why does it work"; an engineer asks "can it work better, and
+   how"—these are two kinds of problems, not two difficulty levels of one problem.** Simon (1969) defines the object
+   of the sciences of the artificial—engineering, design, management—as "what things can become", not "what things
+   are"; design is seen as search under bounded rationality. To tell which kind you are answering, look at what the
+   answer finally looks like—that is more reliable than titles or job descriptions.
+2. **The two kinds of problems have different success criteria: a researcher must deliver a generalizable, refutable
+   regularity or mechanism; an engineer must deliver a solution that meets constraints and can be deployed and
+   maintained.** Vincenti (1990) uses aviation history to show that engineering knowledge has its own distinct
+   types—design concepts, technical decisions, theoretical tools, data, practical considerations—and cannot be reduced
+   to scientific knowledge; Simon (1969) likewise places design under constraints. Corollary: a metric improvement
+   with no known mechanism can still be a good engineering contribution, but in science it usually counts only as a
+   tuning recipe.
+3. **The linear model "engineering = applied science" is a policy narrative, not an accurate description of the R&D
+   process.** Bush (1945), in *Science: The Endless Frontier*, presents basic research as the source of technological
+   progress—the classic text of this model, and also a target of later criticism; Narayanamurti & Odumosu (2016) argue
+   that discovery and invention interact cyclically, and that cutting research into "basic / applied" misleads science
+   policy and organizational design. Do not use "upstream / downstream" to rank the two kinds of questions.
+4. **Recast the distinction along two dimensions—whether the work pursues understanding and whether it pursues
+   use—and researcher and engineer are no longer opposed.** Stokes (1997) uses Pasteur's Quadrant to separate "pursues
+   understanding only" (Bohr), "pursues use only" (Edison), and "pursues both" (Pasteur). A single project—even a
+   single person—can work in two quadrants at once. Controversy: the quadrant is an analytical framework, not an
+   empirical classification of individual studies.
+5. **Engineering knowledge comes from failure, iteration, and trade-offs; research knowledge comes from reproducible
+   evidence and the exclusion of competing explanations.** Petroski (1985) holds that the core of engineering design
+   is anticipating and managing failure, and that successful designs often learn from failure cases; the design
+   concepts and technical decisions in Vincenti (1990) are not deduced from scientific theory either. So an engineer's
+   "evidence" is often "it works under the constraints and can be fixed when it breaks", rather than "alternative
+   explanations were ruled out under controlled conditions".
+6. **The same work is engineering in field A and science in field B because fields have different rulers for "what
+   counts as a scientific question".** The user's example: changing only one component and only raising operating
+   efficiency is generally an engineering problem in urban science, but can be a scientific problem in computer
+   science. The reason is the bench worldview: if a field treats "constructing generalizable methods / mechanisms" as
+   knowledge, then a method improvement plus "why it works" is a scientific question; if it treats "discovering the
+   laws by which its systems operate" as knowledge, component-level efficiency gains are only an engineering problem
+   (Kuhn, 1962; Knorr Cetina, 1999); see `bench-worldview.md` for details. Boundary: this is a judgment about field
+   conventions, not a universal theorem; different subfields or journals within one discipline may disagree
+   [Experience].
+7. **What a reviewer asks reveals which side they stand on: researchers push on mechanism and boundaries, engineers on
+   metrics, cost, and reliability.** Simon (1947) on bounded rationality is a reminder: engineering decisions never
+   seek a global optimum under full information but look for a "satisfying" solution under information, computation,
+   and time constraints; judging engineering problems by optimality standards, or scientific problems by "it runs"
+   standards, leads to systematic misjudgment. A person is often evaluated by both sets of criteria at once—papers
+   look at mechanism, projects look at delivery—and when they conflict, the choice must be made explicit.
+8. **Half of research craft is choosing the right problem; half of engineering craft is identifying the real
+   constraints—neither is in any design template.** Hamming (1986) argues in his talk that research output depends
+   more on problem choice, sustained effort, and an open mind than on talent, and repeatedly urges working on
+   important problems and collaborating with excellent people. The engineering counterpart is first telling real
+   constraints from fake ones: is the budget a hard constraint or a habit, which comes first—latency or safety, does
+   maintainability count as a metric [Experience].
+9. **Roles cycle; they are not declarations of allegiance: discovery → invention → rediscovery holds within a single
+   person too.** Narayanamurti & Odumosu (2016) argue for breaking the linear separation between discovery and
+   invention; Schön (1983) describes practitioners "reflecting in action" and conversing with the situation in
+   uncertain, unique settings, with the problem constantly reframed as the work proceeds. Switching back and forth
+   between "why" and "how" within one project is normal; locking yourself into one side makes you miss problems.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**判断"我现在做的是研究还是工程"**
-- 两句话自测：我能否说清"这个方法在什么条件下有效、为什么"？还是只能说"改完之后指标涨了"？前者是研究者的问题，后者是工程师的问题【经验】。
-- 把答案的形式写出来：一条可反驳的普适陈述 + 机制 = 研究；一个在约束下更好的系统 / 组件 / 流程 = 工程 (Simon, 1969; Vincenti, 1990)。
-- 用 Stokes (1997) 的两维坐标定位：追求理解吗？追求用途吗？两者都是，就按巴斯德象限分别准备机制证据与用途证据。
-- 最后核对领域惯例：目标期刊 / 会议近两年把哪类贡献算作科学贡献（做法见 `bench-worldview.md`）【经验】。
+**Judging "am I doing research or engineering right now"**
+- A two-sentence self-test: can I state clearly under what conditions this method works and why? Or can I only say
+  "the metric went up after the change"? The former is a researcher's question, the latter an engineer's [Experience].
+- Write down the form of the answer: a refutable general statement + mechanism = research; a system / component /
+  process that is better under constraints = engineering (Simon, 1969; Vincenti, 1990).
+- Place yourself on the two-dimensional coordinates of Stokes (1997): does it pursue understanding? Does it pursue
+  use? If both, prepare mechanism evidence and use evidence separately, as in Pasteur's Quadrant.
+- Finally, check field conventions: what kinds of contribution has the target journal / conference counted as
+  scientific contributions in the last two years (for how, see `bench-worldview.md`) [Experience].
 
-**写论文 / 项目报告时定位贡献**
-- 把证据分两段写：理解侧（机制、适用边界、证伪条件）与用途侧（指标、基线、成本、部署条件），各自对照 (Stokes, 1997)。
-- 工程贡献要交代约束与失败边界，不能只报最好成绩 (Petroski, 1985; Simon, 1947)。
-- 如果所在领域把"改组件 + 提效率"当科学问题（如计算机科学的某些方向），必须补上"为什么有效、在什么条件下有效、能否迁移"，把它从一次性调参变成可推广的机制；否则按研究标准站不住【经验】。
-- 如果所在领域把"本领域系统的运行规律"当科学问题（如城市科学），只改组件、提效率就别包装成发现规律——那是工程贡献，投工程 / 系统轨更合适【经验】。
-- 贡献声明用动词区分："我们表明 / 我们发现"（理解）与"我们提出 / 我们实现"（用途）；混着写，审稿人会替你分 (Stokes, 1997)【经验】。
+**Positioning the contribution in a paper or project report**
+- Write the evidence in two blocks: the understanding side (mechanism, boundary of applicability, falsification
+  conditions) and the use side (metrics, baselines, cost, deployment conditions), each matched to its own standards
+  (Stokes, 1997).
+- An engineering contribution must state its constraints and failure boundaries; it cannot report only the best
+  result (Petroski, 1985; Simon, 1947).
+- If your field treats "change a component + improve efficiency" as a scientific question (as some parts of computer
+  science do), you must add "why it works, under what conditions it works, and whether it transfers", turning a
+  one-off tuning exercise into a generalizable mechanism; otherwise it will not stand up under research standards
+  [Experience].
+- If your field treats "the laws by which its systems operate" as a scientific question (as urban science does), do
+  not package component changes and efficiency gains as discovering laws—that is an engineering contribution, and an
+  engineering / systems track is a better fit [Experience].
+- Use different verbs in the contribution statement: "we show / we find" (understanding) versus "we propose / we
+  implement" (use); if you mix them, the reviewer will sort them out for you (Stokes, 1997) [Experience].
 
-**选方向 / 带学生**
-- 先分课题类型再定方法：这是证明命题、找机制的问题，还是在约束空间里做设计的问题？设计型问题里问题定义与解一起演化 (Buchanan, 1992; Schön, 1983)。
-- 研究品味靠问题选择：挑重要问题，避开只因为容易量化才做的问题 (Hamming, 1986)【经验；演讲转录，不是系统证据】。
-- 工程型课题早做失败预演：列出最可能坏的地方，先做原型和破坏性测试 (Petroski, 1985)【经验】。
-- 允许在两种问题间切换：很多工作的"科学部分"与"工程部分"本来就是同一个循环的两段 (Narayanamurti & Odumosu, 2016)。
+**Choosing a direction / supervising students**
+- Classify the project type before choosing a method: is this a problem of proving a proposition or finding a
+  mechanism, or a problem of designing within a constraint space? In design problems, the problem definition and the
+  solution evolve together (Buchanan, 1992; Schön, 1983).
+- Research taste is exercised through problem choice: pick important problems and avoid ones chosen only because they
+  are easy to quantify (Hamming, 1986) [Experience; a transcribed talk, not systematic evidence].
+- For engineering-type projects, rehearse failure early: list where it is most likely to break, and start with
+  prototypes and destructive tests (Petroski, 1985) [Experience].
+- Allow yourself to switch between the two kinds of problems: in much work, the "scientific part" and the "engineering
+  part" are two segments of the same cycle (Narayanamurti & Odumosu, 2016).
 
-**面试 / 答辩 / 自我介绍**
-- 三句话：我的问题是什么（研究还是工程）；我的判据是什么（机制 / 普适性，还是指标 / 约束）；我的边界是什么（什么条件下不成立）(Simon, 1969; Stokes, 1997)【经验】。
+**Interviews / defenses / self-introductions**
+- Three sentences: what my problem is (research or engineering); what my criterion is (mechanism / generality, or
+  metrics / constraints); what my boundary is (under what conditions it does not hold) (Simon, 1969; Stokes, 1997)
+  [Experience].
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common saying | How the field sees it | Basis |
 |---|---|---|
-| 工程就是把科学应用到产品上 | 线性模型是政策叙事；发现与发明循环互动，工程知识有独立类型 | (Bush, 1945; Narayanamurti & Odumosu, 2016; Vincenti, 1990) |
-| 基础研究比应用研究高级 | 理解与用途是两个维度，不是等级；巴斯德象限两者兼有 | (Stokes, 1997) |
-| 工程师不做研究 | 工程有独立的知识论：设计概念、技术决策、数据、实践考虑 | (Vincenti, 1990) |
-| 改了个组件、效率提高了，就是科学贡献 | 先看领域：城市科学里通常算工程，计算机科学里可以是科学；缺机制就走不到科学问题 | (Kuhn, 1962; Knorr Cetina, 1999) |
-| 工程问题就是调参，没有理论 | 工程是在约束与有限理性下做折衷，还要预判失败 | (Simon, 1947; Petroski, 1985) |
-| 研究者只关心真理，不在乎有没有用 | 用途与理解可以同在一个象限 | (Stokes, 1997) |
-| 工程问题比科学问题低一等 | 两种问题、两套判据，不是高低；用错尺子才会误判 | (Simon, 1969; Vincenti, 1990) |
-| 指标提升做出来了，机制自然会有人解释 | 机制是因果问题，不会从性能数字里自动长出来 | (Pearl, 2009) |
-| 论文里的方法提升就是新知识 | 先问是可推广的 why 还是特定条件下的 how；两者都要，但要分开写 | (Stokes, 1997) |
-| 同一个课题里只能选一个角色 | 发现与发明是循环；一个人也可以来回切换 | (Narayanamurti & Odumosu, 2016; Schön, 1983) |
+| Engineering is just applying science to products | The linear model is a policy narrative; discovery and invention interact cyclically, and engineering knowledge has its own types | (Bush, 1945; Narayanamurti & Odumosu, 2016; Vincenti, 1990) |
+| Basic research is a cut above applied research | Understanding and use are two dimensions, not a hierarchy; Pasteur's Quadrant has both | (Stokes, 1997) |
+| Engineers do not do research | Engineering has its own epistemology: design concepts, technical decisions, data, practical considerations | (Vincenti, 1990) |
+| Changed a component and raised efficiency—that is a scientific contribution | Check the field first: in urban science it usually counts as engineering, in computer science it can count as science; without a mechanism it cannot become a scientific question | (Kuhn, 1962; Knorr Cetina, 1999) |
+| Engineering problems are just tuning parameters; there is no theory | Engineering makes trade-offs under constraints and bounded rationality, and must anticipate failure | (Simon, 1947; Petroski, 1985) |
+| Researchers care only about truth and not about usefulness | Use and understanding can occupy the same quadrant | (Stokes, 1997) |
+| Engineering problems rank below scientific problems | Two kinds of problems, two sets of criteria—not a hierarchy; misjudgment comes from using the wrong ruler | (Simon, 1969; Vincenti, 1990) |
+| Once the metric improvement is done, someone will explain the mechanism in due course | Mechanism is a causal question; it does not grow automatically out of performance numbers | (Pearl, 2009) |
+| A method improvement in a paper is new knowledge | First ask whether it is a generalizable why or a context-specific how; you need both, but write them separately | (Stokes, 1997) |
+| You can only choose one role within a project | Discovery and invention cycle; one person can switch back and forth too | (Narayanamurti & Odumosu, 2016; Schön, 1983) |
 
-## 争议与前沿
+## Controversies and frontier
 
-- **线性模型 vs 循环模型**：Bush (1945) 的"基础研究→技术进步"链条仍是许多科技政策的默认叙事；Stokes (1997) 与 Narayanamurti & Odumosu (2016) 用象限与循环修正它。政策上仍有争论：基础研究是否应与应用"保持距离"【经验】。
-- **工程知识论能推广多远**：Vincenti (1990) 的案例集中在航空工程史，结论到软件、生物工程等领域的适用性需具体判断；工程内部差异可能不小于工程与科学之间的差异【经验】。
-- **经验方法冲击下的界线**：当方法改进跑在机制理解前面（大规模实验、benchmark 驱动），"工程贡献算不算科学贡献"在计算机科学内部也没有定论【经验；前沿，初步】。
-- **严谨 vs 相关**：Bartunek & Rynes (2014) 指出学者与实践者既相似又不同，差异常在逻辑、时间尺度、沟通风格、严谨与相关、激励上；这些张力可以成为研究资源。Gulati (2007) 认为需要边界跨越者。注意这是"学者 vs 实践者"之争，不等同于"研究者 vs 工程师"，但张力结构相似。
-- **设计算不算科学**：Simon (1969) 主张人工科学理应属于科学；Schön (1983) 的实践认识论强调设计知识在行动中生成。设计研究在何种意义上是一门科学，仍无定论。
+- **Linear model vs cyclic model**: the chain in Bush (1945), "basic research → technological progress", is still the
+  default narrative of much science and technology policy; Stokes (1997) and Narayanamurti & Odumosu (2016) revise it
+  with the quadrant and the cycle. Policy still debates whether basic research should "keep its distance" from
+  application [Experience].
+- **How far the epistemology of engineering extends**: the cases in Vincenti (1990) are concentrated in aviation
+  engineering history, and applying his conclusions to software, bioengineering, and other fields requires
+  case-by-case judgment; differences within engineering may be no smaller than those between engineering and science
+  [Experience].
+- **The boundary under the impact of empirical methods**: when method improvements run ahead of mechanistic
+  understanding (large-scale experiments, benchmark-driven work), whether engineering contributions count as
+  scientific contributions is not settled even within computer science [Experience; frontier, preliminary].
+- **Rigor vs relevance**: Bartunek & Rynes (2014) note that scholars and practitioners are both similar and different,
+  with differences often in logic, timescales, communication styles, rigor versus relevance, and incentives; these
+  tensions can become research resources. Gulati (2007) argues that boundary spanners are needed. Note that this is
+  the "scholar vs practitioner" debate, not the same as "researcher vs engineer", though the structure of the tension
+  is similar.
+- **Is design a science?** Simon (1969) argues that the sciences of the artificial properly belong among the sciences;
+  the epistemology of practice in Schön (1983) emphasizes that design knowledge is generated in action. In what sense
+  design research is a science remains unsettled.
 
-## 引用边界
+## Citation boundaries
 
-- Simon (1969)：哲学性论述，不是对具体工程实践的实证研究；所用 ISBN 为 1981 年第 2 版，初版 1969。
-- Simon (1947)：以行政组织为对象，不是对所有学科的普适结论；所用 ISBN 为 1976 年再版。
-- Stokes (1997)：是重画基础 / 应用的分析框架，不是对每项研究的实证分类；玻尔 / 巴斯德 / 爱迪生是分析标签。
-- Vincenti (1990)：案例集中在航空工程史；到其他工程领域要具体判断。
-- Petroski (1985)：以案例随笔为主，不是系统的工程史研究。
-- Bush (1945)：政策报告，是被讨论的文本，不是经验证据。
-- Narayanamurti & Odumosu (2016)：论证针对科研政策与组织设计，不是对具体工程项目的实证比较。
-- Hamming (1986)：演讲转录，经验性建议，非系统研究；别当成数据证明。
-- Schön (1983)：以建筑、心理治疗、工程等职业实践的案例与访谈为基础，偏解释性。
-- Buchanan (1992)：设计理论文献，wicked problems 用于设计与规划，不是实证分类。
-- Pearl (2009)：因果推断框架偏计算机与统计，社会科学的识别问题仍需设计。
-- Kuhn, 1962 与 Knorr Cetina, 1999：用来说明"领域标准不同"，引用边界见 `bench-worldview.md`；不要当成具体学科分类的证据。
-- Bartunek & Rynes (2014)、Gulati (2007)：针对管理研究中"学术 vs 实践"的张力，移植到"研究者 vs 工程师"时要说明这是类比。
-- "城市科学算工程、计算机科学算科学"：是用户提出的领域判断（本 skill 的运营性约定），不是文献实证结论；不同子领域 / 期刊可能不一致。
+- Simon (1969): a philosophical argument, not an empirical study of concrete engineering practice; the ISBN used is the
+  1981 second edition, first published 1969.
+- Simon (1947): concerned with administrative organization, not a universal conclusion for all disciplines; the ISBN
+  used is the 1976 edition.
+- Stokes (1997): an analytical framework that redraws basic / applied, not an empirical classification of each study;
+  Bohr / Pasteur / Edison are analytical labels.
+- Vincenti (1990): cases concentrated in aviation engineering history; extending to other engineering fields requires
+  case-by-case judgment.
+- Petroski (1985): mainly essays on cases, not a systematic history of engineering.
+- Bush (1945): a policy report, a text under discussion, not empirical evidence.
+- Narayanamurti & Odumosu (2016): the argument addresses research policy and organizational design, not an empirical
+  comparison of specific engineering projects.
+- Hamming (1986): a transcribed talk, experiential advice, not systematic research; do not treat it as data-based
+  proof.
+- Schön (1983): based on cases and interviews from professional practice in architecture, psychotherapy, engineering,
+  and other fields; interpretive in orientation.
+- Buchanan (1992): a design-theory text; wicked problems is used for design and planning, not as an empirical
+  classification.
+- Pearl (2009): a causal inference framework leaning toward computer science and statistics; identification problems in
+  the social sciences still require design.
+- Kuhn (1962) and Knorr Cetina (1999): used to illustrate "field standards differ"; see `bench-worldview.md` for
+  citation boundaries; do not treat them as evidence for a specific classification of disciplines.
+- Bartunek & Rynes (2014), Gulati (2007): address the "academic vs practitioner" tension in management research; when
+  transferring to "researcher vs engineer", say explicitly that it is an analogy.
+- "Urban science counts as engineering, computer science counts as science": a field judgment proposed by the user
+  (this skill's operational convention), not a literature finding; different subfields / journals may disagree.

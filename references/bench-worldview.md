@@ -1,93 +1,212 @@
-# 板凳世界观：在什么领域，什么问题才算科学问题
+# Bench worldview: In a given field, what counts as a scientific question
 
-回答"这算不算科学问题""为什么同一件事在我们领域是工程、在别的领域是科学""这个领域什么算贡献""我该把什么写成发现"。这是本 skill 的核心判据，也是"跨学科三问"的第二问；和 `researcher-vs-engineer.md`（两种问题）一起读，各学科的思维习惯在 `disciplinary-styles.md`，跨学科协作里的标准协商在 `interdisciplinary-practice.md`。
+Answer questions such as "does this count as a scientific question", "why is the same thing engineering in our field
+but science in another", "what counts as a contribution in this field", or "what should I write up as a discovery".
+This is the core criterion of this skill and the second of the "three cross-disciplinary questions"; read it
+together with `researcher-vs-engineer.md` (the two kinds of problems). Each discipline's habits of thought are in
+`disciplinary-styles.md`; negotiating standards in cross-disciplinary collaboration is in
+`interdisciplinary-practice.md`.
 
-> 「研究者是研究一个方法是否有效，为什么生效；工程师是探索一个方法是否可以更有效，如何更有效。如果只是修改了一个组件，只是提高了运行的效率，在城市科学上一般不是科学问题，是工程问题；在计算机科学上算是科学问题。如果发现了某学科的一个运行规律以及内在机制，这就是这个学科的科学问题，其他算工程问题。这也就是板凳世界观——在什么领域上，什么问题才算是科学问题。」
+> "A researcher studies whether a method works and why it works; an engineer explores whether a method can work
+> better and how to make it work better. If all you have done is modify one component or raise operating efficiency,
+> in urban science that is generally not a scientific question but an engineering problem; in computer science it
+> counts as a scientific question. If you discover a regularity in how a field operates and its internal mechanism,
+> that is a scientific question in that field; everything else is an engineering problem. This is the bench
+> worldview—in a given field, what counts as a scientific question."
 
-**什么是"板凳世界观"**：每个领域都有自己的板凳——研究者坐下来干活、评审、争论的那块地方；板凳世界观就是这块地方公认的那把尺子：什么问题值得研究、什么结果算贡献。它因领域而异，没有跨领域的统一答案；本 skill 采用上面这条可操作的定义：**发现某学科的一个运行规律与内在机制 = 该学科的科学问题；其余算工程问题。**
+**What is the "bench worldview"**: Every field has its own bench—the place where researchers sit down to work,
+review, and argue. The bench worldview is the ruler recognized at that bench: which problems are worth studying,
+which results count as contributions. It varies from field to field, and there is no cross-field universal answer;
+this skill adopts the operational definition above: **discovering a regularity in how a field operates and its
+internal mechanism = a scientific question in that field; everything else is an engineering problem.**
 
-## 核心观点
+## Core claims
 
-1. **"是不是科学问题"没有跨领域的统一答案；它由该领域共同体当下的合法性标准决定。** Kuhn (1962) 的范式（paradigm）决定什么问题算问题、什么算解答，只有危机与革命才改变标准；"认知文化"（epistemic cultures）研究 (Knorr Cetina, 1999) 表明不同学科连证据标准、什么算发现都不同（如高能物理与分子生物学）；Hacking (1992) 指出科学有多种推理风格，各有自己的对象与真实性标准。**问"这算不算科学问题"之前，先问"在哪个领域问"。**
-2. **本 skill 的操作性判据：揭示了该领域的一个运行规律与内在机制，就是科学问题；只改了组件、把效率做高，是工程问题。** 这一定义的价值是能当场用、能解释领域差异：只修改一个组件、提高运行效率，在城市科学一般算工程问题，在计算机科学算科学问题（用户观点）。关键不是"改没改组件"这个动作本身，而是**改动背后有没有一条该领域认的、可推广的"为什么"**；计算机科学的许多方向把"方法及其有效性机制"当作可研究的对象（人工科学的传统，Simon, 1969），城市科学把"城市本身的运行规律"当作研究对象【经验】。
-3. **"规律"是在明确范围里成立、可被证据反驳的稳定关系；"机制"是生成它的因果过程。** 不是"指标涨了""相关很高""在我的数据集上最好"。机制的核心检验是反事实——如果改变 X，Y 会怎样；这比观察到相关强得多 (Pearl, 2009)。规律有层次：每一层级的复杂系统都有新的突现规律，不能由底层规律直接推出，所以"机制"也不能一律往更底层还原 (Anderson, 1972)。Laudan (1977) 也提醒：科学问题是在研究传统内被定义和评价的，进步看它解决经验问题的能力。
-4. **同一件事在不同领域算科学还是工程，是学科分工，不是智力高下。** 学科是"学术部落"，各有领地、语言与规范，硬 / 软、纯 / 应用等维度塑造学者的行为 (Becher & Trowler, 2001)；知识生产由"相互依赖"与"任务不确定性"两个维度组织，形成不同的社会结构与知识类型 (Whitley, 2000)。所以当某领域说"这只是工程"，通常是在说"它不满足我们这套证据与贡献标准"，而不是在说它不是知识。
-5. **一个学科的问题清单是历史性的：范式、研究纲领、学派竞争会改变"什么值得研究"。** 常规科学在范式内解谜，新的范式会重写问题清单 (Kuhn, 1962)；研究纲领由硬核、保护带与启发法构成，什么值得研究由启发法决定，纲领会进步也会退化 (Lakatos, 1970)；学科之间的分分合合呈分形模式，新学派常常不是否定旧秩序，而是重新发明基本对立 (Abbott, 2001)。所以"我们领域一直就是这个标准"多半经不起历史检查。
-6. **"什么算科学问题"不只写在认识论里，也写在组织里：谁有资格评判、要什么证据、多久出结果。** 认知文化研究 (Knorr Cetina, 1999) 把实验室组织、工具与证据标准放在同一个框架里看；Whitley (2000) 说明学科的社会结构会产生不同种类的知识；Becher & Trowler (2001) 描述学科文化如何塑造学者行为。推论：跨领域的"这算不算科学问题"之争，常是评价体系与组织方式的冲突，不只是"谁不懂科学"【经验】。
-7. **工程问题不是"低级的科学问题"：人工科学有自己的对象，工程知识有自己的知识论。** Simon (1969) 把工程、设计、管理归入"人工科学"——它们研究"事物可以成为什么"，设计是在有限理性下的搜索；Vincenti (1990) 从航空史说明工程知识有独立类型（设计概念、技术决策、理论工具、数据、实践考虑），不能还原为科学知识；Petroski (1985) 指出工程设计靠预判与管理失败。**用"有没有机制"否定工程贡献是用错尺子，用"指标提升"冒充科学发现同样是用错尺子。**
-8. **同一个"问题"会被不同领域重述成不同的科学问题——判断前先找到"这是谁的板凳"。** 以"城市拥堵"为例：在城市科学里它是城市运行规律与出行行为的问题，在计算机科学里它是算法与优化问题，在交通工程里它是系统设计与约束问题，在经济学里它是激励与均衡问题【经验】。不同重述对应不同证据、不同期刊、不同"什么算贡献"；没定位共同体就争论"是不是科学问题"，是空转。
-9. **交叉地带的标准要显式谈判：交易区与边界物让不同标准的群体局部协作。** Galison (1997) 描述粒子物理中理论与实验、不同子群体在没有共同语言时，用局部、实用的共同规则交换信息；Star & Griesemer (1989) 的"边界物"（标本、地图、标准表格）让没有共识的群体也能协作。跨学科项目里，"这算不算科学问题"的答案往往要写成"对哪个共同体而言"，并落到共享的数据、基准、术语表上，而不是靠一次辩论解决。
+1. **"Is this a scientific question" has no cross-field universal answer; it is settled by the current legitimacy
+   standards of that field's community.** For Kuhn (1962), the paradigm determines which problems count as problems and
+   which answers count as solutions; only crisis and revolution change the standards. The study of "epistemic
+   cultures" (Knorr Cetina, 1999) shows that disciplines differ even in their standards of evidence and in what
+   counts as a discovery (high-energy physics vs. molecular biology, for instance); Hacking (1992) points out that
+   science has several styles of reasoning, each with its own objects and standards of truth. **Before asking "does
+   this count as a scientific question", ask "in which field am I asking".**
+2. **This skill's operational criterion: revealing a regularity of how the field operates and its internal
+   mechanism makes it a scientific question; changing only a component and raising efficiency makes it an engineering
+   problem.** The value of this definition is that it can be applied on the spot and explains field differences:
+   modifying a single component to improve operating efficiency is generally an engineering problem in urban
+   science and a scientific question in computer science (the user's view). What matters is not the act of
+   "changing a component" itself but **whether behind the change there is a generalizable "why" that the field
+   recognizes**; many areas of computer science treat "a method and the mechanism of its effectiveness" as a
+   legitimate object of study (the tradition of the sciences of the artificial; Simon, 1969), while urban science
+   treats "the regularities by which the city itself operates" as its object [Experience].
+3. **A "regularity" is a stable relation that holds within a stated scope and can be refuted by evidence; a
+   "mechanism" is the causal process that generates it.** Not "the metric went up", "the correlation is high", or
+   "it was best on my dataset". The core test of a mechanism is counterfactual—if X changes, what happens to Y;
+   this is much stronger than observing a correlation (Pearl, 2009). Regularities come in levels: complex systems
+   at each level exhibit new emergent regularities that cannot be derived directly from lower-level ones, so
+   "mechanism" cannot always be pushed down to a lower level either (Anderson, 1972). Laudan (1977) also reminds us
+   that scientific problems are defined and evaluated within a research tradition, and progress is judged by its
+   ability to solve empirical problems.
+4. **Whether the same work counts as science or engineering in different fields is a division of labor among
+   disciplines, not a hierarchy of intelligence.** Disciplines are "academic tribes" with their own territories,
+   languages, and norms; dimensions such as hard / soft and pure / applied shape scholars' behavior (Becher &
+   Trowler, 2001); knowledge production is organized along two dimensions, "mutual dependence" and "task
+   uncertainty", producing different social structures and knowledge types (Whitley, 2000). So when a field says
+   "that's just engineering", it usually means "it doesn't meet our standards of evidence and contribution", not
+   that it isn't knowledge.
+5. **A discipline's list of questions is historical: paradigms, research programmes, and competing schools change
+   "what is worth studying".** Normal science solves puzzles within a paradigm; a new paradigm rewrites the list of
+   questions (Kuhn, 1962); research programmes consist of a hard core, a protective belt, and heuristics, with the
+   heuristics deciding what is worth studying, and programmes can progress or degenerate (Lakatos, 1970); the
+   splits and mergers among disciplines follow a fractal pattern, and new schools often reinvent the basic
+   oppositions rather than negating the old order (Abbott, 2001). So "our field has always used this standard"
+   rarely survives historical scrutiny.
+6. **"What counts as a scientific question" is written not only in epistemology but in organization: who is
+   qualified to judge, what evidence is required, how long until results appear.** The study of epistemic cultures
+   (Knorr Cetina, 1999) examines laboratory organization, instruments, and standards of evidence within a single
+   framework; Whitley (2000) shows that a discipline's social structure produces different kinds of knowledge;
+   Becher & Trowler (2001) describe how disciplinary cultures shape scholars' behavior. Corollary: cross-field
+   disputes over "is this a scientific question" are often conflicts between evaluation systems and organizational
+   forms, not just "someone doesn't understand science" [Experience].
+7. **Engineering problems are not "lower-grade scientific problems": the sciences of the artificial have their own
+   objects, and engineering knowledge has its own epistemology.** Simon (1969) groups engineering, design, and
+   management under the "sciences of the artificial"—they study "what things can become", and design is search
+   under bounded rationality; Vincenti (1990) uses aviation history to show that engineering knowledge has distinct
+   types (design concepts, technical decisions, theoretical tools, data, practical considerations) that cannot be
+   reduced to scientific knowledge; Petroski (1985) points out that engineering design relies on anticipating and
+   managing failure. **Using "does it have a mechanism" to dismiss engineering contributions is the wrong ruler;
+   using "the metric improved" to pass off a scientific discovery is equally the wrong ruler.**
+8. **The same "problem" gets restated as a different scientific question in different fields—before judging, find
+   out "whose bench this is".** Take "urban congestion": in urban science it is a question about how cities operate
+   and about travel behavior; in computer science it is a question about algorithms and optimization; in
+   transportation engineering it is a question about system design and constraints; in economics it is a question
+   about incentives and equilibrium [Experience]. Different restatements correspond to different evidence,
+   different journals, and different ideas of "what counts as a contribution"; arguing about "is it a scientific
+   question" without locating the community is spinning wheels.
+9. **Standards in border zones must be negotiated explicitly: trading zones and boundary objects let groups with
+   different standards collaborate locally.** Galison (1997) describes how theorists, experimentalists, and
+   different subgroups in particle physics exchange information through local, practical shared rules when they
+   lack a common language; the "boundary objects" of Star & Griesemer (1989) (specimens, maps, standard forms) let
+   groups without consensus collaborate. In interdisciplinary projects, the answer to "is this a scientific
+   question" often has to be written as "for which community", and anchored in shared data, benchmarks, and
+   glossaries, rather than settled by a single debate.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**拿到一个问题：判定它是不是该领域的科学问题（判断流程）**
-1. **找板凳**：这个工作会被谁评审、发在哪个共同体？同一问题在计算机科学、城市科学、交通工程里有不同的板凳 (Knorr Cetina, 1999; Becher & Trowler, 2001)【经验】。
-2. **写出预期答案的形式**：我最后想说的是一句"在 X 条件下 Y 由 Z 决定 / 随 W 标度"的规律，还是一个更好的系统、组件或策略？前者指向研究，后者指向工程 (Simon, 1969)。
-3. **机制三问**：改变了什么？通过什么路径起作用？在什么条件下失效？三问答不上来，就还停在工程层 (Pearl, 2009)【经验】。
-4. **核对领域惯例**：读目标期刊 / 顶会近 3–5 年论文的贡献段与公开审稿意见，看它奖励机制发现，还是奖励方法 / 系统改进【经验】。
-5. **换领域测试**：把同一件事放进另一个领域，看它还成不成立为科学问题——改组件提效，城市科学里是工程、计算机科学里可能是科学（用户例子）。这个测试能暴露你实际在回答哪个共同体的问题【经验】。
-6. **两者都要时**：按巴斯德象限写成两个贡献——一条机制、一套系统——分别给证据 (Stokes, 1997)。
+**Given a problem: decide whether it is a scientific question in its field (decision procedure)**
+1. **Find the bench**: Who will review this work, and in which community will it be published? The same problem has
+   different benches in computer science, urban science, and transportation engineering (Knorr Cetina, 1999;
+   Becher & Trowler, 2001) [Experience].
+2. **Write down the form of the expected answer**: Do I want to end up saying a regularity such as "under
+   conditions X, Y is determined by Z / scales with W", or do I want a better system, component, or strategy? The
+   former points to research, the latter to engineering (Simon, 1969).
+3. **Three mechanism questions**: What did you change? Through what path does it act? Under what conditions does it
+   fail? If you cannot answer all three, you are still at the engineering level (Pearl, 2009) [Experience].
+4. **Check the field's conventions**: Read the contribution paragraphs and public review reports of the target
+   journal / top conference from the last 3–5 years to see whether it rewards mechanism discovery or method /
+   system improvement [Experience].
+5. **Cross-field test**: Put the same work into another field and see whether it still stands as a scientific
+   question—changing a component to improve efficiency is engineering in urban science and may be science in
+   computer science (the user's example). This test exposes which community's question you are actually answering
+   [Experience].
+6. **When you need both**: Write it as two contributions in the Pasteur quadrant—a mechanism and a system—each with
+   its own evidence (Stokes, 1997).
 
-**在组会 / 审稿里争论"这算不算科学问题"**
-- 先把争论拆三层：事实层（有没有新规律 / 机制）、惯例层（本领域认不认这类贡献）、价值层（值不值得做）【经验】。多数争吵是把三层混在一起。
-- 用领域自己的标准说话，不要引用"科学"的一般定义 (Kuhn, 1962; Knorr Cetina, 1999)。
-- 跨领域时先交换"各自领域什么算科学问题"的清单，再做一个共同边界物：共享数据集、统一基准、术语表 (Star & Griesemer, 1989; Galison, 1997)。
-- 说"这是工程问题"时给出缺的是哪条判据（机制？普适性？边界？），并给出补法 (Vincenti, 1990)，别让判断变成贬义标签。
-- "惯例如此"不等于"理应如此"：标准是历史地形成的，也可能被指标和路径依赖带偏 (Abbott, 2001)【经验】。
+**Arguing about "is this a scientific question" in a group meeting / review**
+- First split the dispute into three layers: facts (is there a new regularity / mechanism), conventions (does this
+  field recognize such a contribution), and values (is it worth doing) [Experience]. Most quarrels mix the three
+  layers together.
+- Speak in the field's own standards; do not cite a general definition of "science" (Kuhn, 1962; Knorr Cetina,
+  1999).
+- Across fields, first exchange lists of "what counts as a scientific question in our field", then build a shared
+  boundary object: a shared dataset, a common benchmark, a glossary (Star & Griesemer, 1989; Galison, 1997).
+- When you say "this is an engineering problem", name the criterion that is missing (mechanism? generality?
+  boundary?) and how to supply it (Vincenti, 1990); don't let the judgment become a pejorative label.
+- "That's the convention" does not mean "that's how it should be": standards form historically and can be skewed by
+  metrics and path dependence (Abbott, 2001) [Experience].
 
-**把工程贡献写成科学贡献（先判断能不能）**
-- 只改组件 / 提效率 → 补三件事：机制解释、适用边界、公平比较（同等预算的基线、多场景 / 多随机种子）【经验】。
-- 补上机制，才可能在"发现规律"的领域里变成科学问题；补不上，就老实投工程 / 系统轨 (Kuhn, 1962)【经验】。
-- 如果领域本身把构造性方法当科学对象（计算机科学式），"更有效 + 为什么更有效 + 何时失效"就是合法贡献 (Simon, 1969)【经验】。
-- 贡献声明里明确回答的是哪类问题："我们表明"（机制）与"我们提出"（系统）分开写 (Stokes, 1997)。
+**Writing an engineering contribution as a scientific contribution (first decide whether it can be done)**
+- If it only changes a component / raises efficiency → supply three things: a mechanism explanation, the scope of
+  applicability, and a fair comparison (baselines with equal budgets, multiple scenarios / multiple random seeds)
+  [Experience].
+- Only with a mechanism can it become a scientific question in a field that "discovers regularities"; if you can't
+  supply one, submit honestly to the engineering / systems track (Kuhn, 1962) [Experience].
+- If the field itself treats constructive methods as scientific objects (the computer-science style), "more
+  effective + why it is more effective + when it fails" is a legitimate contribution (Simon, 1969) [Experience].
+- In the contribution statement, make clear which kind of question you are answering: write "we show" (mechanism)
+  and "we propose" (system) separately (Stokes, 1997).
 
-**选方向 / 选题**
-- 优先找可复现的规律：跨数据集、跨城市、跨年份都稳定的关系，比单点指标更接近科学问题；单点指标是工程信号【经验】。
-- 看研究纲领是进步还是退化：有没有持续产生新问题、新证据 (Lakatos, 1970)。
-- 重要问题优于容易问题 (Hamming, 1986)【经验】。
-- 注意学科边界会变：跨学科与新工具会造出新的问题空间 (Abbott, 2001; Kuhn, 1962)。
+**Choosing a direction / topic**
+- Prefer regularities that replicate: a relation stable across datasets, cities, and years is closer to a
+  scientific question than a single-point metric; a single-point metric is an engineering signal [Experience].
+- Check whether the research programme is progressing or degenerating: does it keep generating new questions and
+  new evidence (Lakatos, 1970).
+- Important problems over easy problems (Hamming, 1986) [Experience].
+- Note that disciplinary boundaries shift: interdisciplinarity and new tools create new problem spaces (Abbott,
+  2001; Kuhn, 1962).
 
-**评价别人的工作 / 审稿**
-- 先用它自己领域的板凳量：它回答的是科学问题还是工程问题？不要用你领域的尺子量别人 (Knorr Cetina, 1999; Becher & Trowler, 2001)。
-- 科学侧追：规律 / 机制清楚吗？边界交代了吗？能否反驳 (Pearl, 2009; Laudan, 1977)？
-- 工程侧追：指标、约束、可靠性、失败边界 (Vincenti, 1990; Petroski, 1985)。
+**Evaluating someone else's work / reviewing**
+- First measure it with the bench of its own field: is it answering a scientific question or an engineering one?
+  Don't measure others with your field's ruler (Knorr Cetina, 1999; Becher & Trowler, 2001).
+- On the science side ask: is the regularity / mechanism clear? Is the boundary stated? Can it be refuted (Pearl,
+  2009; Laudan, 1977)?
+- On the engineering side ask: metrics, constraints, reliability, failure boundaries (Vincenti, 1990; Petroski,
+  1985).
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common saying | How the field sees it | Basis |
 |---|---|---|
-| 科学问题有跨学科的统一标准 | 合法性标准由领域共同体与范式维护，各有证据与真实性标准 | (Kuhn, 1962; Knorr Cetina, 1999; Hacking, 1992) |
-| 只改组件提效率，在哪都算工程 | 在计算机科学等方法导向的领域，方法改进 + 机制理解可以是科学问题 | (Simon, 1969) |
-| 只改组件提效率，在哪都算科学贡献 | 在城市科学等以系统规律为对象的领域通常不算，除非揭示机制 | (Kuhn, 1962; Knorr Cetina, 1999) |
-| 发现机制才算科学，所以工程低一等 | 工程有独立知识论，是另一类问题，不是低级问题 | (Vincenti, 1990; Simon, 1969) |
-| 我们领域一直就是这个标准 | 学科边界与合法性标准会变；新学派常是重述旧对立 | (Abbott, 2001; Kuhn, 1962) |
-| 能发论文就说明是科学问题 | 发表标准是共同体惯例的产物，不同领域的问题空间不同 | (Knorr Cetina, 1999) |
-| 能预测、相关高，就等于解释了机制 | 机制是反事实问题："如果改变会怎样"，不是相关 | (Pearl, 2009) |
-| 基础研究比应用研究高级 | 用理解 / 用途两维看；巴斯德象限两者兼有 | (Stokes, 1997) |
-| 跨学科的问题没有归属 | 跨学科需要交易区与边界物，标准在合作中局部形成 | (Galison, 1997; Star & Griesemer, 1989) |
-| 科学问题就是能定量的问题 | 不同领域有不同推理风格，定量不是唯一合法性 | (Hacking, 1992) |
+| A scientific question has a cross-disciplinary universal standard | Legitimacy standards are maintained by the field's community and paradigm; each has its own standards of evidence and truth | (Kuhn, 1962; Knorr Cetina, 1999; Hacking, 1992) |
+| Changing only a component to raise efficiency is engineering everywhere | In method-oriented fields such as computer science, method improvement + mechanism understanding can be a scientific question | (Simon, 1969) |
+| Changing only a component to raise efficiency is a scientific contribution everywhere | In fields whose object is system regularities, such as urban science, it usually does not count unless a mechanism is revealed | (Kuhn, 1962; Knorr Cetina, 1999) |
+| Only discovering mechanisms counts as science, so engineering is inferior | Engineering has its own epistemology and is a different kind of question, not a lower one | (Vincenti, 1990; Simon, 1969) |
+| Our field has always used this standard | Disciplinary boundaries and legitimacy standards change; new schools often restate old oppositions | (Abbott, 2001; Kuhn, 1962) |
+| If it can be published, it must be a scientific question | Publication standards are products of community convention; different fields have different problem spaces | (Knorr Cetina, 1999) |
+| Being able to predict and correlating highly equals explaining the mechanism | A mechanism is a counterfactual question—"what happens if we change it"—not a correlation | (Pearl, 2009) |
+| Basic research is superior to applied research | Look along the two dimensions of understanding and use; the Pasteur quadrant has both | (Stokes, 1997) |
+| Cross-disciplinary problems have no home | Interdisciplinarity needs trading zones and boundary objects; standards form locally in collaboration | (Galison, 1997; Star & Griesemer, 1989) |
+| A scientific question is one that can be quantified | Different fields have different styles of reasoning; quantification is not the only legitimacy | (Hacking, 1992) |
 
-## 争议与前沿
+## Controversies and frontiers
 
-- **机制 / 规律是不是科学问题的唯一标准**：经典科学哲学持"发现规律"观 (Kuhn, 1962; Laudan, 1977)；工程与设计导向的学者认为构造新方法、新系统、新工具本身就是知识 (Simon, 1969; Vincenti, 1990)。两边各有道理：判据取决于问的是"这个领域认什么"，而不是"科学本质上是什么"。
-- **"什么算进步"本身没有公认答案**：Kuhn (1962) 用范式解谜，Lakatos (1970) 用研究纲领的进步 / 退化，Laudan (1977) 用解决经验问题的能力；三者没有合并成一个共识标准。
-- **计算与数据驱动的贡献是否算科学发现**：当方法改进跑在机制理解前面，"benchmark 提升算不算科学贡献"在计算机科学内部也争议很大；这是正在变化的界线【经验；前沿，初步】。
-- **评价指标会不会反过来改写标准**：影响因子、会议排名、榜单分数有可能把"什么算问题"从机制发现挤向可量化产出；已有批评但缺系统证据【经验；初步】。
-- **"板凳世界观"是操作性约定，不是定论**：它是本 skill 采用、由用户提出的判据，不是科学哲学的结论；遇到边界情形（方法 / 系统类贡献）要回到"该领域认不认" (Knorr Cetina, 1999; Becher & Trowler, 2001)。
+- **Is mechanism / regularity the only criterion for a scientific question**: classical philosophy of science holds
+  the "discover regularities" view (Kuhn, 1962; Laudan, 1977); engineering- and design-oriented scholars hold that
+  constructing new methods, systems, and tools is itself knowledge (Simon, 1969; Vincenti, 1990). Both have a
+  point: the criterion depends on asking "what does this field recognize", not "what is science essentially".
+- **"What counts as progress" itself has no agreed answer**: Kuhn (1962) uses paradigm puzzle-solving, Lakatos
+  (1970) uses the progress / degeneration of research programmes, Laudan (1977) uses the ability to solve empirical
+  problems; the three have not been merged into one consensus standard.
+- **Do computational and data-driven contributions count as scientific discoveries**: when method improvement runs
+  ahead of mechanism understanding, "does a benchmark gain count as a scientific contribution" is hotly debated
+  inside computer science too; this is a boundary in motion [Experience; frontier, preliminary].
+- **Can evaluation metrics rewrite the standards in turn**: impact factors, conference rankings, and leaderboard
+  scores may push "what counts as a problem" away from mechanism discovery toward quantifiable output; there are
+  critiques but no systematic evidence [Experience; preliminary].
+- **"Bench worldview" is an operational convention, not a settled conclusion**: it is the criterion adopted by this
+  skill and proposed by the user, not a conclusion of philosophy of science; for borderline cases (method / system
+  contributions), go back to "does the field recognize it" (Knorr Cetina, 1999; Becher & Trowler, 2001).
 
-## 引用边界
+## Citation boundaries
 
-- Kuhn (1962)：科学史与哲学论述，不是对社会学意义上的"学科"的实证比较；所用 ISBN 为 1970 年第 2 版，初版 1962。
-- Knorr Cetina, 1999：基于高能物理与分子生物学两个学科的实验室民族志，不能代表所有学科。
-- Whitley (2000)：理论框架，经验案例有限。
-- Becher & Trowler (2001)：基于英国高校的访谈，偏社会学描述。
-- Abbott (2001)：宏观社会学论述，经验检验有限。
-- Lakatos (1970)：哲学纲领，以物理学史为主要案例。
-- Laudan (1977)：科学哲学著作，不是经验社会学研究。
-- Hacking (1992)：哲学史论述，不是对各学科当前实践的调查。
-- Simon (1969)：哲学性论述，不是对具体工程实践的实证研究；所用 ISBN 为 1981 年第 2 版，初版 1969。
-- Vincenti (1990)：案例集中在航空工程史，到其他工程领域需具体判断。
-- Petroski (1985)：以案例随笔为主，不是系统的工程史研究。
-- Pearl (2009)：因果推断框架偏计算机与统计，社会科学的识别问题仍需设计。
-- "改组件提效：城市科学算工程、计算机科学算科学"：是用户提出的领域判断（本 skill 的运营性约定），不是文献实证结论；不同子领域 / 期刊可能不一致。
-- 不要把 Kuhn 的"范式"读成"每个学科只有一个统一范式"：一个学科内部也有多个共同体与竞争传统 (Abbott, 2001)。
+- Kuhn (1962): a work of history and philosophy of science, not an empirical comparison of "disciplines" in the
+  sociological sense; the ISBN used is for the 1970 second edition, first published 1962.
+- Knorr Cetina, 1999: laboratory ethnography of two disciplines, high-energy physics and molecular biology; cannot
+  stand for all disciplines.
+- Whitley (2000): a theoretical framework with limited empirical cases.
+- Becher & Trowler (2001): interviews in UK higher education; mainly sociological description.
+- Abbott (2001): a macrosociological essay with limited empirical testing.
+- Lakatos (1970): a philosophical programme using the history of physics as its main case.
+- Laudan (1977): a work of philosophy of science, not an empirical sociological study.
+- Hacking (1992): a work of philosophical history, not a survey of current practice in each discipline.
+- Simon (1969): a philosophical argument, not empirical research on concrete engineering practice; the ISBN used is
+  for the 1981 second edition, first published 1969.
+- Vincenti (1990): cases concentrated in the history of aeronautical engineering; applying it to other engineering
+  fields requires judgment.
+- Petroski (1985): mostly case essays, not a systematic study of engineering history.
+- Pearl (2009): a causal-inference framework oriented toward computer science and statistics; identification
+  problems in the social sciences still need design.
+- "Changing a component to raise efficiency: engineering in urban science, science in computer science": a field
+  judgment proposed by the user (the operational convention of this skill), not an empirical conclusion from the
+  literature; subfields / journals may differ.
+- Do not read Kuhn's "paradigm" as "each discipline has exactly one unified paradigm": a discipline also contains
+  multiple communities and competing traditions (Abbott, 2001).

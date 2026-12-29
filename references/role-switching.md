@@ -1,161 +1,203 @@
-# 角色切换：同一问题，研究者、工程师、设计者、决策者各自在问什么
+# Role switching: One problem, and what the researcher, engineer, designer, and decision-maker are each asking
 
-回答「这个结果对老板/审稿人/用户意味着什么」「我该以什么身份回答」「研究者和实践者为什么互相
-看不上」「设计思维跟做研究有什么不同」这类问题。用户要做项目汇报、写论文的贡献声明、给政策或
-管理建议、或在跨角色团队里协调时读。研究者与工程师两种问题的定义与评价标准见
-`researcher-vs-engineer.md`；这里只讲「把角色当视角切换」。
+Answer questions such as "what does this result mean for my boss / reviewer / user", "in what capacity should I
+answer", "why do researchers and practitioners look down on each other", or "how does design thinking differ from
+doing research". Read it when the user has to give a project report, write a paper's contribution statement, offer
+policy or management advice, or coordinate a cross-role team. The definitions of the researcher's and engineer's two
+kinds of problems, and their evaluation criteria, are in `researcher-vs-engineer.md`; here we only cover "treating
+roles as perspective switches".
 
-## 核心观点
+## Core claims
 
-1. **角色不同，首先差在评价函数：什么叫「好答案」不一样。**
-   Simon (1969) 把人工科学（工程、设计、管理）的问题定为「事物可以成为什么」，而不是「事物是什么」；
-   设计是在有限理性下的搜索：研究者研究一个方法是否有效、为什么生效，工程师探索一个方法是否可以
-   更有效、如何更有效。Stokes (1997) 用「是否追求理解」和「是否追求用途」两个维度取代「基础/应用」
-   二分——巴斯德象限既追求理解也追求用途。**切换角色时先问：这个人被什么考核、什么算解决了他的
-   问题。** 证据强度：概念框架，不是实证分类。
+1. **Roles differ first in their evaluation function: what counts as a "good answer" is different.**
+   Simon (1969) defines the problems of the sciences of the artificial (engineering, design, management) as "what
+   things can become" rather than "what things are"; design is search under bounded rationality: a researcher
+   studies whether a method works and why it works, an engineer explores whether a method can work better and how.
+   Stokes (1997) replaces the basic / applied dichotomy with two dimensions—"does it pursue understanding" and
+   "does it pursue use"—and the Pasteur quadrant pursues both understanding and use. **When switching roles, first
+   ask: what is this person evaluated on, and what counts as solving their problem.** Evidence strength: a
+   conceptual framework, not an empirical classification.
 
-2. **设计者面对的是「棘手问题」（wicked problems）：问题定义与解决方案相互构成，不能先定义后求解。**
-   Buchanan (1992) 说设计面对的是棘手问题：问题本身没有确定定义，解决方案与问题定义相互构成。
-   Schön (1983) 从职业实践角度补充：专业实践是「在行动中反思」（reflection-in-action），面对不确定、
-   独特的情境，实践者通过「与情境对话」不断重构问题，而不是套用现成理论。Brown (2008) 把设计师的
-   工作方式（共情、原型、迭代）带进管理与创新，强调从使用者视角重新定义问题。**所以设计者角色不是
-   「美化」，而是「重新定义问题」；他先问「这是不是要解决的问题」，再问「怎么解」。** 边界：
-   Brown 是管理学实践文章，不是实证研究；Schön 以建筑、心理治疗、工程等案例与访谈为基础。
+2. **Designers face "wicked problems": problem definition and solution constitute each other; you cannot define
+   first and then solve.** Buchanan (1992) says design faces wicked problems: the problem itself has no determinate
+   definition, and solutions and problem definitions constitute each other. Schön (1983) adds from professional
+   practice: professional practice is "reflection-in-action"; facing uncertain, unique situations, practitioners
+   keep reframing the problem through "a conversation with the situation" rather than applying ready-made theory.
+   Brown (2008) brings the designer's way of working (empathy, prototyping, iteration) into management and
+   innovation, emphasizing redefining the problem from the user's perspective. **So the designer's role is not
+   "beautification" but "redefining the problem"; the designer first asks "is this the problem to solve", then
+   "how to solve it".** Boundary: Brown is a management practice article, not empirical research; Schön draws on
+   cases and interviews from architecture, psychotherapy, and engineering.
 
-3. **用户按自己的心理模型用东西，不按设计者的意图用。**
-   Norman (2013) 的核心论点：设计者必须从用户的心理模型出发；同一物件在设计师与用户眼里是不同的
-   东西。Brown (2008) 的「共情」是同一要求的流程化。**所以「用户会怎么误解、误用」不是边缘情况，
-   而是需求的一部分；同一个功能，设计者看到的是实现，用户看到的是「我能拿它干什么」。**
-   证据强度：设计心理学著作，以日常物品为例，不是实证研究。
+3. **Users use things according to their own mental models, not the designer's intent.** Norman (2013) makes the
+   central point: designers must start from the user's mental model; the same object looks different to designer
+   and user. "Empathy" in Brown (2008) is the same requirement turned into a process. **So "how will users misunderstand or
+   misuse it" is not an edge case but part of the requirements; for the same feature, the designer sees
+   implementation, the user sees "what can I do with it".** Evidence strength: a work of design psychology using
+   everyday objects as examples, not empirical research.
 
-4. **决策者要的不是真相，而是「在不确定下该怎么办」；科学家在政策里的角色需要选。**
-   Pielke Jr. (2007) 列出科学家在政策中的四种角色：纯科学家、科学仲裁者、议题倡导者、诚实经纪人
-   （honest broker），不同角色对应不同责任。Simon (1947) 的有限理性（bounded rationality）则解释了
-   为什么决策者只能「满意」而非最优：受信息、计算与认知限制，组织用程序化决策节约理性。**给决策者
-   的回答要包含选项、不确定性、谁承担后果；把价值选择留给他，而不是替他做。** 边界：Pielke Jr. 以
-   美国科技政策案例为主；Simon (1947) 以行政组织为对象。
+4. **What decision-makers want is not truth but "what to do under uncertainty"; the scientist's role in policy has
+   to be chosen.** Pielke Jr. (2007) lists four roles for scientists in policy: pure scientist, science arbiter,
+   issue advocate, honest broker; different roles carry different responsibilities. Bounded rationality (Simon,
+   1947) explains why decision-makers can only "satisfice" rather than optimize: limited by information,
+   computation, and cognition, organizations use programmed decisions to economize on rationality. **An answer to a
+   decision-maker must include options, uncertainty, and who bears the consequences; leave the value choice to
+   them rather than making it for them.** Boundary: Pielke Jr. draws mainly on US science and technology policy
+   cases; Simon (1947) takes administrative organizations as its object.
 
-5. **「严谨」与「相关」是两种合法性，不是谁高谁低；张力本身可以成为研究资源。**
-   Bartunek & Rynes (2014) 指出学者与实践者既相似又不同，差异集中在逻辑、时间尺度、沟通风格、
-   严谨与相关、激励等张力上。理论与实践之间的鸿沟不只是知识传播问题，而是知识生产方式的问题
-   (Van de Ven & Johnson, 2006)，他们因此提出「参与式学术」（engaged scholarship）。Gulati (2007)
-   说严谨 vs 相关之争需要边界跨越者：学者既要进入实践者世界，也要守住学术标准。**所以切换角色最难
-   的不是语言，而是「这个问题值不值得回答」的标准不同。** 证据强度：概念性文章与定性综述，不是
-   因果实证。
+5. **"Rigor" and "relevance" are two kinds of legitimacy, not a hierarchy; the tension itself can become a research
+   resource.** Bartunek & Rynes (2014) note that scholars and practitioners are both alike and different, with
+   differences concentrated in tensions over logic, time scale, communication style, rigor vs. relevance, and
+   incentives. The gap between theory and practice is not just a problem of knowledge transfer but a problem of how
+   knowledge is produced (Van de Ven & Johnson, 2006), which is why they propose "engaged scholarship". Gulati
+   (2007) says the rigor vs. relevance debate needs boundary spanners: scholars must enter the practitioner's world
+   while keeping academic standards. **So the hardest part of switching roles is not language but different
+   standards for "is this question worth answering".** Evidence strength: conceptual articles and qualitative
+   reviews, not causal empirical work.
 
-6. **工程师的知识有自己的类型，不能还原为「应用科学」；工程师角色不是研究者的下游。**
-   Vincenti (1990) 通过航空史案例说明：工程知识有自己的类型与生成方式（设计概念、技术决策、
-   理论工具、数据、实践考虑等），不能还原为科学知识。Petroski (1985) 说工程设计的核心是预判并
-   管理失败，成功设计往往通过分析失败案例学习。Narayanamurti & Odumosu (2016) 进一步反对
-   「基础研究→应用」的线性模型：发现与发明是循环互动而非线性链条。**同一个结果，工程师问「能不能
-   部署、失败了会怎样」，研究者问「能不能推广、机制是什么」。** 边界：Vincenti 的案例集中在航空
-   工程史；Petroski 以案例随笔为主。
+6. **Engineers' knowledge has its own types and cannot be reduced to "applied science"; the engineer's role is not
+   downstream of the researcher.** Vincenti (1990) uses aviation history cases to show that engineering knowledge
+   has its own types and ways of generation (design concepts, technical decisions, theoretical tools, data,
+   practical considerations, etc.) that cannot be reduced to scientific knowledge. Petroski (1985) says the core of
+   engineering design is anticipating and managing failure; successful designs often learn by analyzing failures.
+   Narayanamurti & Odumosu (2016) further reject the linear model "basic research → application": discovery and
+   invention interact cyclically rather than forming a linear chain. **For the same result, the engineer asks "can
+   it be deployed, what happens if it fails", while the researcher asks "can it generalize, what is the
+   mechanism".** Boundary: Vincenti's cases are concentrated in aeronautical engineering history; Petroski is
+   mostly case essays.
 
-7. **同一个结果对不同角色意味着不同的「下一步」。**
-   Simon (1969) 与 Stokes (1997) 给出「理解—用途」两根轴的框架，说明「什么算发现」本身也因学科
-   而异 (Knorr Cetina, 1999)。**举例：只改了一个组件提高了运行效率——工程师会说「可部署、再调参数」；
-   研究者会问「为什么有效、换到别的场景还成立吗」；决策者会问「成本多少、风险谁担」；用户会问
-   「我用起来有什么不同」；设计者会问「是不是原来那个问题就定义错了」。** 写汇报时，对每个角色
-   各写一句「这意味着什么」【经验】。证据强度：框架性论述 + 经验建议。
+7. **The same result means a different "next step" to different roles.** Simon (1969) and Stokes (1997) give the
+   framework of two axes, "understanding–use", showing that "what counts as a discovery" itself also varies by
+   discipline (Knorr Cetina, 1999). **Example: one component was changed and operating efficiency went up—the
+   engineer says "deployable, tune the parameters further"; the researcher asks "why does it work, will it hold in
+   another scenario"; the decision-maker asks "what does it cost, who bears the risk"; the user asks "what
+   difference does it make in my use"; the designer asks "was the original problem misdefined".** When writing a
+   report, write one sentence of "what this means" for each role [Experience]. Evidence strength: framework
+   argument + practical advice.
 
-8. **研究品味是研究者角色最分人的能力：选问题比解题更区分人。**
-   Hamming (1986) 认为科研产出更多取决于问题选择、持续投入与开放的心态，而不是单纯的天赋；要研究
-   重要问题、与优秀的人合作。**当你被问「这个方向值不值得做」，你是在用研究者角色回答，判断标准
-   是「问题重要吗、谁会在意答案」，不是「好不好做」。** 边界：演讲转录，经验性建议，非系统研究。
-   证据强度：经验之谈，不是实证结论。
+8. **Research taste is the ability that most separates researchers from one another: choosing a problem separates
+   people more than solving one.** Hamming (1986) holds that research output depends more on problem choice,
+   sustained investment, and an open mind than on raw talent; work on important problems and collaborate with
+   excellent people. **When you are asked "is this direction worth doing", you are answering in the researcher
+   role; the criterion is "is the question important, who will care about the answer", not "is it easy".**
+   Boundary: a transcribed talk, experience-based advice, not systematic research. Evidence strength: practical
+   wisdom, not empirical findings.
 
-## 给建议时怎么用
+## How to use it when giving advice
 
-**拿到问题先做角色自检（四问）**
-1. 我在替谁回答？谁考核他、谁承担后果【经验】。
-2. 什么算成功：理解机制（研究者）、可部署（工程师）、可用（设计者）、可接受（决策者/用户）？
-   (Simon, 1969; Stokes, 1997)
-3. 时间尺度多长：论文周期、产品周期、政策周期不同 (Bartunek & Rynes, 2014)。
-4. 不确定性与失败由谁承担 (Pielke Jr., 2007; Petroski, 1985)。
+**When you get a problem, first run a role self-check (four questions)**
+1. Who am I answering for? Who evaluates them, and who bears the consequences [Experience].
+2. What counts as success: understanding the mechanism (researcher), deployability (engineer), usability
+   (designer), acceptability (decision-maker / user)? (Simon, 1969; Stokes, 1997)
+3. What is the time scale: paper cycle, product cycle, and policy cycle differ (Bartunek & Rynes, 2014).
+4. Who bears the uncertainty and the failure (Pielke Jr., 2007; Petroski, 1985).
 
-**同一份工作，四个角色各写一段**
-- 研究者：这个现象有没有普遍性？机制是什么？边界在哪？——写清发现、机制与普适性 (Simon, 1969;
-  Vincenti, 1990)。
-- 工程师：能不能更有效？成本、可靠性、可维护性、失败模式是什么？——写清指标与迭代
-  (Petroski, 1985; Vincenti, 1990)。
-- 设计者：用户的心理模型是什么？问题是不是被定义错了？——先共情与重新定义问题，再原型迭代
-  (Norman, 2013; Brown, 2008; Buchanan, 1992)。
-- 决策者/用户：我得到什么选项、什么不确定性、该谁负责？——给可比较选项与后果，不替做价值判断
-  (Pielke Jr., 2007; Simon, 1947)。
+**For the same piece of work, write one paragraph per role**
+- Researcher: Is this phenomenon general? What is the mechanism? Where are the boundaries?—state the finding,
+  mechanism, and generality clearly (Simon, 1969; Vincenti, 1990).
+- Engineer: Can it be more effective? What are the cost, reliability, maintainability, and failure modes?—state
+  metrics and iteration (Petroski, 1985; Vincenti, 1990).
+- Designer: What is the user's mental model? Is the problem misdefined?—first empathize and redefine the problem,
+  then prototype and iterate (Norman, 2013; Brown, 2008; Buchanan, 1992).
+- Decision-maker / user: What options do I get, what uncertainty, who is responsible?—give comparable options and
+  consequences; don't make the value judgment for them (Pielke Jr., 2007; Simon, 1947).
 
-**写论文 / 做项目定位**
-- 在摘要里说清你回答的是「是否有效、为什么」（研究者问题）还是「能否更有效、如何」（工程师问题）
-  (Simon, 1969)。
-- 不想二选一时，用 Stokes (1997) 的象限：你的工作是否同时追求理解与用途？巴斯德象限不是「基础与
-  应用各退一步」的折中，而是两条轴都成立。
-- 工程贡献要写成工程知识（设计概念、技术决策、实践规则），别硬翻译成科学发现 (Vincenti, 1990)。
-- 基础/应用不是线性管道：发现与发明循环互动，项目叙述别写成「先基础后应用」
-  (Narayanamurti & Odumosu, 2016; Bush, 1945)。
-- 失败分析也是贡献：工程知识来自预判和管理失败 (Petroski, 1985)。
+**Writing a paper / positioning a project**
+- In the abstract, make clear whether you answer "does it work, and why" (researcher's question) or "can it work
+  better, and how" (engineer's question) (Simon, 1969).
+- If you don't want to choose, use the quadrant framework of Stokes (1997): does your work pursue understanding and
+  use at the same time? The Pasteur quadrant is not a compromise where "basic and applied each give up something",
+  but both axes hold.
+- Write engineering contributions as engineering knowledge (design concepts, technical decisions, practical
+  rules); don't force-translate them into scientific discoveries (Vincenti, 1990).
+- Basic / applied is not a linear pipeline: discovery and invention interact cyclically, so don't write the project
+  narrative as "basic first, then applied" (Narayanamurti & Odumosu, 2016; Bush, 1945).
+- Failure analysis is also a contribution: engineering knowledge comes from anticipating and managing failure
+  (Petroski, 1985).
 
-**给决策者 / 管理者提建议**
-- 先确定你站哪个角色：纯科学家（只给事实）、科学仲裁者（给共识与分歧）、议题倡导者（有立场）、
-  诚实经纪人（给选项、说明价值与不确定性）——不同角色有不同责任 (Pielke Jr., 2007)。
-- 承认有限理性：给「够好」的可执行方案与检查点，而不是等最优解 (Simon, 1947)。
-- 把价值问题明说：「该不该做」是价值判断，文献只能给权衡【经验】。
+**Advising decision-makers / managers**
+- First fix which role you stand in: pure scientist (facts only), science arbiter (consensus and disagreement),
+  issue advocate (a position), honest broker (options, with values and uncertainty spelled out)—different roles
+  carry different responsibilities (Pielke Jr., 2007).
+- Acknowledge bounded rationality: give a "good enough" actionable plan with checkpoints rather than waiting for
+  the optimal solution (Simon, 1947).
+- Say value questions out loud: "should we do it" is a value judgment; the literature can only supply trade-offs
+  [Experience].
 
-**与研究者/实践者合作**
-- 开场就摊开双方的逻辑、时间尺度、沟通风格、激励与「严谨 vs 相关」的偏好 (Bartunek & Rynes, 2014)。
-- 用参与式学术：让实践者参与问题定义与迭代，而不是最后来听汇报 (Van de Ven & Johnson, 2006)。
-- 需要边界跨越者：能进实践者世界、也守学术标准的人 (Gulati, 2007)。
-- 设计型项目要预留「问题被重新定义」的时间与预算 (Buchanan, 1992; Schön, 1983)。
+**Collaborating with researchers / practitioners**
+- From the start, lay out both sides' logic, time scales, communication styles, incentives, and preferences on
+  "rigor vs. relevance" (Bartunek & Rynes, 2014).
+- Use engaged scholarship: involve practitioners in problem definition and iteration, not just in a final briefing
+  (Van de Ven & Johnson, 2006).
+- You need boundary spanners: people who can enter the practitioner's world and keep academic standards (Gulati,
+  2007).
+- Design projects should budget time and money for "the problem being redefined" (Buchanan, 1992; Schön, 1983).
 
-**被要求「说人话」或「说深一点」时**
-- 这通常是角色切换信号：把同一结果对用户、决策者、研究者、工程师各写一句「所以呢」【经验】。
-- 对用户讲心理模型与使用场景，对决策者讲选项与后果，对工程师讲指标与失败模式，对研究者讲机制与
-  边界 (Norman, 2013; Pielke Jr., 2007; Petroski, 1985; Simon, 1969)。
+**When asked to "say it in plain language" or "go deeper"**
+- This is usually a signal to switch roles: write one "so what" sentence about the same result for the user, the
+  decision-maker, the researcher, and the engineer [Experience].
+- To the user, talk mental models and usage scenarios; to the decision-maker, options and consequences; to the
+  engineer, metrics and failure modes; to the researcher, mechanism and boundaries (Norman, 2013; Pielke Jr.,
+  2007; Petroski, 1985; Simon, 1969).
 
-## 常见误区
+## Common misconceptions
 
-| 常见说法 | 学科内怎么看 | 依据 |
+| Common saying | How the field sees it | Basis |
 |---|---|---|
-| 基础研究→应用的线性管道 | 发现与发明是循环互动 | (Bush, 1945; Narayanamurti & Odumosu, 2016) |
-| 工程就是应用科学 | 工程知识有独立类型与生成方式 | (Vincenti, 1990) |
-| 设计就是美化 | 设计是重新定义问题、应对棘手问题 | (Buchanan, 1992; Schön, 1983) |
-| 用户会按设计意图使用 | 用户按自己的心理模型用；两者看到的是不同东西 | (Norman, 2013) |
-| 设计师天然懂用户 | 设计思维强调共情与从使用者视角重新定义问题 | (Brown, 2008) |
-| 给决策者数据就够了 | 决策者要选项与不确定性；科学家角色要选 | (Pielke Jr., 2007; Simon, 1947) |
-| 严谨与相关只能二选一 | 是张力，可以成为研究资源；需要边界跨越 | (Bartunek & Rynes, 2014; Gulati, 2007) |
-| 实践者不看理论是他们的损失 | 鸿沟是知识生产方式的问题，不是传播问题 | (Van de Ven & Johnson, 2006) |
-| 失败说明设计不行 | 工程知识靠预判与管理失败 | (Petroski, 1985) |
-| 科研产出主要靠天赋 | 问题选择、持续投入与开放心态更分人 | (Hamming, 1986) |
-| 同一结果对所有人意义一样 | 角色不同，评价函数不同 | (Simon, 1969; Stokes, 1997) |
-| 设计只是流程里的一个环节 | 棘手问题需要设计者参与问题定义 | (Buchanan, 1992) |
+| Basic research → application is a linear pipeline | Discovery and invention interact cyclically | (Bush, 1945; Narayanamurti & Odumosu, 2016) |
+| Engineering is applied science | Engineering knowledge has its own types and ways of generation | (Vincenti, 1990) |
+| Design is beautification | Design is redefining the problem and dealing with wicked problems | (Buchanan, 1992; Schön, 1983) |
+| Users will use things as designed | Users use them by their own mental models; the two see different things | (Norman, 2013) |
+| Designers naturally understand users | Design thinking emphasizes empathy and redefining the problem from the user's perspective | (Brown, 2008) |
+| Data is enough for decision-makers | Decision-makers need options and uncertainty; scientists must choose a role | (Pielke Jr., 2007; Simon, 1947) |
+| You can only choose rigor or relevance | It is a tension that can become a research resource; boundary spanning is needed | (Bartunek & Rynes, 2014; Gulati, 2007) |
+| It's practitioners' loss if they don't read theory | The gap is a problem of how knowledge is produced, not of dissemination | (Van de Ven & Johnson, 2006) |
+| Failure means the design is bad | Engineering knowledge rests on anticipating and managing failure | (Petroski, 1985) |
+| Research output depends mainly on talent | Problem choice, sustained investment, and an open mind separate people more | (Hamming, 1986) |
+| The same result means the same thing to everyone | Roles differ, and so do evaluation functions | (Simon, 1969; Stokes, 1997) |
+| Design is just one step in the process | Wicked problems require designers to take part in problem definition | (Buchanan, 1992) |
 
-## 争议与前沿
+## Controversies and frontiers
 
-- **设计思维的有效性证据**（前沿，初步）：Brown (2008) 是管理学实践文章，不是实证研究；设计思维
-  作为创新方法的证据混杂，别把它当成已经验证的方法论【经验】。
-- **参与式学术能否弥合鸿沟**（有争议）：Van de Ven 与 Johnson 在 2006 年的论文是概念性的，实践
-  效果证据有限；也有人认为学术与实践的分工本身有其价值。
-- **科学家该不该倡导**（价值判断）：Pielke Jr. (2007) 主张「诚实经纪人」角色，但「科学家能否、
-  应否就政策立场发声」两派都有支持；这是价值问题，文献只能给权衡。
-- **线性模型的余威**：Bush (1945) 是被讨论的文本，不是证据；它的政策影响很大，也被
-  Narayanamurti & Odumosu (2016) 批评为误导，引用时别把「基础研究是源泉」当实证结论。
-- **学科归属会影响角色判断**：同一件「改组件提效率」的事，在某些工程学科算产品迭代，在另一些
-  学科可以是研究问题（见 `bench-worldview.md`）；什么算发现因学科而异 (Knorr Cetina, 1999)。
+- **Evidence on the effectiveness of design thinking** (frontier, preliminary): Brown (2008) is a management
+  practice article, not empirical research; evidence for design thinking as an innovation method is mixed—don't
+  treat it as a validated methodology [Experience].
+- **Can engaged scholarship bridge the gap** (contested): Van de Ven and Johnson's 2006 paper is conceptual, with
+  limited evidence on practical effects; some also hold that the division of labor between academia and practice
+  has value in itself.
+- **Should scientists advocate** (value judgment): Pielke Jr. (2007) argues for the "honest broker" role, but both
+  sides of "can and should scientists speak on policy positions" have supporters; this is a value question, and
+  the literature can only supply trade-offs.
+- **The lingering force of the linear model**: Bush (1945) is a text under discussion, not evidence; its policy
+  influence was large, and it is criticized as misleading by Narayanamurti & Odumosu (2016)—when citing, don't
+  treat "basic research is the source" as an empirical finding.
+- **Disciplinary affiliation affects role judgment**: the same "change a component to raise efficiency" is product
+  iteration in some engineering disciplines and can be a research question in others (see `bench-worldview.md`);
+  what counts as a discovery varies by discipline (Knorr Cetina, 1999).
 
-## 引用边界
+## Citation boundaries
 
-- Simon (1969)：哲学性论述，不是对具体工程实践的实证研究；所用 ISBN 为 1981 年第 2 版，初版 1969。
-- Simon (1947)：以行政组织为对象，不是对所有学科的普适结论；所用 ISBN 为 1976 年再版。
-- Stokes (1997)：概念框架，象限归类是分析工具，不是实证分类。
-- Vincenti (1990)：案例集中在航空工程史，结论对其他工程领域的适用性需具体判断。
-- Petroski (1985)：以案例随笔为主，不是系统的工程史研究。
-- Schön (1983)：以建筑、心理治疗、工程等职业实践的案例与访谈为基础，偏解释性。
-- Buchanan (1992)：设计理论文章；棘手问题概念源自城市规划论战，不是实证研究。
-- Brown (2008)：管理学实践文章，不是实证研究。
-- Norman (2013)：以日常物品设计为例的设计心理学著作，不是实证研究。
-- Pielke Jr. (2007)：以美国科技政策案例为主。
-- Bartunek & Rynes (2014)：概念性/综述文章，不是因果实证。
-- Gulati (2007)：主编评论/立场文章，不是实证研究。
-- Van de Ven 与 Johnson 在 2006 年的概念性论文：不是实证研究。
-- Hamming (1986)：演讲转录，经验性建议，非系统研究。
-- Bush (1945)：政策报告，不是经验研究；它是被讨论的文本，不是证据。
-- Narayanamurti & Odumosu (2016)：对线性模型的批评性论述，不要写成已验证的因果结论。
-- Knorr Cetina 在 1999 年的实验室民族志：基于两个学科，不能代表所有学科。
+- Simon (1969): a philosophical argument, not empirical research on concrete engineering practice; the ISBN used is
+  for the 1981 second edition, first published 1969.
+- Simon (1947): takes administrative organizations as its object, not a universal conclusion for all disciplines;
+  the ISBN used is the 1976 reprint.
+- Stokes (1997): a conceptual framework; the quadrant classification is an analytical tool, not an empirical
+  taxonomy.
+- Vincenti (1990): cases concentrated in the history of aeronautical engineering; applicability of its conclusions
+  to other engineering fields requires judgment.
+- Petroski (1985): mostly case essays, not a systematic study of engineering history.
+- Schön (1983): based on cases and interviews from professional practice in architecture, psychotherapy, and
+  engineering; interpretive in orientation.
+- Buchanan (1992): a design theory article; the concept of wicked problems comes from the urban planning debate,
+  not empirical research.
+- Brown (2008): a management practice article, not empirical research.
+- Norman (2013): a work of design psychology using everyday object design as examples, not empirical research.
+- Pielke Jr. (2007): draws mainly on US science and technology policy cases.
+- Bartunek & Rynes (2014): a conceptual / review article, not causal empirical work.
+- Gulati (2007): an editor's comment / position piece, not empirical research.
+- Van de Ven and Johnson's 2006 conceptual paper: not empirical research.
+- Hamming (1986): a transcribed talk, experience-based advice, not systematic research.
+- Bush (1945): a policy report, not empirical research; it is a text under discussion, not evidence.
+- Narayanamurti & Odumosu (2016): a critical argument against the linear model; do not present it as a validated
+  causal conclusion.
+- Knorr Cetina's 1999 laboratory ethnography: based on two disciplines; cannot stand for all disciplines.

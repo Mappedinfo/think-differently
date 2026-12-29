@@ -1,41 +1,44 @@
 # Think Differently
 
-跨学科 · 跨领域 · 跨角色地思考的 skill。
+A skill for thinking across disciplines, domains, and roles.
 
-遇到一个问题时：先看别的学科有没有更好的哲学思路或类似现象（类比迁移、结构映射、跨学科案例）；
-分清**研究者**（研究一个方法是否有效、为什么生效）与**工程师**（探索一个方法是否可以更有效、如何更有效）；
-理解**「板凳世界观」**——在什么领域，什么问题才算科学问题。每条有依据的判断都带 APA 第 7 版引用。
+When you face a problem: first check whether another discipline has a better philosophical approach or an analogous
+phenomenon (analogy transfer, structure-mapping, cross-disciplinary cases); distinguish **researchers** (studying
+whether a method works and why it works) from **engineers** (exploring whether a method can work better and how);
+understand the **"bench worldview"** (板凳世界观)—in a given field, what counts as a scientific question. Every
+judgment that has grounds carries an APA 7th-edition citation.
 
-> 在线预览：<https://mappedinfo.github.io/think-series/think-differently/> · 系列站：<https://mappedinfo.github.io/think-series/>
+> Online preview: <https://mappedinfo.github.io/think-series/think-differently/> · Series site: <https://mappedinfo.github.io/think-series/>
 
-## 内容
+## Contents
 
-| 文件 | 说明 |
+| File | Description |
 |---|---|
-| `SKILL.md` | 入口：世界观、**招牌模板「跨学科三问」+ 类比映射表**、常见误区、常见做法、回答流程、引用规则、路由表 |
-| `references/<主题>.md` | 10 个主题文件（见下） |
-| `references/references.md` | 参考文献表（70 条，APA 第 7 版） |
-| `references/source-notes.md` | 要点卡：短引用 → 主张转述 → 引用边界 |
-| `references/sources.json` | 文献元数据快照（Crossref / DataCite / 手工核对） |
-| `scripts/build_references.py` | 文献入库、生成与核对脚本 |
+| `SKILL.md` | Entry point: worldview, **signature template "three cross-disciplinary questions" + analogy mapping table**, common misconceptions, common practices, answering workflow, citation rules, routing table |
+| `references/<topic>.md` | 10 topic files (see below) |
+| `references/references.md` | Reference list (70 entries, APA 7th edition) |
+| `references/source-notes.md` | Source notes: short citation → paraphrase of the claim → citation boundary |
+| `references/sources.json` | Bibliographic metadata snapshot (Crossref / DataCite / manual checks) |
+| `scripts/build_references.py` | Script for adding references, generating and checking the list |
 
-主题文件：`research-paradigms` · `analogy-and-transfer` · `cross-disciplinary-cases` · `researcher-vs-engineer` ·
+Topic files: `research-paradigms` · `analogy-and-transfer` · `cross-disciplinary-cases` · `researcher-vs-engineer` ·
 `bench-worldview` · `disciplinary-styles` · `conceptual-tools` · `analogy-pitfalls` · `interdisciplinary-practice` · `role-switching`
 
-## 使用
+## Usage
 
-把本目录放到 ZCode 的 skill 目录（如 `~/.zcode/skills/think-differently/`）即可被自动发现；
-也可以直接让 agent 读 `SKILL.md` 并按其中的路由表查阅 `references/`。
+Place this directory in ZCode's skill directory (e.g. `~/.zcode/skills/think-differently/`) and it will be discovered
+automatically; alternatively, ask the agent to read `SKILL.md` directly and follow its routing table to consult
+`references/`.
 
-## 维护
+## Maintenance
 
-文献表不手改。增删文献走 `scripts/build_references.py`：
+Do not edit the reference list by hand. Add or remove references through `scripts/build_references.py`:
 
 ```
-python scripts/build_references.py search "…"     # Crossref 检索
+python scripts/build_references.py search "…"     # search Crossref
 python scripts/build_references.py add DOI --author … --year … --expect "…" --theme "…" --note "…" --caveat "…"
-python scripts/build_references.py build          # 重新生成 references.md 与 source-notes.md
-python scripts/build_references.py check          # 核对正文引用
+python scripts/build_references.py build          # regenerate references.md and source-notes.md
+python scripts/build_references.py check          # verify in-text citations
 ```
 
 ## License
