@@ -3027,6 +3027,98 @@
       },
       "note": "用英格兰和威尔士数千种城市边界划分方案检验城市标度律：多数城市指标随人口近似线性，指数对边界定义高度敏感；普适标度律未得到证实——城市标度这一「物理→城市」的迁移案例，指数稳健性有争议。",
       "caveat": "单一国别案例；不能据此否定所有标度发现，但说明具体指数需谨慎。"
+    },
+    {
+      "id": "10.1016/j.amepre.2008.05.010",
+      "kind": "doi",
+      "theme": "研究范式综述",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Evaluation of Interdisciplinary and Transdisciplinary Research",
+        "container": "American Journal of Preventive Medicine",
+        "authors": [
+          {
+            "given": "Julie T.",
+            "family": "Klein",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2008,
+        "volume": "35",
+        "issue": "2",
+        "page": "S116-S123",
+        "publisher": "Elsevier BV",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1016/j.amepre.2008.05.010"
+      },
+      "note": "综述跨学科与超学科研究的评价文献：梳理评价这类研究的困难与多种评价路径，强调需要适配跨学科研究的多维评价。",
+      "caveat": "文献综述，不是实证检验；跨学科评价指标尚无统一标准。"
+    },
+    {
+      "id": "10.1146/annurev-soc-070308-115954",
+      "kind": "doi",
+      "theme": "研究范式综述",
+      "meta": {
+        "registry": "crossref",
+        "type": "journal-article",
+        "title": "Interdisciplinarity: A Critical Assessment",
+        "container": "Annual Review of Sociology",
+        "authors": [
+          {
+            "given": "Jerry A.",
+            "family": "Jacobs",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Department of Sociology, University of Pennsylvania, Philadelphia, Pennsylvania 19104;"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Scott",
+            "family": "Frickel",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Sociology, Washington State University, Pullman, Washington 99164;"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "editors": [],
+        "year": 2009,
+        "volume": "35",
+        "issue": "1",
+        "page": "43-65",
+        "publisher": "Annual Reviews",
+        "isbn": "",
+        "edition": "",
+        "doi": "10.1146/annurev-soc-070308-115954"
+      },
+      "note": "批判性综述跨学科研究：梳理跨学科沟通、知识扩散、研究评价与跨学科中心的经验研究，并检视大学推动跨学科的假设与制度碎片化；跨学科并非天然更好，定义与效果都需要检验。",
+      "caveat": "综述以美国大学与人文社科的证据为主，不是对所有国家/学科的普适结论。"
     }
   ]
 }

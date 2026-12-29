@@ -2,7 +2,7 @@
 
 > 本文件由 `scripts/build_references.py build` 从 `sources.json` 生成，请勿手改——增删文献改 `sources.json` 后重新 build。
 > 每条的作者、年份、卷期页与 DOI 取自 Crossref / DataCite 的注册记录；HTML 注释里是 DOI 或手工条目编号。
-> 共 68 条。
+> 共 70 条。
 
 Frodeman, R., Klein, J. T., & Pacheco, R. C. S. (Eds.). (2017). *The Oxford handbook of interdisciplinarity* (2nd ed.). Oxford University Press.
 <!-- 2017-oxford-handbook-interdisciplinarity -->
@@ -100,8 +100,14 @@ Holyoak, K. J., & Thagard, P. (1994). *Mental leaps: Analogy in creative thought
 Jacob, F. (1977). Evolution and tinkering. *Science*, *196*(4295), 1161–1166. https://doi.org/10.1126/science.860134
 <!-- 10.1126/science.860134 -->
 
+Jacobs, J. A., & Frickel, S. (2009). Interdisciplinarity: A critical assessment. *Annual Review of Sociology*, *35*(1), 43–65. https://doi.org/10.1146/annurev-soc-070308-115954
+<!-- 10.1146/annurev-soc-070308-115954 -->
+
 Klein, J. T. (1990). *Interdisciplinarity: History, theory, and practice*. Wayne State University Press.
 <!-- klein-1990-interdisciplinarity-history -->
+
+Klein, J. T. (2008). Evaluation of interdisciplinary and transdisciplinary research. *American Journal of Preventive Medicine*, *35*(2), S116-S123. https://doi.org/10.1016/j.amepre.2008.05.010
+<!-- 10.1016/j.amepre.2008.05.010 -->
 
 Knorr Cetina, K. (1999). *Epistemic cultures: How the sciences make knowledge*. Harvard University Press. https://doi.org/10.4159/9780674039681
 <!-- 10.4159/9780674039681 -->

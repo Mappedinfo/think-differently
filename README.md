@@ -13,14 +13,14 @@
 | 文件 | 说明 |
 |---|---|
 | `SKILL.md` | 入口：世界观、**招牌模板「跨学科三问」+ 类比映射表**、常见误区、常见做法、回答流程、引用规则、路由表 |
-| `references/<主题>.md` | 9 个主题文件（见下） |
-| `references/references.md` | 参考文献表（67 条，APA 第 7 版） |
+| `references/<主题>.md` | 10 个主题文件（见下） |
+| `references/references.md` | 参考文献表（70 条，APA 第 7 版） |
 | `references/source-notes.md` | 要点卡：短引用 → 主张转述 → 引用边界 |
 | `references/sources.json` | 文献元数据快照（Crossref / DataCite / 手工核对） |
 | `scripts/build_references.py` | 文献入库、生成与核对脚本 |
 
-主题文件：`analogy-and-transfer` · `cross-disciplinary-cases` · `researcher-vs-engineer` · `bench-worldview` ·
-`disciplinary-styles` · `conceptual-tools` · `analogy-pitfalls` · `interdisciplinary-practice` · `role-switching`
+主题文件：`research-paradigms` · `analogy-and-transfer` · `cross-disciplinary-cases` · `researcher-vs-engineer` ·
+`bench-worldview` · `disciplinary-styles` · `conceptual-tools` · `analogy-pitfalls` · `interdisciplinary-practice` · `role-switching`
 
 ## 使用
 
